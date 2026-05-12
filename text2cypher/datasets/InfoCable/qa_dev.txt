@@ -1,0 +1,28 @@
+Mit welcher Dose ist die Station [C10317] verschaltet? | G102-E1-12-E15/16
+Welche Dosen sind am Patch Panel [G102-E0-11-HE03-A] angeschlossen? | G102-E0-11-A07/08;G102-E0-11-A05/06;G102-E0-11-A03/04;G102-E0-11-A01/02
+Welche Komponenten verlieren die Verbindung wenn die Dose [G102-E1-12-F07/08] abgeklemmt wird? | C10026
+Ist die Station [C20398] an eine Dose angeschlossen? Wenn ja, an welche? | G102-E3-16-F01/02
+An welcher Dose hängt [C20399]? | G102-E3-16-E23/24
+Mit welchem Patchpanel ist [G102-E3-17-C17/18] verbunden? | G102-E3-17-HE06-C
+Zu welcher Bridge führt die Dose [G102-E3-17-D09/10]? | G102-E3-16-HE22-SW01
+Welche Stationen wären von einem Ausfall von Patch Panel [G102-E2-14-HE07-D] beeinträchtigt? | C20351;N50444;C20350;C20347;N50437;N50462;C20360;C20363;C20364;C20366;C20345;N50435
+Wo ist [N50432] angeschlossen? | G102-E2-15-B17/18
+Ist die Dose [G102-E2-15-A07/08] an ein Patchpanel angeschlossen? Wenn ja, an welche? | G102-E2-15-HE03-A
+An welcher Bridge hängt [G102-E2-14-D05/06]? | G102-E2-14-HE22-SW01
+Welche Drucker sind am Patch Panel [G102-E1-12-HE06-C]? | Dr1004_D198;Dr1205_D198;Dr1208_D198;Dr1209_D198;Dr1209_D198
+Welche Komponenten verlieren die Verbindung wenn die Dose [G102-E1-13-D05/06] abgeklemmt wird? | C10048
+An welchem Patchpanel hängt [G102-E3-16-E13/14]? | G102-E3-16-HE09-E
+An welcher Bridge hängt [G102-E4-18-D21/22]? | G102-E4-18-HE22-SW01;G102-E4-18-HE24-SW02
+Mit welcher Bridge ist die Station [C20321] verschaltet? | G102-E2-14-HE22-SW01
+Welche Komponenten verlieren die Verbindung wenn die Dose [G102-E4-18-D01/02] abgeklemmt wird? | C20270
+Mit welchem Patchpanel ist [C20129] verbunden? | G102-E3-17-HE07-D
+Ist die Dose [G102-E2-14-E09/10] an ein Patchpanel angeschlossen? Wenn ja, an welche? | G102-E2-14-HE09-E
+Zu welcher Bridge führt die Dose [G102-E2-15-B05/06]? | G102-E2-14-HE22-SW01
+An welchem Patchpanel hängt [G102-E4-18-E24/F01]? | G102-E4-18-HE09-E;G102-E4-18-HE10-F
+Mit welchem Patchpanel ist [G102-E4-18-E15/16] verbunden? | G102-E4-18-HE09-E
+An welcher Dose hängt [C20427]? | G102-E4-18-E07/08
+Mit welchem Patchpanel ist die Dose [G102-E3-17-B01/02] verschaltet? | G102-E3-17-HE04-B
+Mit welchem Patchpanel ist die Station [C20109] verschaltet? | G102-E2-15-HE07-D
+Ist die Station [C20135] an eine Dose angeschlossen? Wenn ja, an welche? | G102-E2-15-B07/08
+Mit welcher Bridge ist die Dose [G102-E2-14-D07/08] verschaltet? | G102-E2-14-HE22-SW01
+Mit welchem Patchpanel ist der Drucker [Dr1015_R315] verschaltet? | G102-E3-17-HE06-C

@@ -1,0 +1,1945 @@
+Welche PCs stehen in Raum [R 097]? | G7BQZQ
+Welche Endgeräte sind über die Dose [AOEAJSA3] mit dem Netzwerk verbunden? | 59LPLM;UCNVX9
+Welche Endgeräte sind über das Patchpanel [2A1QOBR9KUZXLW] mit dem Netzwerk verbunden? | ET9T75;RUNU6P;0UBS1W;069DHF;4BH7J5;SRILXV
+Zu welcher Switch führt das Ethernetkabel von PC [140RO5]? | 1DK31K22XRCO
+Zu welchem Patchpanel gelange ich von Dose [BIDCROOY]? | LSRVA1YYNRRUTP
+Kann ich mit dem Telefon [G53H0T] auch laut telefonieren? | True
+Welche Auflösung unterstützt der PC [45EW25]? | 1600x900
+Zu welchem Patchpanel gelange ich von Dose [VJ62EF0X]? | TIDRGQUGTXS1SA
+Welche Telefone haben eine Verbindung zur Switch [MM7W99LUIE71]? | H4R9IC
+Welche Endgeräte verlieren die Verbindung wenn die Switch [FXRWOQKZYS9V] ausfällt? | MTCVGY;QXNAOJ;5QUS3K;706JJL;ZWZZOV;2GGDOS;94QUH3;BGW0D5;HXJWFE
+Zu welcher Switch führt das Ethernetkabel von PC [9F01NL]? | VOBYWWEG8VQ0
+Welche PCs stehen in Raum [R 138]? | C3BF40
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [B8U2IZ5HRMRL]? | TODO
+Welche Endgeräte verlieren die Verbindung wenn die Dose [1ID26YL8] ausfällt? | XELU79
+Welche Endgeräte kommunizieren über Patchpanel [JN714L9L1ALSR8]? | 9DX3VD;EYXINC;4SDD6E;GIWGCN;G0TI0M;DK5MQC;7EI70B;FOQDQQ
+Welche Auflösung unterstützt der PC [BAVUDM]? | 2560x1440
+Welche Größe ist für den Raum [R 202] hinterlegt? | 106.662
+Welche Dosen in Raum [R 013] sind noch frei? | 6KALLR3L;0R20L3K3
+Welche PCs stehen in Raum [R 016]? | H6XSP0
+Welche Endgeräte verlieren die Verbindung wenn die Dose [UP8SOC57] ausfällt? | I4M0CR;ADOG6N
+Nenne mir die Gruppenzugehörigkeit vom Schrank [N91CF102PCHA]? | TODO
+Hat das Telefon [WQQAR1] einen eingebauten Lautsprecher? | False
+Welche Endgeräte sind von einem Ausfall der Dose [RT96G1H6] betroffen? | M4DKD9;ZUAJ72
+Zu welchem Switch führt die Verbindung von Dose [JYG04TMO]? | X2VG7M8CAT4D
+Der Raum [R 169] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 160.148
+Welche Telefone haben eine Verbindung zur Switch [A1FP75ZMX7MS]? | JZ85A3;1GYOSO;O8ZQNA
+An welches Patchpanel ist die Dose [SEKBD9WG] angeschlossen? | VL675B41EOBCXZ
+An welches Patchpanel ist die Dose [4KPS24YG] angeschlossen? | 0QEI5OJQTGI4KL
+Zu welchem Switch führt die Verbindung von Dose [E1IVPD77]? | 6AM8Y4DBY25B
+Zu welchem Patchpanel gelange ich von Dose [TA2BG8O3]? | 2AWUST2930TXBU
+Welche Endgeräte verlieren die Verbindung wenn die Switch [1DK31K22XRCO] ausfällt? | 140RO5;JI2MWL;M8YIWZ;DP5XKV;BYK35X;TATYL8;BVE1KF;M4DKD9;T1NLO7;WVKU99;3RN9FZ;H0SZ6Q;OGFPJF;ZUAJ72;NHGIJI
+Zu welchem Patchpanel gelange ich von Dose [M54DXH4V]? | WFK09CJ6UNLGSA
+Welche Endgeräte sind über das Patchpanel [HVZ7FKI6H7APNA] mit dem Netzwerk verbunden? | C5SRT8;099VDP;IHBU5T;860P4M
+An welches Patchpanel ist die Dose [46VPVDYS] angeschlossen? | 688IQRYX9A553C
+Der Raum [R 142] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 57.294
+Welche Endgeräte sind von einem Ausfall der Dose [B5CJLN23] betroffen? | DP5XKV;TATYL8
+Gibt es einen Signalweg von PC [O52OKG] zu PC EFD9IG? | EFD9IG
+Ich bin im Raum [R 180]. Welche PCs sind hier hinterlegt? | DIHPUM
+Welche Ausgabeformate sind für den Drucker [0OELWS] hinterlegt? | A4
+Der Raum [R 198] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 198.74
+An welchen Switch ist die Dose [I4ENWY84] angeschlossen? | M7ZSG021I44M
+Zu welchem Switch gelange ich über die Dose [YKK5ZLO2]? | FZE7WCWOTXPG
+Welche Dose in Raum [R 205] ist unbelegt? | KP7DXUZG
+Welche Auflösung darf der Bildschirm den ich an den PC [XJWV99] anschließe maximal haben? | 1600x900
+Welche Endgeräte sind von einem Ausfall der Dose [O5ULIVE7] betroffen? | P7165R
+Welche Endgeräte kommunizieren über Patchpanel [ASQBA2TUFUC5JY]? | 52A05H;KDUORF;ATNN0R;GXJCWK;QG2M0A;RCMOKW;FQO3ZX;P3XSDN
+Mit welchem Switch ist die Dose [X5C798E9] verbunden? | D7JCN7THI8RT
+Sind an die Switch [XHTPX11OFU08] Telefone angeschlossen? | 0PULER
+Welche Auflösung unterstützt der PC [C3BF40]? | 2560x1440
+Welche Endgeräte verlieren die Verbindung wenn die Dose [UMZ2WROG] ausfällt? | UTEJOL
+Welche Endgeräte sind von einem Ausfall der Dose [1S6ZS7NO] betroffen? | G7BQZQ
+Ist die Dose [1ID26YL8] bis zum Switch durchgeschaltet? | FHJVBLNLS4DN
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [8KSISBMHF4JA]? | TODO
+Gibt es einen Signalweg von PC [VCLHSU] zu PC XQXI21? | XQXI21
+Welche Endgeräte sind von einem Ausfall der Dose [RH6C8PHA] betroffen? | INM4KB
+Mit welchem Switch ist die Dose [94SA71Y0] verbunden? | XUD17X9O35JY
+An welchen Switch ist die Dose [HU3MXZU3] angeschlossen? | 89T6CKMKEERQ
+Welche Endgeräte sind von einem Ausfall von Patchpanel [PW4XADO6BITV7I] betroffen? | MY1Y4T;4ZLDI4;BYYVRL;PUQKB5;TUFWSP
+Welche Größe ist für den Raum [R 176] hinterlegt? | 36.054
+Welche Größe ist für den Raum [R 013] hinterlegt? | 37.289
+Zu welchem Patchpanel gelange ich von Dose [Q3SFG34T]? | S1U8Q1R1F1V629
+Über welche Switch läuft die Verbindung von PC [J80HNG]? | X2VG7M8CAT4D
+Ist die Dose [Q3SFG34T] bis zum Switch durchgeschaltet? | 56RZGE2GIWR5
+Welche Endgeräte verlieren die Verbindung wenn die Dose [N5PTI854] ausfällt? | AQIRT2
+Welche Endgeräte sind von einem Ausfall von Patchpanel [TIDRGQUGTXS1SA] betroffen? | P1M9YR;N1OZT2;RC1W4K;O6IUCS
+Zu welcher Dose läuft das Kabel von Drucker [09XH0Q]? | SWCLXPSZ
+Zu welchem Patchpanel gelange ich von Dose [D5HVHEI8]? | 4T7HZDEW7PTS10
+Zu welchem Switch führt die Verbindung von Dose [TNIZUU84]? | 89T6CKMKEERQ
+Der Raum [R 203] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 106.742
+Kann ich mit dem Telefon [52A05H] auch laut telefonieren? | False
+Welche Dose in Raum [R 017] ist unbelegt? | OVBH35XK
+Welche Dosen in Raum [R 124] sind noch frei? | NP97TT5H;37ZP1A25
+Welche Dose in Raum [R 238] ist unbelegt? | 77V6XLAJ
+Durch welches Patchpanel läuft die Verbindung von Dose [6AEET5I5]? | I04ZXASKTQ6XV5
+Welche Ausgabeformate sind für den Drucker [7YIDJE] hinterlegt? | A4
+Welche Dosen in Raum [R 204] sind noch frei? | 7UDBADQT;VX9VXU0H
+Mit welchem Switch ist die Dose [XGR35QE3] verbunden? | HB8I46OO9BWP
+Welche Auflösung darf der Bildschirm den ich an den PC [FLAKFI] anschließe maximal haben? | 1366x768
+Welche Endgeräte sind über die Dose [ZHLGEDRN] mit dem Netzwerk verbunden? | 6Q763N;XQ830V
+Hat das Telefon [MR6E7O] einen eingebauten Lautsprecher? | True
+Welche Endgeräte verlieren die Verbindung wenn die Dose [0DERG06Z] ausfällt? | 1JMDND;7W4YOY
+Welche Endgeräte sind von einem Ausfall der Dose [DOE7L64H] betroffen? | LZ3Q8T
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [ZWC3IIE76GGKJJ] ausfällt? | GC9TF9;Y7H0JD;DUZR8K
+Durch welches Patchpanel läuft die Verbindung von Dose [NK6TIL4B]? | EB9046QVBL0H2Q
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [231JDUPHJOX078] ausfällt? | 5E3CNW
+In welchem Format kann Drucker [OQWDUD] drucken? | A5
+An welches Patchpanel ist die Dose [NGH0HLAD] angeschlossen? | 1EXK3HOIFH4V50
+In welchen Schrank- oder Patchgruppen ist der Schrank [I3IV5LHFZXWC] enthalten? | TODO
+Wie groß ist die Grundfläche vom Raum [R 216]? | 173.941
+Welches Format unterstützt der Drucker [BCI8PE]? | A5
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [FEGDPCAZZRVQN5] ausfällt? | JZ85A3;1GYOSO;AEHKU9;FM3055;B2IYSJ;38J8FA;ZS4080;O8ZQNA;V8L4GI
+Welche Ausgabeformate sind für den Drucker [QT6L98] hinterlegt? | A5
+Mit welchem Switch ist die Dose [SLD9UNT2] verbunden? | IALE3X0MM8V3
+Zu welchem Patchpanel gelange ich von Dose [A5QLCR1E]? | WAPVO679KW3F5L
+Welche Größe ist für den Raum [R 234] hinterlegt? | 166.298
+In welchem Format kann Drucker [RPU990] drucken? | A4, A5, B5
+An welches Patchpanel ist die Dose [4F3WHCLK] angeschlossen? | XCENVDDTS9CS78
+Welche Patchpanels sind mit der Switch [EC50W4F5IT42] verbunden? | 0RRL9BVMLE3VJH;39ZWC48LS76B7X;2AWUST2930TXBU
+Der Raum [R 139] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 98.734
+Welche Endgeräte verlieren die Verbindung wenn die Dose [VTP6UA1V] ausfällt? | C5SRT8;860P4M
+Zu welchem Switch gelange ich über die Dose [G24I3FM1]? | DKXKM2SKUHL1
+Zu welchem Patchpanel gelange ich von Dose [O799YC1C]? | 3T9UQ2WVLC9J6O
+An welchen Switch ist die Dose [KP7DXUZG] angeschlossen? | OXVV4L4OPQM7
+Welche Endgeräte verlieren die Verbindung wenn die Dose [D5HVHEI8] ausfällt? | YTEE09
+An welchen Switch ist die Dose [MZ11QU53] angeschlossen? | 7OFJR54VE1CD
+Welche Patchpanels sind mit der Switch [31OPQT5X4GKV] verbunden? | 66ETVEKHWF3PL2
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [WMQRJ4Z1ODZ59W] ausfällt? | 45MJNB;FCIZUW
+Welche Dose in Raum [R 181] ist unbelegt? | BFH7E6UB
+Welche Dosen in Raum [R 002] sind noch frei? | Q3H54BNX
+An welche Switch hängt der PC [H6XSP0]? | MM7W99LUIE71
+Welche Endgeräte verlieren die Verbindung wenn Dose [SPQVWQ5X] abgeklemmt wird? | XPN7PO;GSU6SY
+Mit welchem Switch ist die Dose [2LVI9VSC] verbunden? | A1FP75ZMX7MS
+Welche Auflösung unterstützt der PC [TL6J1L]? | 1366x768
+Durch welches Patchpanel läuft die Verbindung von Dose [R2L6Y3F0]? | 1H0UI3HIBDFISM
+Durch welches Patchpanel läuft die Verbindung von Dose [0R20L3K3]? | 3RXV1KCTAFAQ6I
+In welchem Format kann Drucker [9DX3VD] drucken? | A4, A5, B5
+Kann ich mit dem Telefon [YGLH88] auch laut telefonieren? | True
+Ist die Dose [WWUV8INX] bis zum Switch durchgeschaltet? | X2VG7M8CAT4D
+Zu welcher Switch führt das Ethernetkabel von PC [VLVKVZ]? | GIQ4BG0OOHYQ
+Sind an die Switch [R5SP6S0YEVZ8] Telefone angeschlossen? | MR6E7O;AZD4EU;TJEHD6
+Welche Ausgabeformate sind für den Drucker [CULDS8] hinterlegt? | A4
+Ich bin im Raum [R 068]. Welche PCs sind hier hinterlegt? | L7QXTT;656AR7;OWVYBL
+Durch welches Patchpanel läuft die Verbindung von Dose [HBI25PTA]? | T1PQSSFRY94MOR
+Sind an die Switch [0XYKZFSLS3YK] Telefone angeschlossen? | 77TWPD;L81GOT;DJH64L;5ZR9LG
+Welche Größe ist für den Raum [R 145] hinterlegt? | 118.014
+Welche Endgeräte sind über die Switch [FNTAVBQL9P3Q] mit dem Netzwerk verbunden? | PHL8WK;A7OWMS;LSM6HV;GLSLZQ;096YJA
+Der Raum [R 205] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 113.598
+Ich bin im Raum [R 173]. Welche PCs sind hier hinterlegt? | WQF28R
+Zu welchem Patchpanel gelange ich von Dose [4NMKBB1A]? | 0RRL9BVMLE3VJH
+Durch welches Patchpanel läuft die Verbindung von Dose [F6LUQ4PB]? | QRY2BUQRW8RQ4L
+Welche Endgeräte verlieren die Verbindung wenn Dose [KYECLBTR] abgeklemmt wird? | 00XZN1;WPMRUF
+Welche Endgeräte sind über die Dose [8CACLVPO] mit dem Netzwerk verbunden? | TL6J1L;AJVUP8;V9Z6FA;2E8OBG
+Mit welchem Switch ist die Dose [THQQC2WO] verbunden? | BSL3FDYBAGCL
+Ich bin im Raum [R 083]. Welche PCs sind hier hinterlegt? | BAVUDM
+Mit welchem Switch ist die Dose [BVC1HWZZ] verbunden? | FHJVBLNLS4DN
+Zu welchen Telefonen gelange ich von der Switch [XUD17X9O35JY]? | NHE0WP
+Welche Endgeräte sind von einem Ausfall von Patchpanel [74XS9BC0UKPCM0] betroffen? | NBO9N5;02RK3Z;6PWAKX;DY7JBE;MR8MBH;XJWV99
+Kann ich mit dem Telefon [CCRD8S] auch laut telefonieren? | True
+Welche Endgeräte verlieren die Verbindung wenn Dose [KPOF3M6O] abgeklemmt wird? | 2N1AU6
+Welche Endgeräte kommunizieren über Patchpanel [DWRG7LQTYA25F3]? | 00XZN1;WPMRUF;3036TS;VL7IIB
+Durch welches Patchpanel läuft die Verbindung von Dose [Y074GP9H]? | G1OHMEH1KO2SCM
+Welche Größe ist für den Raum [R 174] hinterlegt? | 25.15
+Gibt es in Raum [R 005] noch freie Dosen? | S8CCY5RE
+Durch welches Patchpanel läuft die Verbindung von Dose [N7DDMO2M]? | MXDZLJXIAY9AY5
+Wie groß ist die Grundfläche vom Raum [R 016]? | 186.667
+Welche Größe ist für den Raum [R 152] hinterlegt? | 36.319
+Welche Endgeräte verlieren die Verbindung wenn die Dose [RZ6K9GJX] ausfällt? | 4ILUAA;N7EOQJ
+Durch welches Patchpanel läuft die Verbindung von Dose [CED18DXU]? | JBCBJIQTTV9OJ6
+Hat das Telefon [2E8OBG] einen eingebauten Lautsprecher? | True
+Welche Größe ist für den Raum [R 071] hinterlegt? | 12.049
+Mit welchem Switch ist die Dose [TCQAL2CV] verbunden? | HB8I46OO9BWP
+Zu welchem Patchpanel gelange ich von Dose [JQ9J78OC]? | RZCGFUPCWLPK95
+Welche Endgeräte sind von einem Ausfall von Patchpanel [U1M8I1EV6DOPIK] betroffen? | KMBMR0
+An welches Patchpanel ist die Dose [M5OZ7UF0] angeschlossen? | 0QEI5OJQTGI4KL
+An welche Switch hängt der PC [LVOMB6]? | 56RZGE2GIWR5
+Welche Endgeräte verlieren die Verbindung wenn Dose [NK3GRWPH] abgeklemmt wird? | AMUPJN;38DRF3
+Welche Endgeräte sind von einem Ausfall von Patchpanel [688IQRYX9A553C] betroffen? | SOTM7O;KEG5MW;81FWBQ;8078QL
+Welche Größe ist für den Raum [R 070] hinterlegt? | 47.786
+Welche Dosen in Raum [R 024] sind noch frei? | GWX1DG3X;D5HVHEI8
+Welche Endgeräte sind von einem Ausfall der Dose [QWUKCEYV] betroffen? | 6GMY8L
+Welche Endgeräte verlieren die Verbindung wenn die Switch [R2GN5WJEEYR6] ausfällt? | 4163SZ;HB6OVY;Q2PT1D;IOMYJ2;D2R04N;BT81HN;J4BED2
+Welche Dose in Raum [R 028] ist unbelegt? | TSLEY70E
+An welchen Switch ist die Dose [SXEDSL6Y] angeschlossen? | DJ5L2NYT7PI9
+Welche Endgeräte verlieren die Verbindung wenn Dose [77V6XLAJ] abgeklemmt wird? | IVZCGK
+Zu welchen Telefonen gelange ich von der Switch [GIQ4BG0OOHYQ]? | UCNVX9;DI3HGY
+Welche Dosen in Raum [R 165] sind noch frei? | 08POB3AJ
+Welche Endgeräte sind von einem Ausfall der Dose [823HGLVP] betroffen? | 3JTATK
+Welche Ausgabeformate sind für den Drucker [Q52LSO] hinterlegt? | A5
+Welche PCs stehen in Raum [R 190]? | I4M0CR
+Nenne mir den Signalweg von PC [XQXI21] zu PC VCLHSU. | VCLHSU
+Welche Endgeräte sind an das Patchpanel [U5XQI1BXIWO80P] angeschlossen? | IVZCGK;0ZIFDF;4LGIED;EF3HEB;4W9V3U;FDJI8E
+Welche Endgeräte sind an das Patchpanel [TWLZ7MOWE8MS1Y] angeschlossen? | 18SPF3;SKCLX6;96RJYI;VYDFL8;HF2U25
+Zu welchem Patchpanel gelange ich von Dose [BXM8CK0T]? | 8478RSXK3U9Y15
+Welche Dosen in Raum [R 109] sind noch frei? | K189MYHP
+Ist die Dose [K189MYHP] bis zum Switch durchgeschaltet? | AMDFTMPOPYA2
+Welche Endgeräte verlieren die Verbindung wenn die Dose [YLMPX5HV] ausfällt? | RH4EL3
+An welchen Switch ist die Dose [SWCLXPSZ] angeschlossen? | EC50W4F5IT42
+Welche Endgeräte sind von einem Ausfall der Dose [VR9GAEZB] betroffen? | DQZNRZ
+Zu welchem Switch führt die Verbindung von Dose [WKXCKL3M]? | DKXKM2SKUHL1
+Welche Größe ist für den Raum [R 034] hinterlegt? | 55.904
+An welches Patchpanel ist die Dose [3DW439BF] angeschlossen? | GVEX2VZZD5DT5Q
+Gibt es einen Signalweg von PC [TACLTW] zu PC 6FF9V0? | 6FF9V0
+Was ist die maximale Auflösung von [HY643P]? | 1280x720
+Welche Größe ist für den Raum [R 037] hinterlegt? | 135.597
+Welche Endgeräte sind über die Dose [0B9ZYFG5] mit dem Netzwerk verbunden? | OL2CN1;P2X2UR;WQRZ62;R1ENBN
+Was ist die maximale Auflösung von [140RO5]? | 1280x720
+Welche Endgeräte sind an das Patchpanel [ZWC9GH8DU4TWK9] angeschlossen? | AFAFDS;6GMY8L
+Zu welcher Dose läuft das Kabel von Drucker [ZM60XF]? | FNSL6ZX5
+Welche Größe ist für den Raum [R 201] hinterlegt? | 167.368
+Zu welchem Switch gelange ich über die Dose [0SAMZ0UT]? | 16K8IFCALJ7K
+An welches Patchpanel ist die Dose [UJ88YNTJ] angeschlossen? | U3H9ABW83KLT7T
+Wie groß ist die Grundfläche vom Raum [R 033]? | 32.3
+Welche Dosen in Raum [R 056] sind noch frei? | A1VT2NNT;UO9GXPWU;5RNF9IGJ
+Welche Endgeräte verlieren die Verbindung wenn die Dose [BFFJQ2GI] ausfällt? | AAOW1X;AOWZCY;LMZDPR
+In welchem Format kann Drucker [706JJL] drucken? | A5
+Wie groß ist die Grundfläche vom Raum [R 072]? | 24.448
+In welchem Format kann Drucker [J5UQ1H] drucken? | A5
+Wie groß ist die Grundfläche vom Raum [R 193]? | 155.177
+An welche Dose ist der Drucker [81FWBQ] angeschlossen? | 0O78G2M5
+Ich bin im Raum [R 169]. Welche PCs sind hier hinterlegt? | QAR8NE
+Kann ich mit dem Telefon [GXJCWK] auch laut telefonieren? | True
+Welches Format unterstützt der Drucker [09XH0Q]? | A5
+Welche Ausgabeformate sind für den Drucker [J4BED2] hinterlegt? | A4, A5, B5
+Welche Endgeräte sind über die Dose [RDHN26X3] mit dem Netzwerk verbunden? | QT6L98;3HWBF9
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [HV2CHI2EBAHHXL] ausfällt? | 9DCZS0
+Wie groß ist die Grundfläche vom Raum [R 009]? | 63.741
+Welche Endgeräte sind von einem Ausfall von Patchpanel [793QCJ1P7EM2C6] betroffen? | IK223S
+Welche Patchpanels sind mit der Switch [ULE1YWVRUKI7] verbunden? | DN5CCPIT2EL632;0ZGHAIC3KB76ES
+Welche Endgeräte sind an das Patchpanel [0ZGHAIC3KB76ES] angeschlossen? | PRUVY8;9V2N3W;ST44IX
+Durch welches Patchpanel läuft die Verbindung von Dose [QFDQI6LF]? | KPACMWKSTFU2V1
+Welche PCs stehen in Raum [R 065]? | KP7T2E
+Mit welchem Switch ist die Dose [4Z6I37A6] verbunden? | 0XYKZFSLS3YK
+Welche Endgeräte verlieren die Verbindung wenn Dose [YV7TYDP9] abgeklemmt wird? | 0UBS1W;RUNU6P
+Gibt es in Raum [R 240] noch freie Dosen? | 5GSXQQOO
+Mit welchem Switch ist die Dose [9CD3B9MW] verbunden? | CU51BT6VK37N
+Welche Endgeräte sind über die Dose [YFKW9OI7] mit dem Netzwerk verbunden? | GC9TF9;Y7H0JD;DUZR8K
+Welche Endgeräte sind über die Dose [SLD9UNT2] mit dem Netzwerk verbunden? | WZOJ30
+Durch welches Patchpanel läuft die Verbindung von Dose [X5C798E9]? | CJC5X336EN1BHU
+Ist die Dose [XVC2SBVR] bis zum Switch durchgeschaltet? | HTFFKUH11HTM
+Wie lautet die Adresse vom Gebäude [CLI2C2HD]? | QHYCGS6O Str. 51
+Durch welches Patchpanel läuft die Verbindung von Dose [8JF4EPHI]? | 2W51R8C5VM7951
+In welchem Format kann Drucker [MUDAOE] drucken? | A5
+Welche Endgeräte verlieren die Verbindung wenn Dose [NNSWKIIL] abgeklemmt wird? | 77QT9S;K392K5
+Welche Endgeräte sind von einem Ausfall von Patchpanel [IUS6AQIDVPU9FQ] betroffen? | 6FF9V0;TACLTW
+Durch welches Patchpanel läuft die Verbindung von Dose [WZVWHTUQ]? | CNQ87SXY9FIA1Z
+Welche Endgeräte sind über die Dose [D5B5TZNB] mit dem Netzwerk verbunden? | 2GGDOS;706JJL;ZWZZOV;JUDLRS
+Welche Endgeräte verlieren die Verbindung wenn die Dose [Q9OA8A0X] ausfällt? | WN065S
+Zu welchem Patchpanel gelange ich von Dose [72ELV92F]? | 00F3T5PVUFRPV7
+An welches Patchpanel ist die Dose [700A7CKI] angeschlossen? | G1OHMEH1KO2SCM
+Mit welchem Switch ist die Dose [QHG7JYOM] verbunden? | DKXKM2SKUHL1
+Sind an die Switch [9H8EKLRZYSNF] Telefone angeschlossen? | 4SW7MM;H9ZUPY;C17RS0
+Welche Dose in Raum [R 245] ist unbelegt? | M5OZ7UF0
+Wie groß ist die Grundfläche vom Raum [R 038]? | 101.923
+Kann ich mit dem Telefon [0YG3R2] auch laut telefonieren? | True
+Kann ich mit dem Telefon [TQSP3P] auch laut telefonieren? | False
+Welche Endgeräte sind über die Dose [53UYDRSG] mit dem Netzwerk verbunden? | KDUORF;QG2M0A
+Zu welchem Patchpanel gelange ich von Dose [6BRFBBYD]? | XHN6N9YDGU6DOY
+Mit welchem Switch ist die Dose [1S6ZS7NO] verbunden? | ZA0RZPMPSOQ3
+Durch welches Patchpanel läuft die Verbindung von Dose [B5CJLN23]? | 6EY4PVXTGISN16
+Welche Auflösung unterstützt der PC [YUQS5E]? | 1600x900
+Welche Endgeräte verlieren die Verbindung wenn Dose [X2YY7DL1] abgeklemmt wird? | XUHR16;J27MHY;8NQQTP
+Hat das Telefon [SOTM7O] einen eingebauten Lautsprecher? | False
+Welche Auflösung unterstützt der PC [G7BQZQ]? | 1366x768
+Gibt es in Raum [R 095] noch freie Dosen? | WKXCKL3M
+An welches Patchpanel ist die Dose [YQ7YUMIW] angeschlossen? | 6TEMAJ5U3IS7UF
+Zu welcher Switch führt das Ethernetkabel von PC [DIHPUM]? | GC24KAKQ6EWE
+Welche Endgeräte sind von einem Ausfall von Patchpanel [6EY4PVXTGISN16] betroffen? | DP5XKV;TATYL8
+Wie groß ist die Grundfläche vom Raum [R 150]? | 199.888
+An welches Patchpanel ist die Dose [0P3UKHS7] angeschlossen? | K1KQ3JNETEMJEF
+Welche Ausgabeformate sind für den Drucker [ZM60XF] hinterlegt? | A5
+Ist die Dose [JMWMQKU6] bis zum Switch durchgeschaltet? | 0XYKZFSLS3YK
+Welche Endgeräte verlieren die Verbindung wenn Dose [HJSEEDTS] abgeklemmt wird? | 069DHF;SRILXV
+Durch welches Patchpanel läuft die Verbindung von Dose [R06XHUMD]? | 7U0DZAVS0I1E9W
+Gibt es in Raum [R 196] noch freie Dosen? | 4ZS69TT6
+Welche Dose in Raum [R 175] ist unbelegt? | HCC8LCUP
+An welches Patchpanel ist die Dose [6HU17NK5] angeschlossen? | SBXB4WX2CMUQ31
+Zu welchem Switch gelange ich über die Dose [8I549L4E]? | O394LRSNZLPV
+An welches Patchpanel ist die Dose [TNIZUU84] angeschlossen? | 74XS9BC0UKPCM0
+An welche Dose ist der Drucker [L8T5QE] angeschlossen? | 3DW439BF
+Zu welcher Dose läuft das Kabel von Drucker [5E3CNW]? | YKR6S1PM
+Zu welchem Switch führt die Verbindung von Dose [0QQHQY6X]? | 9H8EKLRZYSNF
+Welche Patchpanels wären von einer fehlerhaften Switch [7RRQR45GWC3A] betroffen? | KPACMWKSTFU2V1
+An welchen Switch ist die Dose [O799YC1C] angeschlossen? | PM2NN74P41FM
+Welche Endgeräte verlieren die Verbindung wenn Dose [ZA0IGAGW] abgeklemmt wird? | VTXY2U;F2AUF6;EUG7EV
+An welchen Switch ist die Dose [RH6C8PHA] angeschlossen? | X2VG7M8CAT4D
+Was ist die maximale Auflösung von [1XCKY7]? | 1280x720
+Welche Endgeräte verlieren die Verbindung wenn die Dose [KNM3PNHA] ausfällt? | RB6L9E;H8FH1A;882VGU
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [GNRL3TATO93RG9] ausfällt? | 7HHOE6;RTU5C4;4H4GUQ;UTEJOL;ZWOJ73
+Welche Endgeräte sind an das Patchpanel [6TEMAJ5U3IS7UF] angeschlossen? | 7K06YE;BYK35X;M4DKD9;BVE1KF;T1NLO7;WVKU99;OGFPJF;ZUAJ72
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [C9PDB60E8L1H]? | TODO
+An welches Patchpanel ist die Dose [6IEYT1VA] angeschlossen? | 3QG7P2305TDRWR
+An welche Switch hängt der PC [IOMYJ2]? | R2GN5WJEEYR6
+Welche Endgeräte sind über die Dose [DEADG1IO] mit dem Netzwerk verbunden? | 9HI55G;YGO6M3;7KC4MM;OD5T0V
+Zu welcher Dose läuft das Kabel von Drucker [71ZILW]? | H5W561TR
+Kann ich mit dem Telefon [W93ND7] auch laut telefonieren? | True
+Durch welches Patchpanel läuft die Verbindung von Dose [4ZS69TT6]? | DS3TI4I24R9ORX
+Welche Endgeräte kommunizieren über Patchpanel [IUS6AQIDVPU9FQ]? | 6FF9V0;TACLTW;F28WCU
+Zu welchem Switch gelange ich über die Dose [NBHNUV1L]? | M7ZSG021I44M
+An welches Patchpanel ist die Dose [66D14QDO] angeschlossen? | 42DX4ZE3AIXV4R
+Über welche Verbindung ist PC [VCLHSU] mit PC TG2GL1 verbunden? | TG2GL1
+Wie groß ist die Grundfläche vom Raum [R 242]? | 37.694
+Durch welches Patchpanel läuft die Verbindung von Dose [CMAYT6ZV]? | S1U8Q1R1F1V629
+In welchen Schrank- oder Patchgruppen ist der Schrank [H8ISMOU7610R] enthalten? | TODO
+Welche Endgeräte sind an das Patchpanel [I04ZXASKTQ6XV5] angeschlossen? | F37I9G;QXNAOJ;CPBLRG;LOW3CG;HXJWFE
+Welche Endgeräte verlieren die Verbindung wenn die Dose [LZ0VNGQ7] ausfällt? | VEXC4M
+Welche Endgeräte verlieren die Verbindung wenn die Switch [R5SP6S0YEVZ8] ausfällt? | JFFOCV;9UWESD;MR6E7O;LFOFCL;QWG3KO;3T14LS;TJEHD6;06F670;OMH3MJ;2KVY4C;C973UI;ZQOITC;APLGKL;AZD4EU
+An welche Dose ist der Drucker [VB0X62] angeschlossen? | 66D14QDO
+Welche Größe ist für den Raum [R 140] hinterlegt? | 37.754
+Welche Endgeräte sind über das Patchpanel [A7LC3EIE9FZG2Y] mit dem Netzwerk verbunden? | 2SY3D0;S83QYL;VLVKVZ;26RCMB;OPWSUN;DI3HGY
+Gibt es einen Signalweg von PC [02RK3Z] zu PC DY7JBE? | DY7JBE
+Welche Patchpanels sind mit der Switch [928CZX8GO2U4] verbunden? | HEE454CKW4XK7O
+Zu welchem Switch führt die Verbindung von Dose [XL39BEM8]? | EC50W4F5IT42
+Welche Endgeräte sind von einem Ausfall der Dose [ODKTNJ5I] betroffen? | XH8XUG
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [XV69253YU232]? | TODO
+An welches Patchpanel ist die Dose [6MGRGZTZ] angeschlossen? | CNQ87SXY9FIA1Z
+Über welche Switch läuft die Verbindung von PC [94QUH3]? | FXRWOQKZYS9V
+Ist die Dose [AOEAJSA3] bis zum Switch durchgeschaltet? | GIQ4BG0OOHYQ
+Über welche Dose läuft die Verbindung vom Drucker [UZ524L]? | P1RIJFFN
+Welche Auflösung unterstützt der PC [C5SRT8]? | 2560x1440
+Welche Endgeräte verlieren die Verbindung wenn die Switch [DKXKM2SKUHL1] ausfällt? | 7HHOE6;RTU5C4;7YXXH0;4H4GUQ;E36FNA;1PQXVB;UTEJOL;ZN862X;ZWOJ73
+Welche Auflösung darf der Bildschirm den ich an den PC [QAR8NE] anschließe maximal haben? | 1366x768
+An welches Patchpanel ist die Dose [VBVGR5ZU] angeschlossen? | ONDC935SL5529X
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [FEGDPCAZZRVQN5] ausfällt? | JZ85A3;1GYOSO;AEHKU9;FM3055;B2IYSJ;38J8FA;ZS4080;O8ZQNA;V8L4GI
+Der Raum [R 100] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 166.827
+Welche Endgeräte sind von einem Ausfall der Dose [RXBK6XTB] betroffen? | DWDC4R;SWBO11
+Durch welches Patchpanel läuft die Verbindung von Dose [QHG7JYOM]? | 86X0DO8ES8YFER
+Gibt es in Raum [R 122] noch freie Dosen? | VJ62EF0X
+Der Raum [R 040] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 90.135
+Gibt es einen Signalweg von PC [6PWAKX] zu PC 02RK3Z? | 02RK3Z
+Zu welchem Switch führt die Verbindung von Dose [FZFJGC3W]? | HIQ90CG7JEKB
+Zu welchem Patchpanel gelange ich von Dose [0SAMZ0UT]? | 793QCJ1P7EM2C6
+Mit welchem Switch ist die Dose [BYXIVA1B] verbunden? | M7ZSG021I44M
+Welche Patchpanel verlieren die Verbindung wenn die Switch [AMDFTMPOPYA2] ausfällt? | 1H0UI3HIBDFISM
+Gibt es in Raum [R 231] noch freie Dosen? | SKA51OG1;7RLMVCC0
+Welche Auflösung unterstützt der PC [XELU79]? | 1600x900
+Ist die Dose [BIDCROOY] bis zum Switch durchgeschaltet? | MY4AM9453W22
+Welche Endgeräte verlieren die Verbindung wenn die Dose [SHALTOMA] ausfällt? | IOMYJ2;Q2PT1D
+Welche Endgeräte sind von einem Ausfall der Dose [TNIZUU84] betroffen? | NBO9N5;02RK3Z;6PWAKX;MR8MBH;XJWV99
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [2W51R8C5VM7951] ausfällt? | HX8N3W;LTFMZC;Q61S1O;FY6D5S
+Welche Größe ist für den Raum [R 076] hinterlegt? | 86.247
+Welche PCs stehen in Raum [R 074]? | LH967B
+Ist die Dose [KMKLBFO3] bis zum Switch durchgeschaltet? | 89T6CKMKEERQ
+Welche Endgeräte sind über die Dose [5E9FSZVM] mit dem Netzwerk verbunden? | 3KDQFE;8RUFO2;F0FYKR;D60T4A
+An welche Dose ist der Drucker [M1P4T7] angeschlossen? | SI39WCQC
+Welche Endgeräte verlieren die Verbindung wenn die Dose [MZZSME0X] ausfällt? | VLVKVZ;26RCMB;S83QYL
+Welche Dose in Raum [R 120] ist unbelegt? | B5C582BG;FXWDGV9P
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [8XA53P8E8L51]? | TODO
+Durch welches Patchpanel läuft die Verbindung von Dose [7RLMVCC0]? | TIDRGQUGTXS1SA
+Zu welchem Switch gelange ich über die Dose [3Q97SJTA]? | EC50W4F5IT42
+Gibt es in Raum [R 036] noch freie Dosen? | 7H1RSBKZ;2ETYBTA5
+Ist die Dose [0DERG06Z] bis zum Switch durchgeschaltet? | M88AUOFYPLTE
+Zu welchem Patchpanel gelange ich von Dose [NORYVW7B]? | U5XQI1BXIWO80P
+An welches Patchpanel ist die Dose [HLR0COUF] angeschlossen? | 6EY4PVXTGISN16
+Über welche Verbindung ist PC [VYDFL8] mit PC SKCLX6 verbunden? | SKCLX6
+An welchen Switch ist die Dose [M54DXH4V] angeschlossen? | 7W6JU8F2BDS0
+Welche Endgeräte sind über das Patchpanel [8478RSXK3U9Y15] mit dem Netzwerk verbunden? | 58NP7F
+Zu welchem Switch führt die Verbindung von Dose [G549BO34]? | GC24KAKQ6EWE
+Über welche Dose läuft die Verbindung vom Drucker [9V2N3W]? | E05U0ZM9
+Wie groß ist die Grundfläche vom Raum [R 227]? | 96.36
+Welche Dosen in Raum [R 001] sind noch frei? | 6IN6ZZ3M;WWUV8INX
+Welche Endgeräte verlieren die Verbindung wenn Dose [Y074GP9H] abgeklemmt wird? | FOVZ0R
+Welche Endgeräte sind an das Patchpanel [WPRIEV18OKL869] angeschlossen? | FJK2Z7;02K9OL;B9Z0OQ;DB1K8U;II51KH;QTP45Y;YPWOSL;FTR0ZB
+An welche Switch hängt der PC [WVKU99]? | 1DK31K22XRCO
+An welches Patchpanel ist die Dose [6PE734TA] angeschlossen? | 8478RSXK3U9Y15
+Hat das Telefon [UTEJOL] einen eingebauten Lautsprecher? | False
+An welchen Switch ist die Dose [BFFJQ2GI] angeschlossen? | AG8LRHI2T215
+Welche Endgeräte sind über die Dose [8JF4EPHI] mit dem Netzwerk verbunden? | Q61S1O;FY6D5S
+Der Raum [R 233] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 115.204
+Welche Endgeräte sind von einem Ausfall der Dose [I4ENWY84] betroffen? | AFAFDS
+Wie groß ist die Grundfläche vom Raum [R 246]? | 161.556
+Welche Endgeräte verlieren die Verbindung wenn Dose [XGR35QE3] abgeklemmt wird? | JO4TZZ
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [EB9046QVBL0H2Q] ausfällt? | XR1F6C;Q73DOU;XMMIUQ;6IUB2X
+Über welche Switch läuft die Verbindung von PC [XQXI21]? | A1FP75ZMX7MS
+Welche Endgeräte verlieren die Verbindung wenn Dose [PSJPN7T8] abgeklemmt wird? | AWXO3Y
+Welche Dosen in Raum [R 049] sind noch frei? | MOWD0I6N
+Welche Endgeräte sind über das Patchpanel [T1PQSSFRY94MOR] mit dem Netzwerk verbunden? | D5FN0N;7OUVRF
+Durch welches Patchpanel läuft die Verbindung von Dose [Q8SYKE8F]? | L5ZA99QU8RBOYB
+Der Raum [R 153] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 85.19
+Welche Patchpanels wären von einer fehlerhaften Switch [WWAPHZSP329M] betroffen? | 0745R2487XBIAF
+Welche Endgeräte sind über das Patchpanel [42DX4ZE3AIXV4R] mit dem Netzwerk verbunden? | 45EW25;EAOD9Q;A2ZT2D;CE5WWX;S7DJ9X;VB0X62
+An welches Patchpanel ist die Dose [BFFJQ2GI] angeschlossen? | ZQ1QBZ4PXZ3VW2
+An welchen Switch ist die Dose [HLR0COUF] angeschlossen? | 1DK31K22XRCO
+Zu welchem Patchpanel gelange ich von Dose [K189MYHP]? | 1H0UI3HIBDFISM
+Welche Endgeräte sind von einem Ausfall von Patchpanel [RLUA906J7TXWEU] betroffen? | LZ3Q8T;UNPBDU;R4G7OW
+Hat das Telefon [4ZLDI4] einen eingebauten Lautsprecher? | True
+Zu welchem Switch führt die Verbindung von Dose [IQKLBGBC]? | A1FP75ZMX7MS
+Durch welches Patchpanel läuft die Verbindung von Dose [SI39WCQC]? | RZCGFUPCWLPK95
+Welche Endgeräte kommunizieren über Patchpanel [VL675B41EOBCXZ]? | CTGBD4;WZOJ30
+Welche Endgeräte sind über die Dose [72ELV92F] mit dem Netzwerk verbunden? | 3CO3CS;XRPGZX;2W5CAT
+Welche Telefone haben eine Verbindung zur Switch [HTFFKUH11HTM]? | 0I48S5;6IUB2X
+Nenne mir den Signalweg von PC [XJWV99] zu PC 6PWAKX. | 6PWAKX
+Gibt es in Raum [R 247] noch freie Dosen? | WZVWHTUQ
+Welche Auflösung unterstützt der PC [45MJNB]? | 1600x900
+Durch welches Patchpanel läuft die Verbindung von Dose [H5W561TR]? | MXDZLJXIAY9AY5
+Welche Endgeräte sind von einem Ausfall der Dose [8WOMUTZF] betroffen? | QWG3KO;3T14LS
+Nenne mir den Signalweg von PC [EYXINC] zu PC FOQDQQ. | FOQDQQ
+An welches Patchpanel ist die Dose [CUXI6ZXL] angeschlossen? | GNRL3TATO93RG9
+Welche Endgeräte verlieren die Verbindung wenn die Dose [MOWD0I6N] ausfällt? | HZZ6YY
+Zu welchem Patchpanel gelange ich von Dose [AOEAJSA3]? | F4NU9842D9W6I6
+Ich bin im Raum [R 123]. Welche PCs sind hier hinterlegt? | HY643P
+Welche Endgeräte verlieren die Verbindung wenn Dose [CUXI6ZXL] abgeklemmt wird? | 7HHOE6;4H4GUQ
+Zu welchem Patchpanel gelange ich von Dose [KE8G1E2V]? | 0RRL9BVMLE3VJH
+Nenne mir den Signalweg von PC [T1NLO7] zu PC WVKU99. | WVKU99
+Zu welchem Switch führt die Verbindung von Dose [SF6AO63M]? | FXRWOQKZYS9V
+Welche Endgeräte sind von einem Ausfall der Dose [M8XRPD8J] betroffen? | P1NC2R;ULRFGA
+An welche Switch hängt der PC [Q2PT1D]? | R2GN5WJEEYR6
+Welche Ausgabeformate sind für den Drucker [FLE8OW] hinterlegt? | A4
+Ist die Dose [DITEMQ8I] bis zum Switch durchgeschaltet? | AC1OEC0L5572
+Zu welchem Patchpanel gelange ich von Dose [OM13JDOV]? | KTVZ1VU86QMEAX
+An welchen Switch ist die Dose [D7WKMFE9] angeschlossen? | TBWKJHRMUUXA
+Zu welchem Switch führt die Verbindung von Dose [UP8SOC57]? | T1J7ECVKYSZY
+Mit welchem Switch ist die Dose [BUQXG8DR] verbunden? | 9H8EKLRZYSNF
+Welche Endgeräte sind über die Dose [4NMKBB1A] mit dem Netzwerk verbunden? | K8JAJU
+Mit welchem Switch ist die Dose [8LL6YPE6] verbunden? | PM2NN74P41FM
+Welche Endgeräte sind von einem Ausfall von Patchpanel [V7EOHQI57B20G2] betroffen? | 3HWBF9;JUIT51;7YIDJE;QT6L98;1YV2AV
+An welchen Switch ist die Dose [72ELV92F] angeschlossen? | TBWKJHRMUUXA
+Wie groß ist die Grundfläche vom Raum [R 026]? | 107.121
+Durch welches Patchpanel läuft die Verbindung von Dose [M0B7ITHF]? | 2A1QOBR9KUZXLW
+Zu welcher Dose läuft das Kabel von Drucker [25YOXY]? | F3TXXOPP
+Hat das Telefon [T3FR63] einen eingebauten Lautsprecher? | False
+An welchen Switch ist die Dose [HJSEEDTS] angeschlossen? | 7WDAX5YK0AVS
+Sind an die Switch [PM2NN74P41FM] Telefone angeschlossen? | 4ZLDI4;R4G7OW
+Zu welcher Dose läuft das Kabel von Drucker [3T14LS]? | 8WOMUTZF
+Kann ich mit dem Telefon [FCIZUW] auch laut telefonieren? | True
+In welchem Format kann Drucker [F0FYKR] drucken? | A3
+Welche Dosen in Raum [R 225] sind noch frei? | 4VNL391X
+Welche Endgeräte sind von einem Ausfall der Dose [WBKGNO1X] betroffen? | L4B5EC;TBQN2I
+Kann ich mit dem Telefon [34W7RI] auch laut telefonieren? | False
+Zu welchem Switch führt die Verbindung von Dose [4OOY3FO7]? | RO023MB1QSMG
+Gibt es in Raum [R 051] noch freie Dosen? | ZPVVV1RJ
+Welche Endgeräte verlieren die Verbindung wenn die Switch [7OFJR54VE1CD] ausfällt? | 7MGXSH;XSUWUW;DGO9DP;WKECHQ;VEXC4M
+Welche Endgeräte verlieren die Verbindung wenn Dose [OVBH35XK] abgeklemmt wird? | 5L4T9I
+An welches Patchpanel ist die Dose [QTQYXMR1] angeschlossen? | 5XPUNOGDYE7K48
+An welchen Switch ist die Dose [KYECLBTR] angeschlossen? | MM7W99LUIE71
+An welches Patchpanel ist die Dose [JMWMQKU6] angeschlossen? | BQU70IZ1Z443MW
+Welche Endgeräte sind über die Dose [87I5N0IH] mit dem Netzwerk verbunden? | 0V4Q8A;QO5AL1;DFBIX8
+Zu welchem Patchpanel gelange ich von Dose [NK3GRWPH]? | WR6R3IYFM026CV
+Welche Endgeräte verlieren die Verbindung wenn Dose [B5C582BG] abgeklemmt wird? | 05ZZP7
+Welche Patchpanel verlieren die Verbindung wenn die Switch [OQB61ICZHB5O] ausfällt? | W9D1XUCUENGTWW
+Über welche Dose läuft die Verbindung vom Drucker [V8L4GI]? | XCNQ6YYQ
+Welche PCs sind über Patchpanel [JN714L9L1ALSR8] miteinander verbunden? | PC EYXINC;PC FOQDQQ
+Welche Endgeräte sind über die Dose [V8P2W94X] mit dem Netzwerk verbunden? | YUW8PP
+Hat das Telefon [DJH64L] einen eingebauten Lautsprecher? | True
+Welche Endgeräte sind von einem Ausfall von Patchpanel [A40VJHALV0D354] betroffen? | WFJWCQ;07YKH7;CMLJ2E
+Welche Endgeräte sind über die Dose [WWUV8INX] mit dem Netzwerk verbunden? | JF3776
+Welche Größe ist für den Raum [R 158] hinterlegt? | 45.249
+Welche Dose in Raum [R 233] ist unbelegt? | LDN56JJ9
+Welche Größe ist für den Raum [R 192] hinterlegt? | 62.76
+Zu welchem Patchpanel gelange ich von Dose [0QQHQY6X]? | AAADY32MXC0YLF
+Welche Größe ist für den Raum [R 148] hinterlegt? | 191.779
+Zu welchem Patchpanel gelange ich von Dose [DA9IXC48]? | 1H0UI3HIBDFISM
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [X21VG50VFO5F]? | TODO
+Welche PCs wären von einem Ausfall von Patchpanel [QNRFMNU99ULLA3] beeinflusst? | PC FYISPB;PC FLAKFI
+Zu welchem Patchpanel gelange ich von Dose [0O78G2M5]? | 688IQRYX9A553C
+Über welche Verbindung ist PC [DY7JBE] mit PC 6PWAKX verbunden? | 6PWAKX
+Der Raum [R 144] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 92.442
+Welche Größe ist für den Raum [R 056] hinterlegt? | 144.522
+Der Raum [R 092] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 38.999
+Welche Endgeräte sind an das Patchpanel [1D16EF06VQ6TN7] angeschlossen? | Q0MXXV;MTCVGY;5QUS3K;5Q38JF;94QUH3
+Welche Größe ist für den Raum [R 073] hinterlegt? | 143.347
+Zu welchem Switch gelange ich über die Dose [VCLLMCJ3]? | 0XYKZFSLS3YK
+Kann ich mit dem Telefon [SL88YS] auch laut telefonieren? | True
+Welche Endgeräte sind über die Dose [4LGLM3IZ] mit dem Netzwerk verbunden? | 5MCBVL
+Zu welcher Switch führt das Ethernetkabel von PC [VYDFL8]? | PM2NN74P41FM
+An welchen Switch ist die Dose [2LDMJ4ZM] angeschlossen? | EC50W4F5IT42
+Hat das Telefon [BGY67J] einen eingebauten Lautsprecher? | True
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [2AWUST2930TXBU] ausfällt? | KQA617;MZYT0N;DOSHI0;WQF28R;KX3I8B;ZBNIKS;7K5O23
+Über welche Verbindung ist PC [KQA617] mit PC WQF28R verbunden? | WQF28R
+Welche Endgeräte sind über die Switch [GC24KAKQ6EWE] mit dem Netzwerk verbunden? | TL6J1L;4ILUAA;V9Z6FA;N7EOQJ;AJVUP8;G09A0N;DIHPUM;2E8OBG
+Zu welchem Switch führt die Verbindung von Dose [KKXVL8OA]? | AG8LRHI2T215
+Welche Endgeräte sind über die Dose [J8QI1E22] mit dem Netzwerk verbunden? | AZ8CC1
+Ist die Dose [PUM95CEH] bis zum Switch durchgeschaltet? | FNTAVBQL9P3Q
+Zu welchem Patchpanel gelange ich von Dose [KZ3CXONR]? | AAADY32MXC0YLF
+An welchen Switch ist die Dose [4WV53BUG] angeschlossen? | 56RZGE2GIWR5
+Wie groß ist die Grundfläche vom Raum [R 245]? | 54.683
+Wie groß ist die Grundfläche vom Raum [R 159]? | 175.606
+Welche Endgeräte verlieren die Verbindung wenn Dose [YKR6S1PM] abgeklemmt wird? | 5E3CNW
+An welches Patchpanel ist die Dose [P7O3416E] angeschlossen? | VL675B41EOBCXZ
+An welches Patchpanel ist die Dose [M8XRPD8J] angeschlossen? | 2T8EAZKL673UGL
+Welche Dose in Raum [R 135] ist unbelegt? | P1RIJFFN;RPC4ACZ1;4NMKBB1A
+Der Raum [R 006] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 174.528
+Der Raum [R 196] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 111.86
+Welche Dose in Raum [R 057] ist unbelegt? | 94SA71Y0;S0N0ZS6Y
+Kann ich mit dem Telefon [TJEHD6] auch laut telefonieren? | True
+Hat das Telefon [9DCZS0] einen eingebauten Lautsprecher? | False
+Welche Endgeräte sind von einem Ausfall von Patchpanel [GVEX2VZZD5DT5Q] betroffen? | L8T5QE;SEW5N2;XPT1XK;QVDBEG;DU0UMY;D9YYLR
+Zu welchem Patchpanel gelange ich von Dose [D7WKMFE9]? | 00F3T5PVUFRPV7
+Hat das Telefon [0PULER] einen eingebauten Lautsprecher? | True
+Durch welches Patchpanel läuft die Verbindung von Dose [7UDBADQT]? | UABILVHLXBGJBG
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [0QEI5OJQTGI4KL] ausfällt? | JI2MWL;140RO5;M8YIWZ;3RN9FZ;H0SZ6Q;NHGIJI
+Welche Endgeräte verlieren die Verbindung wenn die Dose [SEKBD9WG] ausfällt? | CTGBD4
+Welche Endgeräte sind an das Patchpanel [J4QOUXDC1UXB1V] angeschlossen? | 40Z6FZ;ZM60XF;BGY67J;PZVFBD;2JZZNH;76COZZ
+Was ist die maximale Auflösung von [3623I8]? | 1920x1080
+Ist die Dose [KNM3PNHA] bis zum Switch durchgeschaltet? | RO023MB1QSMG
+Durch welches Patchpanel läuft die Verbindung von Dose [WWUV8INX]? | LTU68KJE2ZY9LV
+Welche Größe ist für den Raum [R 191] hinterlegt? | 163.461
+Welche Endgeräte sind an das Patchpanel [2T8EAZKL673UGL] angeschlossen? | P1NC2R;VSQV2I;ULRFGA
+Nenne mir den Signalweg von PC [T1NLO7] zu PC BYK35X. | BYK35X
+Zu welchem Patchpanel gelange ich von Dose [DOE7L64H]? | RLUA906J7TXWEU
+An welches Patchpanel ist die Dose [JMM0UXCD] angeschlossen? | 5BLJO0PLMRVCWZ
+Durch welches Patchpanel läuft die Verbindung von Dose [P5ELD1LA]? | ONDC935SL5529X
+Zu welchem Patchpanel gelange ich von Dose [VU4LSP3D]? | HVZ7FKI6H7APNA
+Zu welchem Patchpanel gelange ich von Dose [E6RD880A]? | LSRVA1YYNRRUTP
+Mit welchem Switch ist die Dose [TA2BG8O3] verbunden? | EC50W4F5IT42
+Welche Endgeräte kommunizieren über Patchpanel [SNMUEYLHZJK4G2]? | DKOJ7D;LYTGIR;W93ND7;YNKDQ6;BCI8PE;O2HMNI
+Durch welches Patchpanel läuft die Verbindung von Dose [POAZV1FP]? | 0QEI5OJQTGI4KL
+Welche Endgeräte verlieren die Verbindung wenn Dose [R06XHUMD] abgeklemmt wird? | T8W8JV;9BOBQX
+Welche Ausgabeformate sind für den Drucker [IP4VBZ] hinterlegt? | A3
+Wie groß ist die Grundfläche vom Raum [R 173]? | 170.336
+An welches Patchpanel ist die Dose [37ZP1A25] angeschlossen? | 3T1DV2ZQYB2S73
+Welche Größe ist für den Raum [R 116] hinterlegt? | 164.28
+Welche Endgeräte sind über die Dose [J08GA7F1] mit dem Netzwerk verbunden? | JFFOCV;2KVY4C;TJEHD6
+Was ist die maximale Auflösung von [XQXI21]? | 1600x900
+Welche Endgeräte sind über die Dose [GZ0QJI1Q] mit dem Netzwerk verbunden? | Y3H66C;ZDU9GG
+Welche Endgeräte kommunizieren über Patchpanel [4T7HZDEW7PTS10]? | YTEE09;HZZ6YY
+Welche Endgeräte sind an das Patchpanel [LSRVA1YYNRRUTP] angeschlossen? | G53H0T;PDEXA7;1S5O0R
+Mit welchem Switch ist die Dose [SEBYUYUE] verbunden? | NUIUZXRIGVAG
+Welche Endgeräte verlieren die Verbindung wenn die Dose [7RLMVCC0] ausfällt? | RC1W4K
+Welche Endgeräte sind von einem Ausfall der Dose [M0B7ITHF] betroffen? | LNS6GG;00GVKR;ET9T75;4BH7J5
+Welche Endgeräte sind von einem Ausfall der Dose [ZPVVV1RJ] betroffen? | Q52LSO
+Über welche Dose läuft die Verbindung vom Drucker [ZQOITC]? | J23FRHIX
+Nenne mir den Signalweg von PC [DY7JBE] zu PC XJWV99. | XJWV99
+Durch welches Patchpanel läuft die Verbindung von Dose [222L6XLE]? | HEE454CKW4XK7O
+Welche Endgeräte verlieren die Verbindung wenn Dose [UO9GXPWU] abgeklemmt wird? | VSQV2I
+Durch welches Patchpanel läuft die Verbindung von Dose [XCNQ6YYQ]? | FEGDPCAZZRVQN5
+Zu welchem Switch gelange ich über die Dose [OM13JDOV]? | A1FP75ZMX7MS
+Welche Endgeräte sind von einem Ausfall der Dose [TFY8LAE3] betroffen? | MY1Y4T;TUFWSP;PUQKB5
+Gibt es in Raum [R 047] noch freie Dosen? | GLPRNCYU
+Welche Endgeräte verlieren die Verbindung wenn Dose [P1RIJFFN] abgeklemmt wird? | UZ524L
+An welches Patchpanel ist die Dose [S8CCY5RE] angeschlossen? | DS3TI4I24R9ORX
+Durch welches Patchpanel läuft die Verbindung von Dose [ZHLGEDRN]? | K1KQ3JNETEMJEF
+Ist die Dose [5GSXQQOO] bis zum Switch durchgeschaltet? | HB8I46OO9BWP
+Welche Größe ist für den Raum [R 102] hinterlegt? | 93.058
+An welches Patchpanel ist die Dose [UCYUA6JH] angeschlossen? | PW4XADO6BITV7I
+Welche Endgeräte sind an das Patchpanel [CQLLDL9LT15OVS] angeschlossen? | HDF9AI;OVR32Z
+Zu welchem Patchpanel gelange ich von Dose [YTG9RLR1]? | JBCBJIQTTV9OJ6
+In welchem Format kann Drucker [5E3CNW] drucken? | A3
+Welche Endgeräte verlieren die Verbindung wenn die Dose [ZM2EBCJH] ausfällt? | L7QXTT;656AR7
+Zu welchem Switch führt die Verbindung von Dose [7WN6V6PV]? | 7OFJR54VE1CD
+Kann ich mit dem Telefon [4UHOK2] auch laut telefonieren? | True
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [HEE454CKW4XK7O] ausfällt? | GSU6SY;5J399W;1QO1AC;XPN7PO;KEUKTO;4ZR25T;LWTPMO
+Welche Größe ist für den Raum [R 003] hinterlegt? | 197.868
+Welche Größe ist für den Raum [R 114] hinterlegt? | 74.707
+Wie groß ist die Grundfläche vom Raum [R 067]? | 149.627
+Zu welcher Dose läuft das Kabel von Drucker [DQZNRZ]? | VR9GAEZB
+In welchen Schrank- oder Patchgruppen ist der Schrank [0L40OTBOIVDU] enthalten? | TODO
+Mit welchem Switch ist die Dose [X8638QB4] verbunden? | M88AUOFYPLTE
+Nenne mir die Gruppenzugehörigkeit vom Schrank [DGIDS2CYDWJE]? | TODO
+Mit welchem Switch ist die Dose [SEKBD9WG] verbunden? | IALE3X0MM8V3
+Ist die Dose [5YA1FSMD] bis zum Switch durchgeschaltet? | CU51BT6VK37N
+Kann ich mit dem Telefon [DB1K8U] auch laut telefonieren? | True
+Was ist die maximale Auflösung von [A34ZN5]? | 1600x900
+Durch welches Patchpanel läuft die Verbindung von Dose [H2D3ZVZW]? | TWLZ7MOWE8MS1Y
+Welche Endgeräte sind von einem Ausfall der Dose [PHZD4AG4] betroffen? | 1XCKY7;BIFH11;LDNMMC
+Gibt es in Raum [R 168] noch freie Dosen? | 0GFSMVY9;G1BYAY31
+An welche Dose ist der Drucker [706JJL] angeschlossen? | D5B5TZNB
+Wie groß ist die Grundfläche vom Raum [R 068]? | 58.079
+Welche PCs stehen in Raum [R 044]? | ULRFGA
+Welche Endgeräte verlieren die Verbindung wenn die Dose [YTE34Y4F] ausfällt? | Q96WOG;Z57QO7
+Wie groß ist die Grundfläche vom Raum [R 049]? | 96.985
+Über welche Dose läuft die Verbindung vom Drucker [AZ8CC1]? | J8QI1E22
+Welche Endgeräte verlieren die Verbindung wenn Dose [THQQC2WO] abgeklemmt wird? | 45MJNB;FCIZUW
+Welche Ausgabeformate sind für den Drucker [VB0X62] hinterlegt? | A4, A5, B5
+Mit welchem Switch ist die Dose [E05U0ZM9] verbunden? | ULE1YWVRUKI7
+Welche Endgeräte verlieren die Verbindung wenn Dose [2LVI9VSC] abgeklemmt wird? | CWDNR1;J5UQ1H;NFT1YF;SE7SZC;3PA0OU
+Welche Endgeräte verlieren die Verbindung wenn die Switch [56RZGE2GIWR5] ausfällt? | N3H8TM;W5HYVY;M2WT1U;Z88JBM;EIE2V4;LVOMB6;UQKTNQ;79P8C1;ZYIM14;6GOR5P;YOWW8D;EKGT47;CCRD8S
+In welchem Format kann Drucker [BPKNAP] drucken? | A4
+An welche Switch hängt der PC [DY7JBE]? | 89T6CKMKEERQ
+An welches Patchpanel ist die Dose [DITEMQ8I] angeschlossen? | JBCBJIQTTV9OJ6
+Was ist die maximale Auflösung von [V9Z6FA]? | 1366x768
+Welche Endgeräte sind von einem Ausfall der Dose [8TKHSSA9] betroffen? | Y3KD8E;J80HNG;6FSCHB
+Der Raum [R 014] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 28.619
+Welche Dosen in Raum [R 146] sind noch frei? | 4VFKD53M
+Kann ich mit dem Telefon [XRPGZX] auch laut telefonieren? | False
+Zu welchem Patchpanel gelange ich von Dose [RW3XS78H]? | DSH96HZ1XMI68L
+Über welche Switch läuft die Verbindung von PC [LWTPMO]? | 928CZX8GO2U4
+Welche Endgeräte sind über die Switch [A1FP75ZMX7MS] mit dem Netzwerk verbunden? | 38J8FA;SE7SZC;ZS4080;1GYOSO;AEHKU9;AG67Y7;XQXI21;HJ8XCY;JZ85A3;J5UQ1H;BPKNAP;O8ZQNA;3PA0OU;CWDNR1;FM3055;PBIM16;B2IYSJ;VCLHSU;V8L4GI;TG2GL1
+Kann ich mit dem Telefon [FOVZ0R] auch laut telefonieren? | False
+Welche Endgeräte verlieren die Verbindung wenn die Dose [SFF4Q962] ausfällt? | B9Z0OQ
+Welche Endgeräte sind an das Patchpanel [74XS9BC0UKPCM0] angeschlossen? | NBO9N5;02RK3Z;6PWAKX;DY7JBE;MR8MBH;XJWV99
+An welche Switch hängt der PC [V9Z6FA]? | GC24KAKQ6EWE
+An welches Patchpanel ist die Dose [R4U4AL74] angeschlossen? | U3H9ABW83KLT7T
+Was ist die maximale Auflösung von [YQM1Z0]? | 1366x768
+Zu welchem Switch gelange ich über die Dose [53UYDRSG]? | TBWKJHRMUUXA
+Mit welchem Switch ist die Dose [0XLIFE7L] verbunden? | D7JCN7THI8RT
+Zu welchem Patchpanel gelange ich von Dose [99OR8Y5Q]? | 0QEI5OJQTGI4KL
+Welche Patchpanels sind mit der Switch [TBWKJHRMUUXA] verbunden? | ASQBA2TUFUC5JY;XD7BG24OV73TNQ;00F3T5PVUFRPV7
+Welche Endgeräte verlieren die Verbindung wenn die Dose [NORYVW7B] ausfällt? | FDJI8E;4W9V3U;0ZIFDF
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [3T1DV2ZQYB2S73] ausfällt? | DWDC4R
+Über welche Dose läuft die Verbindung vom Drucker [316M85]? | 1C4L7E7I
+Zu welchem Switch führt die Verbindung von Dose [0P3UKHS7]? | HTFFKUH11HTM
+An welchen Switch ist die Dose [XCNQ6YYQ] angeschlossen? | A1FP75ZMX7MS
+An welchen Switch ist die Dose [4LGLM3IZ] angeschlossen? | FHJVBLNLS4DN
+In welchem Format kann Drucker [Z88JBM] drucken? | A4
+Welche Endgeräte sind über die Dose [S0N0ZS6Y] mit dem Netzwerk verbunden? | IP4VBZ
+Welche Endgeräte sind über die Dose [66D14QDO] mit dem Netzwerk verbunden? | 45EW25;VB0X62
+An welches Patchpanel ist die Dose [8LL6YPE6] angeschlossen? | RLUA906J7TXWEU
+Welche Endgeräte sind von einem Ausfall der Dose [8I549L4E] betroffen? | 8MXY51
+Zu welchem Switch gelange ich über die Dose [2ETYBTA5]? | MY4AM9453W22
+Welche Patchpanels sind mit der Switch [XUD17X9O35JY] verbunden? | 8CMNN6SPL67YRE
+Welche Endgeräte sind über die Dose [E05U0ZM9] mit dem Netzwerk verbunden? | 9V2N3W;ST44IX
+An welches Patchpanel ist die Dose [NP97TT5H] angeschlossen? | A40VJHALV0D354
+Zu welchem Patchpanel gelange ich von Dose [RLEFB5ZD]? | 0XAFEJ6QMCQQCG
+Ich bin im Raum [R 246]. Welche PCs sind hier hinterlegt? | 94QUH3
+An welchen Switch ist die Dose [NEGAV15D] angeschlossen? | ULE1YWVRUKI7
+Hat das Telefon [199DUU] einen eingebauten Lautsprecher? | True
+An welchen Switch ist die Dose [4MSOOVVE] angeschlossen? | RO023MB1QSMG
+Welches Format unterstützt der Drucker [ZQOITC]? | A5
+Welche Endgeräte verlieren die Verbindung wenn Dose [JMM0UXCD] abgeklemmt wird? | 0DT702
+Hat das Telefon [9HI55G] einen eingebauten Lautsprecher? | True
+Mit welchem Switch ist die Dose [R06XHUMD] verbunden? | 9H8EKLRZYSNF
+Wie groß ist die Grundfläche vom Raum [R 024]? | 116.949
+Nenne mir den Signalweg von PC [WQF28R] zu PC KQA617. | KQA617
+Welche Größe ist für den Raum [R 125] hinterlegt? | 30.361
+Wie groß ist die Grundfläche vom Raum [R 019]? | 177.324
+Ist die Dose [EXENIJEX] bis zum Switch durchgeschaltet? | 1DK31K22XRCO
+Was ist die maximale Auflösung von [94QUH3]? | 1600x900
+Welche PCs sind über Patchpanel [74XS9BC0UKPCM0] miteinander verbunden? | PC DY7JBE;PC 02RK3Z;PC 6PWAKX;PC XJWV99
+Zu welchem Switch führt die Verbindung von Dose [0KZT4I3K]? | PM2NN74P41FM
+Nenne mir die Gruppenzugehörigkeit vom Schrank [1CFIONMS2TN7]? | TODO
+Welche Größe ist für den Raum [R 105] hinterlegt? | 120.414
+Zu welchem Switch führt die Verbindung von Dose [X8MJ8EK6]? | 56RZGE2GIWR5
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [ZQ1QBZ4PXZ3VW2] ausfällt? | ZHSRZD;AAOW1X;ROM0GV;RDIA5Y;AOWZCY;POZBAP;0QA21T;4JV9HT;56FYS8;LMZDPR
+Welche PCs stehen in Raum [R 104]? | IK223S
+An welchen Switch ist die Dose [87I5N0IH] angeschlossen? | T1J7ECVKYSZY
+Kann ich mit dem Telefon [G0TI0M] auch laut telefonieren? | True
+Welche Endgeräte sind von einem Ausfall der Dose [07C0FV2L] betroffen? | H6XSP0;ACT59C
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [CQLLDL9LT15OVS] ausfällt? | HDF9AI;OVR32Z
+Welche Endgeräte verlieren die Verbindung wenn die Dose [BIDCROOY] ausfällt? | G53H0T;1S5O0R
+Welche Größe ist für den Raum [R 085] hinterlegt? | 80.356
+Welche Endgeräte verlieren die Verbindung wenn die Dose [WDFUWGG0] ausfällt? | 5J399W;LWTPMO;4ZR25T
+Welche Größe ist für den Raum [R 226] hinterlegt? | 91.785
+An welche Switch hängt der PC [YPWOSL]? | RO023MB1QSMG
+An welchen Switch ist die Dose [PA4U0VON] angeschlossen? | R5SP6S0YEVZ8
+Ich bin im Raum [R 133]. Welche PCs sind hier hinterlegt? | Q2PT1D;IOMYJ2
+Der Raum [R 099] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 44.373
+Hat das Telefon [FJKJJC] einen eingebauten Lautsprecher? | False
+Welche Endgeräte sind von einem Ausfall der Dose [T2W80N3P] betroffen? | OQWDUD;LH967B;FV3O9U
+Welche Endgeräte sind an das Patchpanel [ZWC3IIE76GGKJJ] angeschlossen? | GC9TF9;Y7H0JD;DUZR8K
+Welche Endgeräte verlieren die Verbindung wenn Dose [10C9BM5Y] abgeklemmt wird? | 15NYK8;4ZLDI4;BYYVRL
+Welche Ausgabeformate sind für den Drucker [099VDP] hinterlegt? | A4, A5, B5
+Welche Endgeräte sind von einem Ausfall der Dose [0SAMZ0UT] betroffen? | IK223S
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [RZCGFUPCWLPK95] ausfällt? | RPU990;BAVUDM;M1P4T7
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [3T9UQ2WVLC9J6O] ausfällt? | QYIYM3;NG1FUT
+Ich bin im Raum [R 178]. Welche PCs sind hier hinterlegt? | VCLHSU;TG2GL1
+Welche Endgeräte verlieren die Verbindung wenn die Switch [AG8LRHI2T215] ausfällt? | 3HWBF9;AAOW1X;OVR32Z;JUIT51;7YIDJE;7OUVRF;ROM0GV;AOWZCY;QT6L98;HDF9AI;D5FN0N;0QA21T;4JV9HT;56FYS8;1YV2AV
+Welche PCs stehen in Raum [R 172]? | 3B8HJW
+Welche Endgeräte sind von einem Ausfall von Patchpanel [LTU68KJE2ZY9LV] betroffen? | BGFUP4;JF3776;UG0V36
+An welche Switch hängt der PC [I4M0CR]? | T1J7ECVKYSZY
+Welche Patchpanel verlieren die Verbindung wenn die Switch [HIQ90CG7JEKB] ausfällt? | 4T7HZDEW7PTS10;NQGZO1BTRDXMD2
+Mit welchem Switch ist die Dose [UMZ2WROG] verbunden? | DKXKM2SKUHL1
+Welche Patchpanel verlieren die Verbindung wenn die Switch [R2GN5WJEEYR6] ausfällt? | U3H9ABW83KLT7T
+Welche Endgeräte verlieren die Verbindung wenn Dose [KKXVL8OA] abgeklemmt wird? | 56FYS8;0QA21T
+Zu welchem Switch führt die Verbindung von Dose [B5CJLN23]? | 1DK31K22XRCO
+Zu welchem Switch führt die Verbindung von Dose [IHM4RBX0]? | FXRWOQKZYS9V
+Zu welchem Patchpanel gelange ich von Dose [ODKTNJ5I]? | 3T1DV2ZQYB2S73
+Welche PCs stehen in Raum [R 241]? | YQM1Z0;LA28PK
+Zu welchen Telefonen gelange ich von der Switch [IALE3X0MM8V3]? | DKOJ7D;WZOJ30;W93ND7
+Zu welchem Patchpanel gelange ich von Dose [KNM3PNHA]? | QNRFMNU99ULLA3
+Wie groß ist die Grundfläche vom Raum [R 109]? | 23.961
+Welche Auflösung unterstützt der PC [IOMYJ2]? | 2560x1440
+Nenne mir den Signalweg von PC [ERQ7LG] zu PC O52OKG. | O52OKG
+Welche Endgeräte sind über die Switch [EC50W4F5IT42] mit dem Netzwerk verbunden? | KQA617;MZYT0N;K8JAJU;DOSHI0;WQF28R;09XH0Q;ZYAEF9;KX3I8B;ZBNIKS;7K5O23
+Der Raum [R 186] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 62.484
+Gibt es in Raum [R 139] noch freie Dosen? | H0CP3U9A;6PE734TA;R2L6Y3F0
+Nenne mir den Signalweg von PC [L7QXTT] zu PC 656AR7. | 656AR7
+An welchen Switch ist die Dose [700A7CKI] angeschlossen? | HB8I46OO9BWP
+Welche Größe ist für den Raum [R 039] hinterlegt? | 30.253
+Welche Endgeräte sind von einem Ausfall der Dose [G549BO34] betroffen? | 73090K;DIHPUM
+In welchem Raum kann ich im Format [A5] drucken? | R 027;R 107;R 227;R 190;R 088;R 158;R 125;R 099;R 099;R 088;R 147;R 124;R 076;R 051;R 194;R 010;R 131;R 194;R 135;R 041;R 049;R 083;R 233;R 079;R 074;R 181;R 204
+Kann ich mit dem Telefon [SRILXV] auch laut telefonieren? | False
+Welche Endgeräte verlieren die Verbindung wenn Dose [VZIQ9F9T] abgeklemmt wird? | EF3HEB
+An welchen Switch ist die Dose [0HL0OD1W] angeschlossen? | 9H8EKLRZYSNF
+Welche Endgeräte verlieren die Verbindung wenn die Dose [Q4O7N80N] ausfällt? | DB1K8U;02K9OL
+Welche Ausgabeformate sind für den Drucker [D9YYLR] hinterlegt? | A4, A5, B5
+Welche Auflösung darf der Bildschirm den ich an den PC [ULRFGA] anschließe maximal haben? | 1280x720
+An welches Patchpanel ist die Dose [6QUE809H] angeschlossen? | SNMUEYLHZJK4G2
+An welches Patchpanel ist die Dose [GVJJYKQ1] angeschlossen? | 592TF0PBUOXU7T
+Der Raum [R 208] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 124.85
+Welche Größe ist für den Raum [R 187] hinterlegt? | 112.97
+Gibt es in Raum [R 072] noch freie Dosen? | RH6C8PHA;0XLIFE7L
+Gibt es in Raum [R 027] noch freie Dosen? | KZ3CXONR
+Durch welches Patchpanel läuft die Verbindung von Dose [QI2AQD55]? | WPRIEV18OKL869
+Welche Auflösung darf der Bildschirm den ich an den PC [Q2PT1D] anschließe maximal haben? | 1366x768
+Welche Endgeräte sind von einem Ausfall von Patchpanel [8CMNN6SPL67YRE] betroffen? | NHE0WP
+Kann ich mit dem Telefon [1JMDND] auch laut telefonieren? | False
+Welche Endgeräte sind von einem Ausfall der Dose [KMKLBFO3] betroffen? | DY7JBE
+Zu welchem Switch führt die Verbindung von Dose [46VPVDYS]? | M88AUOFYPLTE
+Zu welchem Switch gelange ich über die Dose [6HU17NK5]? | CU51BT6VK37N
+Welche Endgeräte sind von einem Ausfall von Switch [BSL3FDYBAGCL] betroffen? | 999LDQ;45MJNB;FCIZUW
+Zu welchem Patchpanel gelange ich von Dose [0HC7LT3A]? | 86X0DO8ES8YFER
+An welche Dose ist der Drucker [DJQ05U] angeschlossen? | 4IYBT6LD
+In welchem Format kann Drucker [803EYJ] drucken? | A3
+Der Raum [R 141] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 161.523
+Welche Endgeräte sind an das Patchpanel [BQU70IZ1Z443MW] angeschlossen? | OPNUWA;L81GOT;DJH64L;5ZR9LG
+Welche Endgeräte sind über das Patchpanel [CXH5YDV7DDSRHV] mit dem Netzwerk verbunden? | JFFOCV;9UWESD;MR6E7O;LFOFCL;QWG3KO;3T14LS;TJEHD6;06F670;OMH3MJ;2KVY4C;C973UI;ZQOITC;APLGKL;AZD4EU
+Sind an die Switch [BSL3FDYBAGCL] Telefone angeschlossen? | FCIZUW
+Ist die Dose [05PPVC6H] bis zum Switch durchgeschaltet? | T1J7ECVKYSZY
+An welchen Switch ist die Dose [QI2AQD55] angeschlossen? | RO023MB1QSMG
+Gibt es einen Signalweg von PC [WVKU99] zu PC T1NLO7? | T1NLO7
+Welche Endgeräte sind von einem Ausfall von Switch [BICDX2OJ1PMR] betroffen? | IKONKB;FLE8OW;JEIJK7
+Welche Ausgabeformate sind für den Drucker [CI2YAK] hinterlegt? | A4, A5, B5
+Über welche Verbindung ist PC [656AR7] mit PC L7QXTT verbunden? | L7QXTT
+Ist die Dose [E4WHPVNL] bis zum Switch durchgeschaltet? | 89T6CKMKEERQ
+Welche Endgeräte verlieren die Verbindung wenn die Dose [LOBTAOYH] ausfällt? | G09A0N
+Welche Patchpanels sind mit der Switch [BSL3FDYBAGCL] verbunden? | 32IHXC1QIQO6S4;WMQRJ4Z1ODZ59W
+Welche Ausgabeformate sind für den Drucker [7OUVRF] hinterlegt? | A4, A5, B5
+Welche PCs sind an das Patchpanel [2AWUST2930TXBU] angeschlossen? | PC KQA617;PC WQF28R
+Welche Dosen in Raum [R 015] sind noch frei? | WK28WO10
+Zu welchem Switch führt die Verbindung von Dose [9TTR2TNN]? | 5PZWDJVSMSGP
+Durch welches Patchpanel läuft die Verbindung von Dose [61J5F9Z6]? | 1EXK3HOIFH4V50
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [6GYVJ009YVG6]? | TODO
+An welches Patchpanel ist die Dose [2ETYBTA5] angeschlossen? | LSRVA1YYNRRUTP
+Zu welcher Dose läuft das Kabel von Drucker [099VDP]? | VU4LSP3D
+Über welche Dose läuft die Verbindung vom Drucker [EIE2V4]? | X8MJ8EK6
+Wie groß ist die Grundfläche vom Raum [R 035]? | 20.163
+Gibt es in Raum [R 008] noch freie Dosen? | LOBTAOYH
+Welche Endgeräte sind an das Patchpanel [2AWUST2930TXBU] angeschlossen? | KQA617;MZYT0N;A0ET24;DOSHI0;WQF28R;KX3I8B;ZBNIKS;7K5O23;LH9LWR
+Über welche Switch läuft die Verbindung von PC [K8JAJU]? | EC50W4F5IT42
+Wie groß ist die Grundfläche vom Raum [R 050]? | 159.666
+Welche Größe ist für den Raum [R 243] hinterlegt? | 16.297
+Hat das Telefon [JUIT51] einen eingebauten Lautsprecher? | True
+Welche Endgeräte sind von einem Ausfall der Dose [4SZ2JDTP] betroffen? | ZHSRZD;ROM0GV;RDIA5Y;POZBAP;4JV9HT
+Wie groß ist die Grundfläche vom Raum [R 209]? | 60.077
+Welche Patchpanel verlieren die Verbindung wenn die Switch [16K8IFCALJ7K] ausfällt? | 793QCJ1P7EM2C6
+Welche Größe ist für den Raum [R 223] hinterlegt? | 150.655
+An welches Patchpanel ist die Dose [S1AEKWK1] angeschlossen? | 7U0DZAVS0I1E9W
+Welche Endgeräte verlieren die Verbindung wenn die Dose [YLXR1AVM] ausfällt? | 0DNTK6
+Welche Größe ist für den Raum [R 004] hinterlegt? | 179.142
+An welche Dose ist der Drucker [Q96WOG] angeschlossen? | YTE34Y4F
+An welches Patchpanel ist die Dose [SPQVWQ5X] angeschlossen? | HEE454CKW4XK7O
+Welche Ausgabeformate sind für den Drucker [NHGIJI] hinterlegt? | A5
+Welche Endgeräte sind von einem Ausfall der Dose [WZVWHTUQ] betroffen? | NLDMCL
+An welches Patchpanel ist die Dose [UVB5KXHI] angeschlossen? | Y0HCIREZN7I3KO
+Welche Endgeräte sind von einem Ausfall von Patchpanel [3T9UQ2WVLC9J6O] betroffen? | QYIYM3;NG1FUT
+Hat das Telefon [JZ85A3] einen eingebauten Lautsprecher? | True
+In welchen Schrank- oder Patchgruppen ist der Schrank [TCJN9AZR4ZCJ] enthalten? | TODO
+Welche Dose in Raum [R 147] ist unbelegt? | GYB7MLT8;UCYUA6JH;D6S4V78A
+Welche Größe ist für den Raum [R 222] hinterlegt? | 110.712
+Welche PCs stehen in Raum [R 156]? | KQA617
+Welche Größe ist für den Raum [R 199] hinterlegt? | 60.594
+Zu welcher Dose läuft das Kabel von Drucker [Z88JBM]? | 7J9QB6IM
+Welche Größe ist für den Raum [R 112] hinterlegt? | 67.467
+In welchen Schrank- oder Patchgruppen ist der Schrank [5TI6NRLQI0BH] enthalten? | TODO
+Welche PCs sind an das Patchpanel [KTVZ1VU86QMEAX] angeschlossen? | PC VCLHSU;PC XQXI21;PC TG2GL1
+Kann ich mit dem Telefon [0SL0NB] auch laut telefonieren? | False
+Zu welchem Patchpanel gelange ich von Dose [LOBTAOYH]? | PJJ7QHXGLLATLW
+Welche Patchpanels sind mit der Switch [0XYKZFSLS3YK] verbunden? | A18HZ5J7P82W95;BQU70IZ1Z443MW
+Welche Endgeräte verlieren die Verbindung wenn die Dose [QANJMUHW] ausfällt? | 7JGZQU
+Der Raum [R 117] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 95.036
+Der Raum [R 180] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 140.087
+Mit welchem Switch ist die Dose [KQBJIKXW] verbunden? | FNTAVBQL9P3Q
+Durch welches Patchpanel läuft die Verbindung von Dose [JO07MGVC]? | 63A61XDQRUCUVV
+Welche Telefone haben eine Verbindung zur Switch [HB8I46OO9BWP]? | 9I8WEP;FOVZ0R
+Zu welchem Patchpanel gelange ich von Dose [U855RP4A]? | SBXB4WX2CMUQ31
+In welchen Schrank- oder Patchgruppen ist der Schrank [8XL7OA0EMVGF] enthalten? | TODO
+Welche Endgeräte sind über die Switch [VOBYWWEG8VQ0] mit dem Netzwerk verbunden? | RX7JB6;9F01NL;UZ524L
+Nenne mir die Gruppenzugehörigkeit vom Schrank [O9DHCNVI7PW1]? | TODO
+Was ist die maximale Auflösung von [VCLHSU]? | 1600x900
+Zu welcher Switch führt das Ethernetkabel von PC [B6NG3F]? | T1J7ECVKYSZY
+Zu welcher Dose läuft das Kabel von Drucker [MUDAOE]? | U855RP4A
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [E27A6IYKGU66]? | TODO
+Welche Dosen in Raum [R 103] sind noch frei? | G24I3FM1;VZIQ9F9T
+Mit welchem Switch ist die Dose [ARWI5G3B] verbunden? | 56RZGE2GIWR5
+In welchem Format kann Drucker [JVODQ8] drucken? | A3
+Welche Patchpanels wären von einer fehlerhaften Switch [7WDAX5YK0AVS] betroffen? | 2A1QOBR9KUZXLW
+Gibt es in Raum [R 131] noch freie Dosen? | 3ER8Q42C;M749NK22
+Wie groß ist die Grundfläche vom Raum [R 047]? | 72.895
+Welche Endgeräte verlieren die Verbindung wenn die Dose [46VPVDYS] ausfällt? | SOTM7O
+Welche Endgeräte kommunizieren über Patchpanel [H90U6P3P8THXP9]? | 73090K;DIHPUM
+Sind an die Switch [TBWKJHRMUUXA] Telefone angeschlossen? | 52A05H;XRPGZX;GXJCWK;FQO3ZX;P3XSDN
+Der Raum [R 062] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 86.732
+Welche Auflösung unterstützt der PC [EYXINC]? | 1920x1080
+Durch welches Patchpanel läuft die Verbindung von Dose [YI6B4Q9H]? | ASQBA2TUFUC5JY
+Welche Endgeräte kommunizieren über Patchpanel [CJC5X336EN1BHU]? | 4YC3CO;IA26CC
+Welche Größe ist für den Raum [R 171] hinterlegt? | 186.397
+Welche Telefone haben eine Verbindung zur Switch [1DK31K22XRCO]? | JI2MWL;ZUAJ72;3RN9FZ;M4DKD9
+In welchem Format kann Drucker [V8L4GI] drucken? | A3
+Welches Format unterstützt der Drucker [069DHF]? | A4
+Welche Endgeräte kommunizieren über Patchpanel [A40VJHALV0D354]? | WFJWCQ;07YKH7;CMLJ2E
+Welche Dose in Raum [R 004] ist unbelegt? | RHVTWPIQ;TXZMURIE
+Wie groß ist die Grundfläche vom Raum [R 197]? | 141.945
+Welche Auflösung unterstützt der PC [Y7H0JD]? | 2560x1440
+An welches Patchpanel ist die Dose [SLM3A691] angeschlossen? | I04ZXASKTQ6XV5
+Welche Endgeräte sind von einem Ausfall von Patchpanel [ASQBA2TUFUC5JY] betroffen? | 52A05H;KDUORF;ATNN0R;GXJCWK;QG2M0A;RCMOKW;FQO3ZX;P3XSDN
+Welche Endgeräte kommunizieren über Patchpanel [CPXTCU0XTX71NQ]? | RS0J0S;M2WT1U;6GOR5P
+Mit welchem Switch ist die Dose [Z82GHL0K] verbunden? | D7JCN7THI8RT
+Ich bin im Raum [R 115]. Welche PCs sind hier hinterlegt? | 02RK3Z;6PWAKX;XJWV99
+Über welche Verbindung ist PC [6PWAKX] mit PC XJWV99 verbunden? | XJWV99
+In welchem Format kann Drucker [PUYHX6] drucken? | A3
+Welche Dosen in Raum [R 043] sind noch frei? | 2LDMJ4ZM
+Gibt es in Raum [R 030] noch freie Dosen? | 4KPS24YG
+Welche Auflösung unterstützt der PC [4YC3CO]? | 1366x768
+Welche Endgeräte verlieren die Verbindung wenn die Dose [SI39WCQC] ausfällt? | BAVUDM;M1P4T7
+Kann ich mit dem Telefon [AKCT62] auch laut telefonieren? | True
+Ich bin im Raum [R 101]. Welche PCs sind hier hinterlegt? | 45MJNB
+Wie groß ist die Grundfläche vom Raum [R 015]? | 71.11
+Ich bin im Raum [R 121]. Welche PCs sind hier hinterlegt? | Z57QO7
+Welches Format unterstützt der Drucker [2KVY4C]? | A4
+Wie groß ist die Grundfläche vom Raum [R 048]? | 139.506
+Welche Endgeräte verlieren die Verbindung wenn die Dose [E1IVPD77] ausfällt? | EYXINC
+Kann ich mit dem Telefon [CHECOP] auch laut telefonieren? | True
+Durch welches Patchpanel läuft die Verbindung von Dose [826FU4HH]? | V7EOHQI57B20G2
+Durch welches Patchpanel läuft die Verbindung von Dose [OPE1DUST]? | 3T1DV2ZQYB2S73
+Welche Dosen in Raum [R 022] sind noch frei? | JMM0UXCD
+Welche Dosen in Raum [R 236] sind noch frei? | 4F3WHCLK
+Wie groß ist die Grundfläche vom Raum [R 231]? | 57.102
+Welche Endgeräte verlieren die Verbindung wenn Dose [ILL3ZX9Y] abgeklemmt wird? | Q38RCH;77TWPD
+Welche Patchpanels sind mit der Switch [VOBYWWEG8VQ0] verbunden? | 0XAFEJ6QMCQQCG;H26B2CWBWHNUTI
+Über welche Dose läuft die Verbindung vom Drucker [3PA0OU]? | 2LVI9VSC
+Der Raum [R 087] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 160.111
+Zu welchem Switch führt die Verbindung von Dose [JMM0UXCD]? | 7W6JU8F2BDS0
+Der Raum [R 122] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 86.296
+Durch welches Patchpanel läuft die Verbindung von Dose [PA4U0VON]? | CXH5YDV7DDSRHV
+Welche Größe ist für den Raum [R 029] hinterlegt? | 79.31
+An welche Switch hängt der PC [6PWAKX]? | 89T6CKMKEERQ
+Nenne mir den Signalweg von PC [DY7JBE] zu PC 02RK3Z. | 02RK3Z
+Welche Telefone haben eine Verbindung zur Switch [6AM8Y4DBY25B]? | 7EI70B;G0TI0M
+Welche Endgeräte verlieren die Verbindung wenn Dose [F3TXXOPP] abgeklemmt wird? | 0R32QQ;KP7T2E;25YOXY
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [WR6R3IYFM026CV] ausfällt? | AMUPJN
+Welche Endgeräte verlieren die Verbindung wenn die Dose [OPQA9AOE] ausfällt? | FYISPB;96GJI6;BUTGSL
+Welche PCs stehen in Raum [R 012]? | YUQS5E
+Welche Patchpanels sind mit der Switch [FZE7WCWOTXPG] verbunden? | 7BE31PAJ0MFC6K;2W51R8C5VM7951
+Zu welchem Patchpanel gelange ich von Dose [LZ0VNGQ7]? | WAPVO679KW3F5L
+Zu welchem Switch gelange ich über die Dose [ZA0IGAGW]? | O5EUUXNW4IIC
+Durch welches Patchpanel läuft die Verbindung von Dose [8WOMUTZF]? | CXH5YDV7DDSRHV
+An welches Patchpanel ist die Dose [K380J9RH] angeschlossen? | GVEX2VZZD5DT5Q
+An welches Patchpanel ist die Dose [6IN6ZZ3M] angeschlossen? | WFK09CJ6UNLGSA
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [BVNKMDY71A9BBT] ausfällt? | Q3I2BK
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [4T7HZDEW7PTS10] ausfällt? | YTEE09
+Welche PCs stehen in Raum [R 039]? | FLAKFI
+Wie groß ist die Grundfläche vom Raum [R 030]? | 28.476
+Welche Endgeräte sind über die Dose [N7DDMO2M] mit dem Netzwerk verbunden? | SZ16PV
+In welchem Format kann Drucker [OG3UT3] drucken? | A3
+Gibt es in Raum [R 090] noch freie Dosen? | 46VPVDYS;HBI25PTA
+Über welche Verbindung ist PC [FYISPB] mit PC FLAKFI verbunden? | FLAKFI
+Gibt es in Raum [R 235] noch freie Dosen? | SZ1L94YD
+Welche Dosen in Raum [R 012] sind noch frei? | 9P9JMOKR;U8ZDA9VA
+Über welche Dose läuft die Verbindung vom Drucker [KEG5MW]? | 0O78G2M5
+Durch welches Patchpanel läuft die Verbindung von Dose [GC7060NP]? | 2AWUST2930TXBU
+Welche Größe ist für den Raum [R 241] hinterlegt? | 197.006
+Wie groß ist die Grundfläche vom Raum [R 188]? | 133.072
+Mit welchem Switch ist die Dose [HCC8LCUP] verbunden? | MM7W99LUIE71
+An welches Patchpanel ist die Dose [V9POWI45] angeschlossen? | Y0HCIREZN7I3KO
+Welche Endgeräte sind über die Dose [7WN6V6PV] mit dem Netzwerk verbunden? | Z3LYSD
+An welche Dose ist der Drucker [CULDS8] angeschlossen? | G1GLBBKW
+Welche Auflösung darf der Bildschirm den ich an den PC [WVKU99] anschließe maximal haben? | 1366x768
+Welche Endgeräte sind über das Patchpanel [0ZGHAIC3KB76ES] mit dem Netzwerk verbunden? | 9V2N3W;ST44IX
+Sind an die Switch [CU51BT6VK37N] Telefone angeschlossen? | 4EDY4N;TQSP3P
+Durch welches Patchpanel läuft die Verbindung von Dose [UMZ2WROG]? | GNRL3TATO93RG9
+Welche Endgeräte sind über die Dose [PHFE2LQT] mit dem Netzwerk verbunden? | 0YG3R2;Q5U0T2;6OBQ4H;EBX7N6
+Der Raum [R 170] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 111.375
+Welche Endgeräte sind von einem Ausfall von Patchpanel [A18HZ5J7P82W95] betroffen? | Q38RCH;IE8FMT;77TWPD
+Welche Patchpanel verlieren die Verbindung wenn die Switch [ZA0RZPMPSOQ3] ausfällt? | FS6PEW407FJR3K
+Welche Größe ist für den Raum [R 219] hinterlegt? | 55.85
+Welche Patchpanels sind mit der Switch [FNTAVBQL9P3Q] verbunden? | CNQ87SXY9FIA1Z
+Kann ich mit dem Telefon [79P8C1] auch laut telefonieren? | True
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [LSRVA1YYNRRUTP] ausfällt? | G53H0T;PDEXA7;1S5O0R
+Welche Endgeräte sind von einem Ausfall von Patchpanel [ZQ1QBZ4PXZ3VW2] betroffen? | AAOW1X;ROM0GV;AOWZCY;0QA21T;4JV9HT;56FYS8
+Zu welchem Switch führt die Verbindung von Dose [LZ0VNGQ7]? | 7OFJR54VE1CD
+Welche Größe ist für den Raum [R 247] hinterlegt? | 193.922
+Wie groß ist die Grundfläche vom Raum [R 095]? | 33.992
+Welche Ausgabeformate sind für den Drucker [4LGIED] hinterlegt? | A4, A5, B5
+Welche Patchpanel verlieren die Verbindung wenn die Switch [AG8LRHI2T215] ausfällt? | V7EOHQI57B20G2;T1PQSSFRY94MOR;CQLLDL9LT15OVS;ZQ1QBZ4PXZ3VW2
+Ich bin im Raum [R 125]. Welche PCs sind hier hinterlegt? | DY7JBE;KMBMR0
+Welche Endgeräte sind von einem Ausfall von Patchpanel [I04ZXASKTQ6XV5] betroffen? | QXNAOJ;HXJWFE
+Zu welchem Patchpanel gelange ich von Dose [2VK0PK3P]? | 0XAFEJ6QMCQQCG
+Was ist die maximale Auflösung von [LH967B]? | 1600x900
+Durch welches Patchpanel läuft die Verbindung von Dose [J08GA7F1]? | CXH5YDV7DDSRHV
+An welchen Switch ist die Dose [UHFZ7LJB] angeschlossen? | M88AUOFYPLTE
+An welchen Switch ist die Dose [R1U0MLVS] angeschlossen? | NUIUZXRIGVAG
+Welche Endgeräte verlieren die Verbindung wenn die Dose [G1BYAY31] ausfällt? | YOCDDK
+Wie groß ist die Grundfläche vom Raum [R 045]? | 172.065
+Durch welches Patchpanel läuft die Verbindung von Dose [UP8SOC57]? | I8CJAUIDAJD8OG
+An welche Dose ist der Drucker [SZ16PV] angeschlossen? | N7DDMO2M
+Welche Endgeräte verlieren die Verbindung wenn die Switch [M88AUOFYPLTE] ausfällt? | RC1W4K;81FWBQ;P1M9YR;KEG5MW;O6IUCS;N1OZT2;9DCZS0;7W4YOY;8078QL;NT35H7;SOTM7O;1JMDND;199DUU
+Nenne mir den Signalweg von PC [IOMYJ2] zu PC Q2PT1D. | Q2PT1D
+Ist die Dose [SKA51OG1] bis zum Switch durchgeschaltet? | D7JCN7THI8RT
+Zu welcher Dose läuft das Kabel von Drucker [D9YYLR]? | K380J9RH
+Zu welchem Switch gelange ich über die Dose [Q3H54BNX]? | 1DK31K22XRCO
+Welche Endgeräte verlieren die Verbindung wenn Dose [A5QLCR1E] abgeklemmt wird? | 7MGXSH;DGO9DP
+Welche Endgeräte sind an das Patchpanel [RLUA906J7TXWEU] angeschlossen? | LZ3Q8T;9RP3JU;UNPBDU;R4G7OW
+Welche Endgeräte sind über die Dose [FNSL6ZX5] mit dem Netzwerk verbunden? | 2JZZNH;ZM60XF
+Welche Patchpanels wären von einer fehlerhaften Switch [RO023MB1QSMG] betroffen? | WPRIEV18OKL869;QNRFMNU99ULLA3;GVEX2VZZD5DT5Q
+Welches Format unterstützt der Drucker [HF2U25]? | A4, A5, B5
+Welche Endgeräte sind über die Dose [SG3JAVCK] mit dem Netzwerk verbunden? | A2ZT2D;S7DJ9X
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [WR6R3IYFM026CV] ausfällt? | AMUPJN;38DRF3
+Welche Endgeräte sind über die Dose [Y2GK6HTC] mit dem Netzwerk verbunden? | JU2K0N
+An welches Patchpanel ist die Dose [BYXIVA1B] angeschlossen? | ZWC9GH8DU4TWK9
+Welche Endgeräte sind von einem Ausfall der Dose [GS6BRBRS] betroffen? | 999LDQ;XY7NFW
+Durch welches Patchpanel läuft die Verbindung von Dose [WDFUWGG0]? | HEE454CKW4XK7O
+Welche Endgeräte sind über die Switch [GIQ4BG0OOHYQ] mit dem Netzwerk verbunden? | 2SY3D0;UCNVX9;S83QYL;AZ8CC1;VLVKVZ;5E3CNW;26RCMB;OPWSUN;59LPLM;DI3HGY;AMUPJN;RH4EL3
+Welche Größe ist für den Raum [R 163] hinterlegt? | 124.022
+Welche Dosen in Raum [R 082] sind noch frei? | V3JWZ8S9;KE8G1E2V;IHM4RBX0
+Kann ich mit dem Telefon [NBO9N5] auch laut telefonieren? | False
+Mit welchem Switch ist die Dose [7UDBADQT] verbunden? | D7JCN7THI8RT
+Der Raum [R 111] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 126.338
+An welche Dose ist der Drucker [OQWDUD] angeschlossen? | T2W80N3P
+Welche Auflösung unterstützt der PC [LA28PK]? | 1920x1080
+Welche PCs stehen in Raum [R 152]? | SKCLX6
+Welche Endgeräte sind über das Patchpanel [ES4SAXLXM91LS4] mit dem Netzwerk verbunden? | 34W7RI;HXMGEG;V07WSL
+Hat das Telefon [4SW7MM] einen eingebauten Lautsprecher? | True
+Mit welchem Switch ist die Dose [2IYU06NX] verbunden? | MY4AM9453W22
+Zu welchem Switch gelange ich über die Dose [RZ6K9GJX]? | GC24KAKQ6EWE
+Zu welchem Switch führt die Verbindung von Dose [OPQA9AOE]? | RO023MB1QSMG
+Welches Format unterstützt der Drucker [M1P4T7]? | A4, A5, B5
+Zu welchem Switch gelange ich über die Dose [BXM8CK0T]? | CU51BT6VK37N
+Zu welchem Switch gelange ich über die Dose [HXRNYP3A]? | AMJLWMB8SF9N
+Welche Patchpanels wären von einer fehlerhaften Switch [MM7W99LUIE71] betroffen? | DWRG7LQTYA25F3;592TF0PBUOXU7T
+Welche Endgeräte verlieren die Verbindung wenn die Dose [2TODEL26] ausfällt? | 43F9C3;DMQ266
+Gibt es in Raum [R 021] noch freie Dosen? | PUM95CEH;HLR0COUF
+Welche Auflösung darf der Bildschirm den ich an den PC [02RK3Z] anschließe maximal haben? | 1366x768
+Welche Endgeräte kommunizieren über Patchpanel [K1KQ3JNETEMJEF]? | 6Q763N;XQ830V;RZW0FE;YQM1Z0
+Welche Dosen in Raum [R 227] sind noch frei? | 4IYBT6LD
+Der Raum [R 078] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 173.003
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [EB9046QVBL0H2Q] ausfällt? | XR1F6C;Q73DOU;XMMIUQ;6IUB2X
+Mit welchem Switch ist die Dose [VR9GAEZB] verbunden? | 9H8EKLRZYSNF
+Ist die Dose [12C1ILLL] bis zum Switch durchgeschaltet? | GIQ4BG0OOHYQ
+Welches Format unterstützt der Drucker [7W4YOY]? | A3
+Zu welchem Patchpanel gelange ich von Dose [I96ZD9OV]? | K1KQ3JNETEMJEF
+Welche Endgeräte sind an das Patchpanel [AAADY32MXC0YLF] angeschlossen? | H9ZUPY;9OIOS8;QBEZV7
+Welche Größe ist für den Raum [R 091] hinterlegt? | 194.841
+Gibt es einen Signalweg von PC [AEEAW2] zu PC XW05I7? | XW05I7
+Welche Endgeräte sind von einem Ausfall von Patchpanel [JN714L9L1ALSR8] betroffen? | 9DX3VD;EYXINC;4SDD6E;GIWGCN;G0TI0M;DK5MQC;7EI70B;FOQDQQ
+Zu welchem Switch gelange ich über die Dose [QFDQI6LF]? | 7RRQR45GWC3A
+Zu welchem Switch führt die Verbindung von Dose [I96ZD9OV]? | HTFFKUH11HTM
+Durch welches Patchpanel läuft die Verbindung von Dose [A8VXX69X]? | 6TEMAJ5U3IS7UF
+Welche Größe ist für den Raum [R 046] hinterlegt? | 86.566
+An welches Patchpanel ist die Dose [0XLIFE7L] angeschlossen? | 0258POO0CI5RK0
+Durch welches Patchpanel läuft die Verbindung von Dose [TSLEY70E]? | 2VAIVGPLAORZRK
+Welche Endgeräte kommunizieren über Patchpanel [0QEI5OJQTGI4KL]? | JI2MWL;140RO5;M8YIWZ;3RN9FZ;H0SZ6Q;NHGIJI
+Welche Endgeräte verlieren die Verbindung wenn Dose [Q8SYKE8F] abgeklemmt wird? | Z4SA0G
+Kann ich mit dem Telefon [O8ZQNA] auch laut telefonieren? | True
+Welche Endgeräte sind über die Switch [PM2NN74P41FM] mit dem Netzwerk verbunden? | 18SPF3;MY1Y4T;4ZLDI4;NG1FUT;SKCLX6;BYYVRL;HF2U25;LZ3Q8T;QYIYM3;VYDFL8;PUQKB5;UNPBDU;TUFWSP;R4G7OW
+Zu welcher Switch führt das Ethernetkabel von PC [HDF9AI]? | AG8LRHI2T215
+Zu welchem Switch gelange ich über die Dose [PWY1W2IG]? | AG8LRHI2T215
+Über welche Verbindung ist PC [D2R04N] mit PC IOMYJ2 verbunden? | IOMYJ2
+Ist die Dose [D6S4V78A] bis zum Switch durchgeschaltet? | DKXKM2SKUHL1
+Wie groß ist die Grundfläche vom Raum [R 237]? | 155.32
+An welchen Switch ist die Dose [RLEFB5ZD] angeschlossen? | VOBYWWEG8VQ0
+Ist die Dose [J23FRHIX] bis zum Switch durchgeschaltet? | R5SP6S0YEVZ8
+Ist die Dose [AHRA04TF] bis zum Switch durchgeschaltet? | M7ZSG021I44M
+Welche Patchpanels wären von einer fehlerhaften Switch [89T6CKMKEERQ] betroffen? | 74XS9BC0UKPCM0
+Welche Endgeräte verlieren die Verbindung wenn die Dose [IQKLBGBC] ausfällt? | PBIM16;HJ8XCY
+An welche Dose ist der Drucker [05ZZP7] angeschlossen? | B5C582BG
+Zu welcher Switch führt das Ethernetkabel von PC [AMUPJN]? | GIQ4BG0OOHYQ
+Zu welchem Switch gelange ich über die Dose [WK28WO10]? | AC1OEC0L5572
+Welche Endgeräte kommunizieren über Patchpanel [3T1DV2ZQYB2S73]? | XH8XUG;SWBO11;DWDC4R
+In welchem Format kann Drucker [EKGT47] drucken? | A5
+Ich bin im Raum [R 233]. Welche PCs sind hier hinterlegt? | DGO9DP
+Welche Dose in Raum [R 244] ist unbelegt? | PWY1W2IG;99OR8Y5Q
+Ist die Dose [E6RD880A] bis zum Switch durchgeschaltet? | MY4AM9453W22
+Zu welchem Switch gelange ich über die Dose [NZ7B1BJR]? | HB8I46OO9BWP
+Zu welchem Patchpanel gelange ich von Dose [Q4O7N80N]? | WPRIEV18OKL869
+Der Raum [R 088] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 168.175
+Der Raum [R 154] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 57.702
+Zu welchem Patchpanel gelange ich von Dose [2IYU06NX]? | 42DX4ZE3AIXV4R
+Welche Endgeräte sind über das Patchpanel [32IHXC1QIQO6S4] mit dem Netzwerk verbunden? | 999LDQ
+Sind an die Switch [FHJVBLNLS4DN] Telefone angeschlossen? | 5MCBVL
+Nenne mir die Gruppenzugehörigkeit vom Schrank [ZZNFLGR5E5FQ]? | TODO
+Welche Auflösung unterstützt der PC [OWVYBL]? | 2560x1440
+An welchen Switch ist die Dose [ZHLGEDRN] angeschlossen? | HTFFKUH11HTM
+Welche Endgeräte verlieren die Verbindung wenn die Switch [A3T83DWOTG2I] ausfällt? | IVZCGK;0ZIFDF;4LGIED;EF3HEB;4W9V3U;FDJI8E
+Was ist die maximale Auflösung von [VYDFL8]? | 2560x1440
+Welche Endgeräte verlieren die Verbindung wenn die Dose [YYCMBNQO] ausfällt? | RCMOKW;ATNN0R
+Zu welchem Switch führt die Verbindung von Dose [GZIK464W]? | 31OPQT5X4GKV
+Gibt es in Raum [R 145] noch freie Dosen? | VFVST3DZ
+Wie groß ist die Grundfläche vom Raum [R 059]? | 42.508
+In welchem Format kann Drucker [3T14LS] drucken? | A3
+Gibt es in Raum [R 220] noch freie Dosen? | CED18DXU;4IW4UXRV
+Welches Format unterstützt der Drucker [1PQXVB]? | A4
+Wie groß ist die Grundfläche vom Raum [R 064]? | 39.911
+Welche Endgeräte verlieren die Verbindung wenn die Dose [CNOS4UUI] ausfällt? | JI2MWL;NHGIJI
+Welche Endgeräte sind über die Switch [16K8IFCALJ7K] mit dem Netzwerk verbunden? | IK223S
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [GNRL3TATO93RG9] ausfällt? | 7HHOE6;RTU5C4;4H4GUQ;UTEJOL;ZWOJ73
+Nenne mir den Signalweg von PC [02RK3Z] zu PC 6PWAKX. | 6PWAKX
+Der Raum [R 181] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 181.893
+Der Raum [R 028] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 13.018
+Welche Endgeräte sind an das Patchpanel [WAPVO679KW3F5L] angeschlossen? | 7MGXSH;XSUWUW;PI51SK;DGO9DP;WKECHQ;VEXC4M
+Zu welchem Patchpanel gelange ich von Dose [2LVI9VSC]? | KTVZ1VU86QMEAX
+Über welche Dose läuft die Verbindung vom Drucker [IVZCGK]? | 77V6XLAJ
+Welche Dose in Raum [R 211] ist unbelegt? | YKR6S1PM
+Welche Größe ist für den Raum [R 055] hinterlegt? | 30.838
+Zu welchem Switch gelange ich über die Dose [7CSZ7T19]? | PM2NN74P41FM
+Durch welches Patchpanel läuft die Verbindung von Dose [BHIXHKFZ]? | 74XS9BC0UKPCM0
+Welche Endgeräte sind an das Patchpanel [A7LC3EIE9FZG2Y] angeschlossen? | 2SY3D0;S83QYL;VLVKVZ;26RCMB;OPWSUN;DI3HGY
+Der Raum [R 130] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 187.098
+In welchem Format kann Drucker [4163SZ] drucken? | A4
+Durch welches Patchpanel läuft die Verbindung von Dose [GLPRNCYU]? | TWLZ7MOWE8MS1Y
+Welche Patchpanels wären von einer fehlerhaften Switch [CU51BT6VK37N] betroffen? | 8478RSXK3U9Y15;VLMITK47FLX4FF;SBXB4WX2CMUQ31
+Welche Endgeräte verlieren die Verbindung wenn die Dose [XVC2SBVR] ausfällt? | XMMIUQ;6IUB2X
+Sind an die Switch [NDXCLV7DUOO6] Telefone angeschlossen? | BGY67J
+Welche Dosen in Raum [R 180] sind noch frei? | WS05L5XZ
+An welches Patchpanel ist die Dose [5TI8EVGJ] angeschlossen? | J4QOUXDC1UXB1V
+Zu welchem Switch führt die Verbindung von Dose [RXBK6XTB]? | O394LRSNZLPV
+An welche Dose ist der Drucker [QT6L98] angeschlossen? | RDHN26X3
+Zu welchem Switch führt die Verbindung von Dose [WZVWHTUQ]? | FNTAVBQL9P3Q
+An welche Dose ist der Drucker [2KVY4C] angeschlossen? | J08GA7F1
+An welchen Switch ist die Dose [4SZ2JDTP] angeschlossen? | AG8LRHI2T215
+An welches Patchpanel ist die Dose [PWY1W2IG] angeschlossen? | ZQ1QBZ4PXZ3VW2
+Hat das Telefon [XPT1XK] einen eingebauten Lautsprecher? | True
+Welche Endgeräte sind von einem Ausfall von Patchpanel [586PWIKDPBGVKE] betroffen? | 0YG3R2;B6NG3F;6OBQ4H;EBX7N6;T3FR63;AOABG9;FOXM7D
+Gibt es in Raum [R 039] noch freie Dosen? | V8P2W94X;JQ9J78OC;I4ENWY84
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [MXDZLJXIAY9AY5] ausfällt? | SZ16PV;0DNTK6;71ZILW;UDU0WV
+Welche Patchpanel verlieren die Verbindung wenn die Switch [NUIUZXRIGVAG] ausfällt? | PMR9T0SQLJ6YRJ;4OVJZCXL7LDBU5;XHN6N9YDGU6DOY
+Zu welchem Switch führt die Verbindung von Dose [WYYAKQBD]? | FNTAVBQL9P3Q
+An welches Patchpanel ist die Dose [CXZSZRSG] angeschlossen? | BVNKMDY71A9BBT
+Zu welcher Dose läuft das Kabel von Drucker [QYIYM3]? | O799YC1C
+Welche Endgeräte sind von einem Ausfall von Switch [AMJLWMB8SF9N] betroffen? | 6P6QT3;T79ISD
+Welche Endgeräte verlieren die Verbindung wenn Dose [XCNQ6YYQ] abgeklemmt wird? | JZ85A3;1GYOSO;FM3055;B2IYSJ;38J8FA;ZS4080;O8ZQNA;V8L4GI
+Welche Größe ist für den Raum [R 182] hinterlegt? | 174.119
+Welche Endgeräte sind über die Dose [6PE734TA] mit dem Netzwerk verbunden? | 58NP7F
+Welche Endgeräte verlieren die Verbindung wenn die Dose [TXZMURIE] ausfällt? | VL7IIB
+Welche Endgeräte verlieren die Verbindung wenn die Switch [7WDAX5YK0AVS] ausfällt? | ET9T75;RUNU6P;0UBS1W;069DHF;4BH7J5;SRILXV
+Ist die Dose [RPC4ACZ1] bis zum Switch durchgeschaltet? | NUIUZXRIGVAG
+Welche Endgeräte sind über die Switch [D7JCN7THI8RT] mit dem Netzwerk verbunden? | 4YC3CO
+Durch welches Patchpanel läuft die Verbindung von Dose [OPQA9AOE]? | QNRFMNU99ULLA3
+An welchen Switch ist die Dose [3DW439BF] angeschlossen? | RO023MB1QSMG
+Welche Endgeräte sind an das Patchpanel [G1OHMEH1KO2SCM] angeschlossen? | BJHKJ3;RUKZXD;FOVZ0R
+An welches Patchpanel ist die Dose [P1RIJFFN] angeschlossen? | 0XAFEJ6QMCQQCG
+Welche Dosen in Raum [R 025] sind noch frei? | 7KCHVST6
+Hat das Telefon [6FSCHB] einen eingebauten Lautsprecher? | False
+Kann ich mit dem Telefon [NHE0WP] auch laut telefonieren? | True
+Welche Patchpanel verlieren die Verbindung wenn die Switch [WNRWGT7LYJ7P] ausfällt? | ZP7S05LI7XYJGR
+Welche Endgeräte sind an das Patchpanel [UBYD3OI8NQLOVC] angeschlossen? | 0PULER;U6ER30
+Welche Endgeräte verlieren die Verbindung wenn Dose [SF6AO63M] abgeklemmt wird? | 94QUH3
+Welche Patchpanels sind mit der Switch [GIQ4BG0OOHYQ] verbunden? | F4NU9842D9W6I6;231JDUPHJOX078;A7LC3EIE9FZG2Y;WR6R3IYFM026CV
+Der Raum [R 058] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 80.179
+Welche Endgeräte verlieren die Verbindung wenn die Dose [S1AEKWK1] ausfällt? | C17RS0
+Welche Ausgabeformate sind für den Drucker [KKKRHC] hinterlegt? | A5
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [1H0UI3HIBDFISM] ausfällt? | OQWDUD;MZX1M6;LH967B;BLSLPG;FV3O9U
+Welche Dose in Raum [R 213] ist unbelegt? | 37DIWND4
+Welche Endgeräte verlieren die Verbindung wenn die Switch [HTFFKUH11HTM] ausfällt? | YQM1Z0;6IUB2X;XR1F6C;XQ830V;RZW0FE;XMMIUQ;Q73DOU;0I48S5
+Zu welchem Switch führt die Verbindung von Dose [RW3XS78H]? | 5PZWDJVSMSGP
+Durch welches Patchpanel läuft die Verbindung von Dose [I4ENWY84]? | ZWC9GH8DU4TWK9
+Zu welchem Switch führt die Verbindung von Dose [222L6XLE]? | 928CZX8GO2U4
+Zu welchem Patchpanel gelange ich von Dose [EXENIJEX]? | 0QEI5OJQTGI4KL
+Nenne mir die Gruppenzugehörigkeit vom Schrank [LHN3Y07FHMGW]? | TODO
+Gibt es in Raum [R 229] noch freie Dosen? | JP6B9G3M;P5ELD1LA;Y2GK6HTC
+Der Raum [R 031] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 18.613
+Durch welches Patchpanel läuft die Verbindung von Dose [HCC8LCUP]? | DWRG7LQTYA25F3
+An welchen Switch ist die Dose [KPDIB64M] angeschlossen? | XHTPX11OFU08
+An welches Patchpanel ist die Dose [1CJN06ZM] angeschlossen? | CNQ87SXY9FIA1Z
+Zu welchem Switch führt die Verbindung von Dose [FNSL6ZX5]? | NDXCLV7DUOO6
+Welche Dosen in Raum [R 091] sind noch frei? | LZ0VNGQ7
+Welche Ausgabeformate sind für den Drucker [P1M9YR] hinterlegt? | A5
+Wie groß ist die Grundfläche vom Raum [R 238]? | 13.623
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [1EXK3HOIFH4V50] ausfällt? | AKCT62;BSKPNP;1P368P;RHWXZP;G38RIE
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [SNMUEYLHZJK4G2] ausfällt? | DKOJ7D;W93ND7;YNKDQ6;BCI8PE;O2HMNI
+Zu welchen Telefonen gelange ich von der Switch [GC24KAKQ6EWE]? | AJVUP8;2E8OBG;G09A0N
+An welches Patchpanel ist die Dose [WK28WO10] angeschlossen? | JBCBJIQTTV9OJ6
+Gibt es einen Signalweg von PC [V9Z6FA] zu PC TL6J1L? | TL6J1L
+Welche Endgeräte sind von einem Ausfall von Patchpanel [DWRG7LQTYA25F3] betroffen? | WPMRUF;3036TS
+An welches Patchpanel ist die Dose [QXUYB8LW] angeschlossen? | GY6NI5DC66I1F8
+Zu welchem Patchpanel gelange ich von Dose [LDN56JJ9]? | KLT6UXWX760MWX
+Welche Endgeräte sind von einem Ausfall von Patchpanel [4OVJZCXL7LDBU5] betroffen? | I72KSN;ALMA4R;S1M1S2
+Welche Größe ist für den Raum [R 025] hinterlegt? | 57.948
+Mit welchem Switch ist die Dose [UCYUA6JH] verbunden? | PM2NN74P41FM
+Welche Dosen in Raum [R 160] sind noch frei? | BHIXHKFZ
+Wie groß ist die Grundfläche vom Raum [R 060]? | 169.151
+In welchem Format kann Drucker [DP5XKV] drucken? | A5
+Der Raum [R 053] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 68.729
+Ist die Dose [AMWQODGE] bis zum Switch durchgeschaltet? | 56RZGE2GIWR5
+Welche Endgeräte verlieren die Verbindung wenn Dose [SLM3A691] abgeklemmt wird? | QXNAOJ;HXJWFE
+Ist die Dose [2VK0PK3P] bis zum Switch durchgeschaltet? | VOBYWWEG8VQ0
+An welches Patchpanel ist die Dose [9P9JMOKR] angeschlossen? | RZCGFUPCWLPK95
+Welche Endgeräte sind von einem Ausfall von Switch [AMDFTMPOPYA2] betroffen? | OQWDUD;MZX1M6;LH967B;BLSLPG;FV3O9U
+Zu welchem Switch gelange ich über die Dose [QXUYB8LW]? | PM2NN74P41FM
+Welche Endgeräte verlieren die Verbindung wenn Dose [SWCLXPSZ] abgeklemmt wird? | ZYAEF9;09XH0Q
+Über welche Dose läuft die Verbindung vom Drucker [DP5XKV]? | B5CJLN23
+An welches Patchpanel ist die Dose [08POB3AJ] angeschlossen? | 3RXV1KCTAFAQ6I
+Wie groß ist die Grundfläche vom Raum [R 119]? | 138.63
+Kann ich mit dem Telefon [3KDQFE] auch laut telefonieren? | False
+Wie groß ist die Grundfläche vom Raum [R 147]? | 22.62
+An welches Patchpanel ist die Dose [Q5FZ3JPQ] angeschlossen? | J4QOUXDC1UXB1V
+Zu welcher Switch führt das Ethernetkabel von PC [YUQS5E]? | NUIUZXRIGVAG
+Welche Auflösung darf der Bildschirm den ich an den PC [FOQDQQ] anschließe maximal haben? | 1920x1080
+Zu welchem Patchpanel gelange ich von Dose [M749NK22]? | RLUA906J7TXWEU
+Welche Endgeräte sind von einem Ausfall der Dose [4WV53BUG] betroffen? | CCRD8S
+Welche Auflösung unterstützt der PC [WFJWCQ]? | 1920x1080
+An welches Patchpanel ist die Dose [XL39BEM8] angeschlossen? | 2AWUST2930TXBU
+Welche Endgeräte sind über die Switch [0XYKZFSLS3YK] mit dem Netzwerk verbunden? | L81GOT;IE8FMT;Q38RCH;77TWPD;OPNUWA;DJH64L;5ZR9LG
+Wie groß ist die Grundfläche vom Raum [R 204]? | 169.166
+Ist die Dose [CUXI6ZXL] bis zum Switch durchgeschaltet? | DKXKM2SKUHL1
+Zu welchem Switch gelange ich über die Dose [CED18DXU]? | AC1OEC0L5572
+Welche Patchpanels sind mit der Switch [7W6JU8F2BDS0] verbunden? | WFK09CJ6UNLGSA;5BLJO0PLMRVCWZ
+Ich bin im Raum [R 191]. Welche PCs sind hier hinterlegt? | B6NG3F
+Ist die Dose [R2L6Y3F0] bis zum Switch durchgeschaltet? | AMDFTMPOPYA2
+Über welche Verbindung ist PC [6FF9V0] mit PC TACLTW verbunden? | TACLTW
+Zu welchem Switch gelange ich über die Dose [SPQVWQ5X]? | 928CZX8GO2U4
+Welche Endgeräte verlieren die Verbindung wenn die Dose [80VA3JRL] ausfällt? | IE8FMT
+An welches Patchpanel ist die Dose [5YA1FSMD] angeschlossen? | SBXB4WX2CMUQ31
+Über welche Dose läuft die Verbindung vom Drucker [5QUS3K]? | 5U1NK4F9
+An welches Patchpanel ist die Dose [AMWQODGE] angeschlossen? | Y0HCIREZN7I3KO
+Welche PCs stehen in Raum [R 050]? | D5FN0N
+Welche Endgeräte verlieren die Verbindung wenn die Dose [3DW439BF] ausfällt? | L8T5QE;SEW5N2;XPT1XK;QVDBEG
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [1E4ACEVMO08W5L] ausfällt? | U9TJT3
+Welche Telefone haben eine Verbindung zur Switch [O394LRSNZLPV]? | 8MXY51
+Welche Endgeräte sind von einem Ausfall von Patchpanel [DSH96HZ1XMI68L] betroffen? | PUYHX6;AQIRT2
+Hat das Telefon [0I48S5] einen eingebauten Lautsprecher? | True
+Zu welchem Patchpanel gelange ich von Dose [4VNL391X]? | U1M8I1EV6DOPIK
+Welche Endgeräte sind über die Switch [6AM8Y4DBY25B] mit dem Netzwerk verbunden? | 9DX3VD;EYXINC;4SDD6E;GIWGCN;G0TI0M;DK5MQC;7EI70B;FOQDQQ
+An welche Dose ist der Drucker [FLE8OW] angeschlossen? | HS0HLIJP
+Über welche Dose läuft die Verbindung vom Drucker [RPU990]? | 3WXC7TDB
+Zu welchen Telefonen gelange ich von der Switch [A3T83DWOTG2I]? | 4W9V3U
+Welche Patchpanels sind mit der Switch [M88AUOFYPLTE] verbunden? | MB4M3E5RPIJ32A;HV2CHI2EBAHHXL;TIDRGQUGTXS1SA;G9152DGM78X95H;688IQRYX9A553C
+Nenne mir den Signalweg von PC [BYK35X] zu PC T1NLO7. | T1NLO7
+Der Raum [R 121] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 106.623
+Welche PCs stehen in Raum [R 011]? | VYDFL8
+Gibt es in Raum [R 141] noch freie Dosen? | 1YOT3LNY
+An welches Patchpanel ist die Dose [T5S4NSYY] angeschlossen? | 0QEI5OJQTGI4KL
+Welche Dosen in Raum [R 067] sind noch frei? | EXENIJEX;4LGLM3IZ;N5PTI854
+Welche Dose in Raum [R 121] ist unbelegt? | QHG7JYOM;S1AEKWK1
+Welche Dose in Raum [R 192] ist unbelegt? | X8638QB4
+Welche Endgeräte sind von einem Ausfall der Dose [X22G7MFC] betroffen? | 803EYJ
+In welchem Format kann Drucker [M2WT1U] drucken? | A5
+Zu welchem Switch gelange ich über die Dose [0GFSMVY9]? | AMJLWMB8SF9N
+Welche Dose in Raum [R 093] ist unbelegt? | 7LF4PVLT;QL52RBAW
+Welche Endgeräte sind von einem Ausfall der Dose [TSLEY70E] betroffen? | SD8H2E
+Welche Ausgabeformate sind für den Drucker [DJQ05U] hinterlegt? | A5
+An welche Dose ist der Drucker [OMH3MJ] angeschlossen? | PA4U0VON
+Welche Dose in Raum [R 177] ist unbelegt? | N7DDMO2M
+An welchen Switch ist die Dose [SI64G53H] angeschlossen? | HB8I46OO9BWP
+Welche Dose in Raum [R 034] ist unbelegt? | 5GZJVLUO
+Durch welches Patchpanel läuft die Verbindung von Dose [SEBYUYUE]? | 4OVJZCXL7LDBU5
+Welche Endgeräte sind über die Dose [RHVTWPIQ] mit dem Netzwerk verbunden? | 9TT7ZO
+Zu welchem Switch führt die Verbindung von Dose [F8ENJVJC]? | FZE7WCWOTXPG
+Der Raum [R 134] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 134.342
+Welche Dosen in Raum [R 104] sind noch frei? | 0SAMZ0UT;UMZ2WROG
+Welche Endgeräte sind über die Dose [YI6B4Q9H] mit dem Netzwerk verbunden? | FQO3ZX;P3XSDN;GXJCWK;52A05H
+Welche Größe ist für den Raum [R 160] hinterlegt? | 27.626
+Hat das Telefon [R4G7OW] einen eingebauten Lautsprecher? | True
+Wie groß ist die Grundfläche vom Raum [R 020]? | 115.33
+Zu welchem Switch führt die Verbindung von Dose [M749NK22]? | PM2NN74P41FM
+Durch welches Patchpanel läuft die Verbindung von Dose [SLD9UNT2]? | VL675B41EOBCXZ
+Nenne mir die Gruppenzugehörigkeit vom Schrank [B2A5X6FVKNLZ]? | TODO
+Welche Dose in Raum [R 128] ist unbelegt? | 1ID26YL8
+Zu welcher Dose läuft das Kabel von Drucker [HJ8XCY]? | IQKLBGBC
+Über welche Dose läuft die Verbindung vom Drucker [59LPLM]? | AOEAJSA3
+Kann ich mit dem Telefon [UCNVX9] auch laut telefonieren? | True
+Mit welchem Switch ist die Dose [YI6B4Q9H] verbunden? | TBWKJHRMUUXA
+In welchem Format kann Drucker [1S5O0R] drucken? | A5
+Welche Endgeräte verlieren die Verbindung wenn Dose [5TI8EVGJ] abgeklemmt wird? | BGY67J;40Z6FZ
+Welche Größe ist für den Raum [R 161] hinterlegt? | 181.329
+Durch welches Patchpanel läuft die Verbindung von Dose [KQBJIKXW]? | CNQ87SXY9FIA1Z
+Der Raum [R 189] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 28.666
+Durch welches Patchpanel läuft die Verbindung von Dose [E4WHPVNL]? | 74XS9BC0UKPCM0
+An welches Patchpanel ist die Dose [XGR35QE3] angeschlossen? | V88OPPZ2WA4XT4
+Gibt es in Raum [R 159] noch freie Dosen? | 98JKO2DM
+Über welche Dose läuft die Verbindung vom Drucker [PUYHX6]? | RW3XS78H
+Zu welchem Switch führt die Verbindung von Dose [QWUKCEYV]? | M7ZSG021I44M
+Ist die Dose [QA6XW27W] bis zum Switch durchgeschaltet? | PM2NN74P41FM
+Zu welchem Switch gelange ich über die Dose [D5B5TZNB]? | FXRWOQKZYS9V
+Gibt es einen Signalweg von PC [XW05I7] zu PC AEEAW2? | AEEAW2
+Sind an die Switch [M88AUOFYPLTE] Telefone angeschlossen? | 9DCZS0;8078QL;SOTM7O;1JMDND;199DUU
+Mit welchem Switch ist die Dose [9P9JMOKR] verbunden? | 5PZWDJVSMSGP
+Welche Endgeräte sind über die Dose [J23FRHIX] mit dem Netzwerk verbunden? | APLGKL;ZQOITC
+Welche Endgeräte sind von einem Ausfall der Dose [LN853KQ7] betroffen? | B3K8CX
+Welche PCs stehen in Raum [R 096]? | D2R04N
+Hat das Telefon [BSKPNP] einen eingebauten Lautsprecher? | True
+Nenne mir den Signalweg von PC [BYK35X] zu PC WVKU99. | WVKU99
+Welche Endgeräte sind von einem Ausfall der Dose [SXEDSL6Y] betroffen? | 34W7RI;HXMGEG;V07WSL;AOG90N
+Durch welches Patchpanel läuft die Verbindung von Dose [ILL3ZX9Y]? | A18HZ5J7P82W95
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [1H0UI3HIBDFISM] ausfällt? | OQWDUD;MZX1M6;LH967B;BLSLPG;FV3O9U
+Durch welches Patchpanel läuft die Verbindung von Dose [TFY8LAE3]? | PW4XADO6BITV7I
+Was ist die maximale Auflösung von [9F01NL]? | 1280x720
+Welche Endgeräte sind von einem Ausfall von Patchpanel [ONDC935SL5529X] betroffen? | CI2YAK;VTXY2U
+In welchen Schrank- oder Patchgruppen ist der Schrank [WN9QMI2Q1FSC] enthalten? | TODO
+Kann ich mit dem Telefon [DOSHI0] auch laut telefonieren? | True
+Zu welchem Switch führt die Verbindung von Dose [10C9BM5Y]? | PM2NN74P41FM
+Welche Dosen in Raum [R 158] sind noch frei? | QWUKCEYV
+An welchen Switch ist die Dose [5TI8EVGJ] angeschlossen? | NDXCLV7DUOO6
+Zu welcher Dose läuft das Kabel von Drucker [P1M9YR]? | 15JPSAQK
+Mit welchem Switch ist die Dose [U61EO81Q] verbunden? | EC50W4F5IT42
+Welche Endgeräte sind von einem Ausfall der Dose [98JKO2DM] betroffen? | JEIJK7
+Welche Endgeräte verlieren die Verbindung wenn Dose [PA4U0VON] abgeklemmt wird? | 9UWESD;MR6E7O;LFOFCL;MBM84F;OMH3MJ;C973UI
+An welches Patchpanel ist die Dose [X22G7MFC] angeschlossen? | 4EOWJ36839KMVZ
+Welche Größe ist für den Raum [R 081] hinterlegt? | 67.041
+Welche Endgeräte sind von einem Ausfall von Patchpanel [3RXV1KCTAFAQ6I] betroffen? | D6Z3WT;LZPIWK
+Welche Endgeräte verlieren die Verbindung wenn Dose [NP97TT5H] abgeklemmt wird? | CMLJ2E
+Gibt es in Raum [R 111] noch freie Dosen? | WHJ8E875
+Zu welchem Switch gelange ich über die Dose [SFF4Q962]? | RO023MB1QSMG
+Zu welchem Patchpanel gelange ich von Dose [R4F5DUZ8]? | TWLZ7MOWE8MS1Y
+Hat das Telefon [5ZR9LG] einen eingebauten Lautsprecher? | True
+Welche PCs stehen in Raum [R 119]? | XQXI21
+Welche PCs stehen in Raum [R 040]? | ET9T75
+Über welche Verbindung ist PC [O52OKG] mit PC ERQ7LG verbunden? | ERQ7LG
+Ist die Dose [SI39WCQC] bis zum Switch durchgeschaltet? | 5PZWDJVSMSGP
+An welche Switch hängt der PC [BYK35X]? | 1DK31K22XRCO
+An welchen Switch ist die Dose [6QUE809H] angeschlossen? | IALE3X0MM8V3
+Ist die Dose [XV3IN8A4] bis zum Switch durchgeschaltet? | AMDFTMPOPYA2
+Über welche Verbindung ist PC [FJK2Z7] mit PC YPWOSL verbunden? | YPWOSL
+An welchen Switch ist die Dose [1C4L7E7I] angeschlossen? | X2VG7M8CAT4D
+Welche Endgeräte sind von einem Ausfall der Dose [7H1RSBKZ] betroffen? | AEHKU9
+Gibt es in Raum [R 099] noch freie Dosen? | E4WHPVNL
+Wie groß ist die Grundfläche vom Raum [R 195]? | 135.623
+An welchen Switch ist die Dose [YLMPX5HV] angeschlossen? | GIQ4BG0OOHYQ
+Welche Endgeräte sind über die Switch [ZA0RZPMPSOQ3] mit dem Netzwerk verbunden? | G7BQZQ
+Zu welchem Switch gelange ich über die Dose [80VA3JRL]? | 0XYKZFSLS3YK
+In welchem Format kann Drucker [EIE2V4] drucken? | A4, A5, B5
+Durch welches Patchpanel läuft die Verbindung von Dose [XV3IN8A4]? | 1H0UI3HIBDFISM
+Kann ich mit dem Telefon [UQKTNQ] auch laut telefonieren? | False
+Der Raum [R 155] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 105.835
+Welche Auflösung unterstützt der PC [HDF9AI]? | 2560x1440
+Mit welchem Switch ist die Dose [9XD09YA7] verbunden? | R2GN5WJEEYR6
+Welche Größe ist für den Raum [R 115] hinterlegt? | 149.522
+Über welche Dose läuft die Verbindung vom Drucker [J4BED2]? | UJ88YNTJ
+Welche Endgeräte sind über die Switch [FZE7WCWOTXPG] mit dem Netzwerk verbunden? | Q61S1O;HX8N3W;FY6D5S;LTFMZC;3JTATK
+Welche Endgeräte sind über das Patchpanel [CJC5X336EN1BHU] mit dem Netzwerk verbunden? | 4YC3CO
+Welche Patchpanels wären von einer fehlerhaften Switch [IALE3X0MM8V3] betroffen? | SNMUEYLHZJK4G2;VL675B41EOBCXZ
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [QNRFMNU99ULLA3] ausfällt? | H8FH1A;RB6L9E;96GJI6;BUTGSL;FLAKFI;FYISPB;MXOG3L;882VGU
+Nenne mir den Signalweg von PC [WVKU99] zu PC BYK35X. | BYK35X
+Welche Endgeräte verlieren die Verbindung wenn Dose [4ZS69TT6] abgeklemmt wird? | 70ZNEC
+Welche Größe ist für den Raum [R 054] hinterlegt? | 121.943
+An welches Patchpanel ist die Dose [WYYAKQBD] angeschlossen? | CNQ87SXY9FIA1Z
+Welche Endgeräte sind an das Patchpanel [MXDZLJXIAY9AY5] angeschlossen? | SZ16PV;0DNTK6;71ZILW;UDU0WV
+Welche Größe ist für den Raum [R 083] hinterlegt? | 133.674
+Hat das Telefon [QVDBEG] einen eingebauten Lautsprecher? | True
+An welches Patchpanel ist die Dose [0KZT4I3K] angeschlossen? | TWLZ7MOWE8MS1Y
+Mit welchem Switch ist die Dose [8CACLVPO] verbunden? | GC24KAKQ6EWE
+Über welche Dose läuft die Verbindung vom Drucker [4LGIED]? | YH0RWW67
+Welche Endgeräte sind über die Dose [826FU4HH] mit dem Netzwerk verbunden? | 7YIDJE;JUIT51;1YV2AV
+Der Raum [R 021] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 150.853
+Zu welchem Patchpanel gelange ich von Dose [9TTR2TNN]? | R14Y27X33LC58K
+Welche Endgeräte sind von einem Ausfall von Patchpanel [SBXB4WX2CMUQ31] betroffen? | 3GVE67;MUDAOE;TQSP3P;1OV7SX;EC8P78;4EDY4N;I208CT
+An welchen Switch ist die Dose [WCB5XKE7] angeschlossen? | T1J7ECVKYSZY
+Zu welchem Patchpanel gelange ich von Dose [VCLLMCJ3]? | BQU70IZ1Z443MW
+Welche Endgeräte verlieren die Verbindung wenn Dose [UVB5KXHI] abgeklemmt wird? | QMTK3J;UQKTNQ
+Welche PCs stehen in Raum [R 129]? | J80HNG
+Welche Dose in Raum [R 232] ist unbelegt? | 1DCDF56Q
+An welchen Switch ist die Dose [VFVST3DZ] angeschlossen? | 5PZWDJVSMSGP
+Welche Patchpanels wären von einer fehlerhaften Switch [PM2NN74P41FM] betroffen? | TWLZ7MOWE8MS1Y;PW4XADO6BITV7I;RLUA906J7TXWEU;GY6NI5DC66I1F8;3T9UQ2WVLC9J6O
+An welche Switch hängt der PC [FYISPB]? | RO023MB1QSMG
+Durch welches Patchpanel läuft die Verbindung von Dose [4IYBT6LD]? | 4EOWJ36839KMVZ
+Zu welchem Switch gelange ich über die Dose [X22G7MFC]? | O394LRSNZLPV
+Was ist die maximale Auflösung von [1G0UZI]? | 1280x720
+Welche Auflösung darf der Bildschirm den ich an den PC [Z57QO7] anschließe maximal haben? | 2560x1440
+Welche Endgeräte sind an das Patchpanel [5XPUNOGDYE7K48] angeschlossen? | 6P6QT3;T79ISD
+In welchen Schrank- oder Patchgruppen ist der Schrank [3ZFO5ALCC0KH] enthalten? | TODO
+Zu welchem Switch führt die Verbindung von Dose [V9POWI45]? | 56RZGE2GIWR5
+Wie viele Etagen hat das Gebäude [CLI2C2HD]? | 4
+Ich bin im Raum [R 061]. Welche PCs sind hier hinterlegt? | 1XCKY7
+Mit welchem Switch ist die Dose [DA9IXC48] verbunden? | AMDFTMPOPYA2
+An welche Switch hängt der PC [3HWBF9]? | AG8LRHI2T215
+Mit welchem Switch ist die Dose [T5S4NSYY] verbunden? | 1DK31K22XRCO
+Welche Größe ist für den Raum [R 080] hinterlegt? | 61.686
+Welche Endgeräte verlieren die Verbindung wenn Dose [X8638QB4] abgeklemmt wird? | LICVVF
+An welchen Switch ist die Dose [7KCHVST6] angeschlossen? | HTFFKUH11HTM
+Zu welchem Patchpanel gelange ich von Dose [8I549L4E]? | 4EOWJ36839KMVZ
+Welche Endgeräte sind über die Switch [CU51BT6VK37N] mit dem Netzwerk verbunden? | 3GVE67;58NP7F;MUDAOE;TQSP3P;1OV7SX;EC8P78;4EDY4N;I208CT
+Nenne mir die Gruppenzugehörigkeit vom Schrank [UHLP235OZFGI]? | TODO
+Der Raum [R 010] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 105.677
+Welche Endgeräte sind über die Dose [0HC7LT3A] mit dem Netzwerk verbunden? | NNHLQ5;E36FNA;1PQXVB
+Welche Endgeräte kommunizieren über Patchpanel [32IHXC1QIQO6S4]? | 999LDQ;XY7NFW
+Welche Endgeräte verlieren die Verbindung wenn Dose [11ESGMKT] abgeklemmt wird? | 0XDN0O;FES1K2
+Gibt es in Raum [R 170] noch freie Dosen? | 823HGLVP;D7WKMFE9
+Welche Endgeräte sind über die Dose [GLPRNCYU] mit dem Netzwerk verbunden? | 96RJYI
+Der Raum [R 103] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 186.064
+Welche Endgeräte verlieren die Verbindung wenn Dose [1TR6T6NP] abgeklemmt wird? | O8M6NG;7EJOFT
+Welche Endgeräte sind an das Patchpanel [4EOWJ36839KMVZ] angeschlossen? | DJQ05U;8MXY51;803EYJ
+Durch welches Patchpanel läuft die Verbindung von Dose [MZZSME0X]? | A7LC3EIE9FZG2Y
+An welches Patchpanel ist die Dose [YFKW9OI7] angeschlossen? | ZWC3IIE76GGKJJ
+Zu welchem Switch gelange ich über die Dose [823HGLVP]? | FZE7WCWOTXPG
+Ist die Dose [JL2EBLBO] bis zum Switch durchgeschaltet? | 6AM8Y4DBY25B
+Welche PCs sind an das Patchpanel [6TEMAJ5U3IS7UF] angeschlossen? | PC WVKU99;PC T1NLO7;PC BYK35X
+Durch welches Patchpanel läuft die Verbindung von Dose [YLXR1AVM]? | MXDZLJXIAY9AY5
+Welche Endgeräte sind von einem Ausfall der Dose [SEBYUYUE] betroffen? | I72KSN;ALMA4R;S1M1S2
+Welche Endgeräte sind über die Switch [XUD17X9O35JY] mit dem Netzwerk verbunden? | NHE0WP
+Welche Patchpanels wären von einer fehlerhaften Switch [D7JCN7THI8RT] betroffen? | 0258POO0CI5RK0;CJC5X336EN1BHU;UABILVHLXBGJBG
+Welche Dose in Raum [R 183] ist unbelegt? | 9CD3B9MW
+Wie groß ist die Grundfläche vom Raum [R 061]? | 77.075
+Welche Auflösung unterstützt der PC [SKCLX6]? | 1920x1080
+Ist die Dose [QA2OG7EK] bis zum Switch durchgeschaltet? | M88AUOFYPLTE
+Durch welches Patchpanel läuft die Verbindung von Dose [AHRA04TF]? | ZWC9GH8DU4TWK9
+Welche PCs stehen in Raum [R 117]? | WFJWCQ
+Welche PCs stehen in Raum [R 059]? | Y7H0JD
+Der Raum [R 094] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 47.915
+Zu welchem Patchpanel gelange ich von Dose [UHFZ7LJB]? | TIDRGQUGTXS1SA
+Welche Endgeräte sind über die Dose [2LDMJ4ZM] mit dem Netzwerk verbunden? | DOSHI0
+Welche PCs stehen in Raum [R 099]? | HDF9AI;4YC3CO
+An welche Dose ist der Drucker [8Q26ME] angeschlossen? | DITEMQ8I
+Welche Dosen in Raum [R 074] sind noch frei? | J8QI1E22;4FP64V5Z
+Zu welchem Patchpanel gelange ich von Dose [J23FRHIX]? | CXH5YDV7DDSRHV
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [DS3TI4I24R9ORX] ausfällt? | 87E1WW;IP4VBZ;OGU8ZA
+Welche Ausgabeformate sind für den Drucker [8Q26ME] hinterlegt? | A3
+An welches Patchpanel ist die Dose [ZA0IGAGW] angeschlossen? | ONDC935SL5529X
+Welche PCs stehen in Raum [R 153]? | 9F01NL
+Welche Endgeräte sind von einem Ausfall der Dose [4IYBT6LD] betroffen? | DJQ05U
+Welche Endgeräte verlieren die Verbindung wenn die Dose [YQ7YUMIW] ausfällt? | WVKU99;7K06YE;BYK35X;BVE1KF
+Ist die Dose [SQ8WKLRQ] bis zum Switch durchgeschaltet? | ULE1YWVRUKI7
+Zu welchem Patchpanel gelange ich von Dose [RTS99MUH]? | KTVZ1VU86QMEAX
+An welches Patchpanel ist die Dose [U8ZDA9VA] angeschlossen? | 1E4ACEVMO08W5L
+Durch welches Patchpanel läuft die Verbindung von Dose [SGZHKOE7]? | 8R5PJ9CTQLBX9T
+Zu welchem Switch führt die Verbindung von Dose [8WOMUTZF]? | R5SP6S0YEVZ8
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [H90U6P3P8THXP9] ausfällt? | DIHPUM
+An welches Patchpanel ist die Dose [4WV53BUG] angeschlossen? | LQEHO8MI67LIWL
+Mit welchem Switch ist die Dose [GC7060NP] verbunden? | EC50W4F5IT42
+Kann ich mit dem Telefon [AZD4EU] auch laut telefonieren? | False
+Durch welches Patchpanel läuft die Verbindung von Dose [QWUKCEYV]? | ZWC9GH8DU4TWK9
+Mit welchem Switch ist die Dose [CMAYT6ZV] verbunden? | 56RZGE2GIWR5
+Durch welches Patchpanel läuft die Verbindung von Dose [GS6BRBRS]? | 32IHXC1QIQO6S4
+Ich bin im Raum [R 006]. Welche PCs sind hier hinterlegt? | LFOFCL
+Welche Endgeräte sind von einem Ausfall von Patchpanel [2W51R8C5VM7951] betroffen? | HX8N3W;LTFMZC;Q61S1O;FY6D5S
+Hat das Telefon [CMLJ2E] einen eingebauten Lautsprecher? | False
+Nenne mir den Signalweg von PC [EFD9IG] zu PC ERQ7LG. | ERQ7LG
+Welche Endgeräte kommunizieren über Patchpanel [MB4M3E5RPIJ32A]? | NT35H7;ZJQXSD;199DUU
+Ist die Dose [NORYVW7B] bis zum Switch durchgeschaltet? | A3T83DWOTG2I
+Der Raum [R 210] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 26.637
+Zu welchem Patchpanel gelange ich von Dose [YE76O8HT]? | CNQ87SXY9FIA1Z
+Welche PCs sind an das Patchpanel [IUS6AQIDVPU9FQ] angeschlossen? | PC 6FF9V0;PC TACLTW
+Welche Endgeräte sind von einem Ausfall von Patchpanel [6TEMAJ5U3IS7UF] betroffen? | BYK35X;M4DKD9;BVE1KF;T1NLO7;WVKU99;OGFPJF;ZUAJ72
+Zu welchem Switch gelange ich über die Dose [98JKO2DM]? | BICDX2OJ1PMR
+Über welche Dose läuft die Verbindung vom Drucker [T79ISD]? | 4FP64V5Z
+Gibt es einen Signalweg von PC [FLAKFI] zu PC FYISPB? | FYISPB
+An welchen Switch ist die Dose [DOE7L64H] angeschlossen? | PM2NN74P41FM
+Welche Endgeräte sind an das Patchpanel [7SA6K2DQWNRH9I] angeschlossen? | YOCDDK;YUW8PP;WQRZ62;OL2CN1;P2X2UR;R1ENBN
+Welche Endgeräte kommunizieren über Patchpanel [0RRL9BVMLE3VJH]? | K8JAJU;09XH0Q;ZYAEF9
+Welche Patchpanel verlieren die Verbindung wenn die Switch [AC1OEC0L5572] ausfällt? | JBCBJIQTTV9OJ6;JJZVMYMPHANROA
+Zu welchem Patchpanel gelange ich von Dose [SHALTOMA]? | U3H9ABW83KLT7T
+Mit welchem Switch ist die Dose [NK6TIL4B] verbunden? | HTFFKUH11HTM
+Ist die Dose [7LF4PVLT] bis zum Switch durchgeschaltet? | 0XYKZFSLS3YK
+Welche Endgeräte sind über das Patchpanel [MB4M3E5RPIJ32A] mit dem Netzwerk verbunden? | NT35H7;199DUU
+Kann ich mit dem Telefon [XSUWUW] auch laut telefonieren? | False
+Welche Auflösung unterstützt der PC [I4M0CR]? | 2560x1440
+Welche Größe ist für den Raum [R 230] hinterlegt? | 107.294
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [V7EOHQI57B20G2] ausfällt? | 3HWBF9;JUIT51;7YIDJE;QT6L98;1YV2AV
+In welchen Schrank- oder Patchgruppen ist der Schrank [FDSG8AGACQYR] enthalten? | TODO
+Nenne mir die Gruppenzugehörigkeit vom Schrank [F4YMKJ9N14GX]? | TODO
+Welche Endgeräte sind über die Switch [MY4AM9453W22] mit dem Netzwerk verbunden? | 45EW25;EAOD9Q;A2ZT2D;PDEXA7;CE5WWX;G53H0T;S7DJ9X;1S5O0R;VB0X62
+Welche Endgeräte sind über die Switch [AC1OEC0L5572] mit dem Netzwerk verbunden? | YJJIWM;8Q26ME;SL88YS
+In welchem Format kann Drucker [87E1WW] drucken? | A4
+Der Raum [R 027] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 124.067
+Durch welches Patchpanel läuft die Verbindung von Dose [8TKHSSA9]? | L5ZA99QU8RBOYB
+Durch welches Patchpanel läuft die Verbindung von Dose [1C4L7E7I]? | L5ZA99QU8RBOYB
+In welchen Schrank- oder Patchgruppen ist der Schrank [THL2P03YDP6Z] enthalten? | TODO
+An welchen Switch ist die Dose [N7DUAFWL] angeschlossen? | 7OFJR54VE1CD
+An welches Patchpanel ist die Dose [JYG04TMO] angeschlossen? | LTU68KJE2ZY9LV
+Hat das Telefon [7EI70B] einen eingebauten Lautsprecher? | True
+Welche Endgeräte sind von einem Ausfall der Dose [G1GLBBKW] betroffen? | AEEAW2;V7MKQO;WR46LB;XW05I7;0SL0NB;CULDS8
+In welchen Schrank- oder Patchgruppen ist der Schrank [LL3UFL6LT1VE] enthalten? | TODO
+Ist die Dose [GVJJYKQ1] bis zum Switch durchgeschaltet? | MM7W99LUIE71
+Welche Endgeräte verlieren die Verbindung wenn die Dose [WS05L5XZ] ausfällt? | QGYD82
+An welches Patchpanel ist die Dose [FZFJGC3W] angeschlossen? | 4T7HZDEW7PTS10
+Welche Endgeräte sind von einem Ausfall der Dose [K380J9RH] betroffen? | DU0UMY;D9YYLR
+Welche Endgeräte sind von einem Ausfall der Dose [94SA71Y0] betroffen? | NHE0WP
+Welche Endgeräte sind von einem Ausfall von Patchpanel [592TF0PBUOXU7T] betroffen? | H6XSP0;H4R9IC
+Zu welchem Patchpanel gelange ich von Dose [RT96G1H6]? | 6TEMAJ5U3IS7UF
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [G9152DGM78X95H] ausfällt? | 1JMDND;7W4YOY
+Welche Endgeräte verlieren die Verbindung wenn Dose [AMWQODGE] abgeklemmt wird? | EKGT47;UAWYPH
+Über welche Switch läuft die Verbindung von PC [45MJNB]? | BSL3FDYBAGCL
+Wie groß ist die Grundfläche vom Raum [R 032]? | 49.888
+Welche Auflösung darf der Bildschirm den ich an den PC [ET9T75] anschließe maximal haben? | 2560x1440
+Welche Endgeräte sind an das Patchpanel [63A61XDQRUCUVV] angeschlossen? | IKONKB;FLE8OW;JEIJK7
+Durch welches Patchpanel läuft die Verbindung von Dose [D6S4V78A]? | GNRL3TATO93RG9
+Zu welchem Patchpanel gelange ich von Dose [YH0RWW67]? | U5XQI1BXIWO80P
+Zu welchem Switch gelange ich über die Dose [1CJN06ZM]? | FNTAVBQL9P3Q
+Welche Telefone haben eine Verbindung zur Switch [MY4AM9453W22]? | G53H0T
+Welche Endgeräte verlieren die Verbindung wenn die Dose [5RNF9IGJ] ausfällt? | 0I48S5
+Welche Endgeräte sind von einem Ausfall von Patchpanel [CNQ87SXY9FIA1Z] betroffen? | PHL8WK;A7OWMS;LSM6HV;GLSLZQ;096YJA
+Der Raum [R 101] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 147.778
+Welche Dose in Raum [R 155] ist unbelegt? | YLMPX5HV
+Gibt es einen Signalweg von PC [TG2GL1] zu PC VCLHSU? | VCLHSU
+Zu welchem Switch führt die Verbindung von Dose [37ZP1A25]? | O394LRSNZLPV
+An welchen Switch ist die Dose [LOBTAOYH] angeschlossen? | GC24KAKQ6EWE
+Welche Endgeräte kommunizieren über Patchpanel [G9152DGM78X95H]? | 1JMDND;7W4YOY
+Welche Patchpanels wären von einer fehlerhaften Switch [HB8I46OO9BWP] betroffen? | V88OPPZ2WA4XT4;G1OHMEH1KO2SCM
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [1D16EF06VQ6TN7] ausfällt? | MTCVGY;94QUH3;5QUS3K
+Welche Endgeräte sind über das Patchpanel [XHN6N9YDGU6DOY] mit dem Netzwerk verbunden? | YUQS5E;FJKJJC
+Zu welchem Patchpanel gelange ich von Dose [07C0FV2L]? | 592TF0PBUOXU7T
+Welche Dose in Raum [R 201] ist unbelegt? | E1IVPD77;R4U4AL74
+An welche Dose ist der Drucker [T8W8JV] angeschlossen? | R06XHUMD
+Zu welchem Switch gelange ich über die Dose [66D14QDO]? | MY4AM9453W22
+Nenne mir die Gruppenzugehörigkeit vom Schrank [K5RE6G3UH372]? | TODO
+Zu welchem Switch gelange ich über die Dose [4NMKBB1A]? | EC50W4F5IT42
+Zu welchen Telefonen gelange ich von der Switch [AG8LRHI2T215]? | AAOW1X;JUIT51
+An welche Switch hängt der PC [58NP7F]? | CU51BT6VK37N
+Durch welches Patchpanel läuft die Verbindung von Dose [E05U0ZM9]? | 0ZGHAIC3KB76ES
+Welche Endgeräte kommunizieren über Patchpanel [86X0DO8ES8YFER]? | 7YXXH0;E36FNA;NNHLQ5;1PQXVB;0A4O47;ZN862X
+Welche Endgeräte sind über die Switch [O5EUUXNW4IIC] mit dem Netzwerk verbunden? | CI2YAK;VTXY2U
+Was ist die maximale Auflösung von [3HWBF9]? | 2560x1440
+Welche Endgeräte sind von einem Ausfall von Patchpanel [G1OHMEH1KO2SCM] betroffen? | BJHKJ3;RUKZXD;FOVZ0R
+Welche Endgeräte sind von einem Ausfall der Dose [Q083BHKA] betroffen? | 1LZPWR
+Welche PCs stehen in Raum [R 127]? | QBEZV7
+Was ist die maximale Auflösung von [LVOMB6]? | 1920x1080
+Über welche Dose läuft die Verbindung vom Drucker [EKGT47]? | AMWQODGE
+Welche Dosen in Raum [R 179] sind noch frei? | YTG9RLR1
+Kann ich mit dem Telefon [JI2MWL] auch laut telefonieren? | True
+Zu welchem Patchpanel gelange ich von Dose [7J9QB6IM]? | LQEHO8MI67LIWL
+Über welche Dose läuft die Verbindung vom Drucker [BCI8PE]? | DD7BX6EH
+Welche Endgeräte sind von einem Ausfall der Dose [5U1NK4F9] betroffen? | MTCVGY;5QUS3K
+Gibt es in Raum [R 200] noch freie Dosen? | A3BNMBOX
+Welche Dosen in Raum [R 123] sind noch frei? | AHRA04TF
+Welche Dosen in Raum [R 070] sind noch frei? | 3249ULGW
+Welche Endgeräte verlieren die Verbindung wenn die Dose [R4F5DUZ8] ausfällt? | 18SPF3;SKCLX6
+Zu welchem Patchpanel gelange ich von Dose [YYCMBNQO]? | ASQBA2TUFUC5JY
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [L5ZA99QU8RBOYB] ausfällt? | 6FSCHB;316M85;Y5SOMA;J80HNG;Z4SA0G
+Welche Endgeräte sind von einem Ausfall der Dose [HCC8LCUP] betroffen? | 3036TS
+Ich bin im Raum [R 186]. Welche PCs sind hier hinterlegt? | VLVKVZ
+Welche PCs stehen in Raum [R 171]? | TBQN2I
+Welche Endgeräte verlieren die Verbindung wenn die Dose [6QUE809H] ausfällt? | DKOJ7D;W93ND7
+Durch welches Patchpanel läuft die Verbindung von Dose [E1IVPD77]? | JN714L9L1ALSR8
+An welches Patchpanel ist die Dose [M4W4M50A] angeschlossen? | 1D16EF06VQ6TN7
+An welches Patchpanel ist die Dose [HJSEEDTS] angeschlossen? | 2A1QOBR9KUZXLW
+Welche Dosen in Raum [R 171] sind noch frei? | QANJMUHW;R3CAUJGB
+In welchem Format kann Drucker [OVR32Z] drucken? | A5
+Zu welchem Switch führt die Verbindung von Dose [OPE1DUST]? | O394LRSNZLPV
+Welche Auflösung darf der Bildschirm den ich an den PC [B6NG3F] anschließe maximal haben? | 1600x900
+Ist die Dose [M8XRPD8J] bis zum Switch durchgeschaltet? | OXVV4L4OPQM7
+Der Raum [R 178] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 63.7
+Welche Endgeräte verlieren die Verbindung wenn Dose [QA2OG7EK] abgeklemmt wird? | ZJQXSD;NT35H7;199DUU
+Kann ich mit dem Telefon [1S0MN1] auch laut telefonieren? | True
+Welche Dosen in Raum [R 142] sind noch frei? | 9TTR2TNN;XGR35QE3
+Der Raum [R 065] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 40.887
+Kann ich mit dem Telefon [5L4T9I] auch laut telefonieren? | True
+Mit welchem Switch ist die Dose [P1RIJFFN] verbunden? | VOBYWWEG8VQ0
+Ist die Dose [UVB5KXHI] bis zum Switch durchgeschaltet? | 56RZGE2GIWR5
+Welche Größe ist für den Raum [R 167] hinterlegt? | 42.583
+Gibt es einen Signalweg von PC [Q2PT1D] zu PC IOMYJ2? | IOMYJ2
+Welche Endgeräte sind über die Dose [4FP64V5Z] mit dem Netzwerk verbunden? | T79ISD
+Zu welchem Patchpanel gelange ich von Dose [IHM4RBX0]? | 1D16EF06VQ6TN7
+Welche Größe ist für den Raum [R 079] hinterlegt? | 70.898
+Mit welchem Switch ist die Dose [KYRHXMEH] verbunden? | AG8LRHI2T215
+Welche Endgeräte verlieren die Verbindung wenn Dose [I96ZD9OV] abgeklemmt wird? | YQM1Z0
+Hat das Telefon [7MGXSH] einen eingebauten Lautsprecher? | True
+Welche Dosen in Raum [R 197] sind noch frei? | YKK5ZLO2;DA9IXC48
+Zu welchem Switch gelange ich über die Dose [Y074GP9H]? | HB8I46OO9BWP
+Zu welchem Switch führt die Verbindung von Dose [3ER8Q42C]? | PM2NN74P41FM
+Zu welchem Switch gelange ich über die Dose [T2W80N3P]? | AMDFTMPOPYA2
+Zu welcher Switch führt das Ethernetkabel von PC [W5HYVY]? | 56RZGE2GIWR5
+Welche Endgeräte sind über die Dose [U855RP4A] mit dem Netzwerk verbunden? | 3GVE67;MUDAOE;EC8P78;1OV7SX
+Mit welchem Switch ist die Dose [4KPS24YG] verbunden? | 1DK31K22XRCO
+An welches Patchpanel ist die Dose [0GFSMVY9] angeschlossen? | 5XPUNOGDYE7K48
+An welche Dose ist der Drucker [7W4YOY] angeschlossen? | 0DERG06Z
+Wie groß ist die Grundfläche vom Raum [R 120]? | 198.04
+Der Raum [R 184] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 69.788
+Zu welchem Switch führt die Verbindung von Dose [R4F5DUZ8]? | PM2NN74P41FM
+Welche Patchpanels wären von einer fehlerhaften Switch [56RZGE2GIWR5] betroffen? | CPXTCU0XTX71NQ;ZPURE1OX708TZT;LQEHO8MI67LIWL;S1U8Q1R1F1V629;Y0HCIREZN7I3KO
+Wie groß ist die Grundfläche vom Raum [R 232]? | 34.218
+Zu welchem Patchpanel gelange ich von Dose [VZIQ9F9T]? | U5XQI1BXIWO80P
+Kann ich mit dem Telefon [7HHOE6] auch laut telefonieren? | False
+Welche Endgeräte sind von einem Ausfall von Patchpanel [8R5PJ9CTQLBX9T] betroffen? | INM4KB;J2BRHS
+Welche Endgeräte verlieren die Verbindung wenn die Dose [RW3XS78H] ausfällt? | PUYHX6
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [T1PQSSFRY94MOR] ausfällt? | D5FN0N;7OUVRF
+Zu welchem Patchpanel gelange ich von Dose [Z82GHL0K]? | CJC5X336EN1BHU
+Welche Patchpanels sind mit der Switch [L64M2MJ2YP14] verbunden? | X920F85Y5HKD5S
+An welches Patchpanel ist die Dose [VFVST3DZ] angeschlossen? | R14Y27X33LC58K
+Ich bin im Raum [R 003]. Welche PCs sind hier hinterlegt? | XW05I7;AEEAW2
+Der Raum [R 036] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 89.691
+Was ist die maximale Auflösung von [TBQN2I]? | 2560x1440
+Welche Dosen in Raum [R 032] sind noch frei? | HU3MXZU3;4WV53BUG;6MGRGZTZ;Q9OA8A0X
+Hat das Telefon [KRBV2W] einen eingebauten Lautsprecher? | False
+Über welche Dose läuft die Verbindung vom Drucker [WKECHQ]? | N7DUAFWL
+Durch welches Patchpanel läuft die Verbindung von Dose [BVC1HWZZ]? | LYVR2PQ7EIHA7P
+Gibt es in Raum [R 071] noch freie Dosen? | BUQW1OAN
+Welche Endgeräte verlieren die Verbindung wenn Dose [BUQXG8DR] abgeklemmt wird? | 4SW7MM
+Welche Endgeräte sind über die Dose [NZ7B1BJR] mit dem Netzwerk verbunden? | 3CXO72
+Ist die Dose [N7DDMO2M] bis zum Switch durchgeschaltet? | M7ZSG021I44M
+Zu welcher Switch führt das Ethernetkabel von PC [YQM1Z0]? | HTFFKUH11HTM
+Welche Endgeräte verlieren die Verbindung wenn Dose [CED18DXU] abgeklemmt wird? | YJJIWM
+An welches Patchpanel ist die Dose [YLBFXTYS] angeschlossen? | 86X0DO8ES8YFER
+Welches Format unterstützt der Drucker [WKECHQ]? | A4
+Welche Ausgabeformate sind für den Drucker [9V2N3W] hinterlegt? | A4
+Zu welchem Patchpanel gelange ich von Dose [7H1RSBKZ]? | FEGDPCAZZRVQN5
+Wie groß ist die Grundfläche vom Raum [R 127]? | 156.805
+Welche Dose in Raum [R 006] ist unbelegt? | SEKBD9WG;JO07MGVC
+Zu welchem Switch führt die Verbindung von Dose [MZZSME0X]? | GIQ4BG0OOHYQ
+Welche Endgeräte sind über das Patchpanel [VL675B41EOBCXZ] mit dem Netzwerk verbunden? | CTGBD4;WZOJ30
+Was ist die maximale Auflösung von [QBEZV7]? | 2560x1440
+Welche Endgeräte verlieren die Verbindung wenn Dose [CMAYT6ZV] abgeklemmt wird? | 79P8C1;N3H8TM;LVOMB6
+Welche Endgeräte sind über die Dose [B623P9LK] mit dem Netzwerk verbunden? | OPWSUN;2SY3D0;DI3HGY
+Welche Patchpanels sind mit der Switch [OXVV4L4OPQM7] verbunden? | 2T8EAZKL673UGL
+In welchem Format kann Drucker [AZ8CC1] drucken? | A3
+Wie groß ist die Grundfläche vom Raum [R 104]? | 178.945
+Welche Endgeräte kommunizieren über Patchpanel [LTU68KJE2ZY9LV]? | BGFUP4;JF3776;UG0V36
+Welche Dose in Raum [R 009] ist unbelegt? | CXZSZRSG
+Was ist die maximale Auflösung von [IK223S]? | 2560x1440
+Welche Patchpanels sind mit der Switch [MY4AM9453W22] verbunden? | TEWSDWCU1KOSUF;0FPR3PS4JF2BDD;LSRVA1YYNRRUTP;42DX4ZE3AIXV4R
+Welche Patchpanels wären von einer fehlerhaften Switch [T1J7ECVKYSZY] betroffen? | R4O611MWDEGP3Q;1E4ACEVMO08W5L;586PWIKDPBGVKE;I8CJAUIDAJD8OG;A40VJHALV0D354
+Welche Endgeräte sind über die Dose [WCB5XKE7] mit dem Netzwerk verbunden? | WFJWCQ;07YKH7
+Durch welches Patchpanel läuft die Verbindung von Dose [MZ11QU53]? | WAPVO679KW3F5L
+Welche PCs sind an das Patchpanel [PJJ7QHXGLLATLW] angeschlossen? | PC TL6J1L;PC V9Z6FA
+Zu welchem Switch gelange ich über die Dose [SLM3A691]? | FXRWOQKZYS9V
+Zu welchem Switch führt die Verbindung von Dose [A8VXX69X]? | 1DK31K22XRCO
+An welchen Switch ist die Dose [KPOF3M6O] angeschlossen? | 7OFJR54VE1CD
+An welchen Switch ist die Dose [5SA68R4X] angeschlossen? | GIQ4BG0OOHYQ
+Der Raum [R 179] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 105.961
+Welche Dose in Raum [R 133] ist unbelegt? | SLD9UNT2
+An welches Patchpanel ist die Dose [0HL0OD1W] angeschlossen? | X5MCMHRC263SNZ
+Zu welchem Switch führt die Verbindung von Dose [RDHN26X3]? | AG8LRHI2T215
+Welche Dosen in Raum [R 148] sind noch frei? | V9POWI45
+Durch welches Patchpanel läuft die Verbindung von Dose [SKA51OG1]? | UABILVHLXBGJBG
+Welches Format unterstützt der Drucker [71ZILW]? | A4, A5, B5
+Mit welchem Switch ist die Dose [GWX1DG3X] verbunden? | HB8I46OO9BWP
+An welchen Switch ist die Dose [MUQR8BIX] angeschlossen? | IALE3X0MM8V3
+Zu welcher Dose läuft das Kabel von Drucker [AEHKU9]? | 7H1RSBKZ
+Welche Endgeräte verlieren die Verbindung wenn Dose [NK6TIL4B] abgeklemmt wird? | XR1F6C;Q73DOU
+Der Raum [R 207] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 183.799
+Zu welchem Switch führt die Verbindung von Dose [U8ZDA9VA]? | T1J7ECVKYSZY
+An welche Dose ist der Drucker [DWDC4R] angeschlossen? | RXBK6XTB
+Der Raum [R 110] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 104.557
+Welche Endgeräte sind an das Patchpanel [A18HZ5J7P82W95] angeschlossen? | Q38RCH;IE8FMT;77TWPD
+Welches Format unterstützt der Drucker [4ZR25T]? | A5
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [0XAFEJ6QMCQQCG] ausfällt? | RX7JB6;9F01NL;UZ524L
+Welche Ausgabeformate sind für den Drucker [VRPPVG] hinterlegt? | A4, A5, B5
+Durch welches Patchpanel läuft die Verbindung von Dose [QA2OG7EK]? | MB4M3E5RPIJ32A
+Welche Endgeräte verlieren die Verbindung wenn die Dose [KWDWM10M] ausfällt? | 06F670;AZD4EU
+Welche Endgeräte verlieren die Verbindung wenn die Dose [A8VXX69X] ausfällt? | OGFPJF;T1NLO7
+Welche Endgeräte verlieren die Verbindung wenn Dose [1YOT3LNY] abgeklemmt wird? | 6FF9V0
+An welchen Switch ist die Dose [BHIXHKFZ] angeschlossen? | 89T6CKMKEERQ
+Welche Größe ist für den Raum [R 225] hinterlegt? | 114.572
+Zu welchem Switch gelange ich über die Dose [ILL3ZX9Y]? | 0XYKZFSLS3YK
+Welche Auflösung unterstützt der PC [WQF28R]? | 2560x1440
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [2A1QOBR9KUZXLW] ausfällt? | ET9T75;RUNU6P;LNS6GG;0UBS1W;069DHF;4BH7J5;00GVKR;SRILXV
+Zu welchem Patchpanel gelange ich von Dose [7WN6V6PV]? | H344L85CZQJW70
+Zu welchem Switch führt die Verbindung von Dose [JE8XKO8A]? | AG8LRHI2T215
+Gibt es in Raum [R 118] noch freie Dosen? | N5JIM09N;5YA1FSMD;MUQR8BIX
+In welchem Format kann Drucker [KEG5MW] drucken? | A4
+Gibt es einen Signalweg von PC [ERQ7LG] zu PC EFD9IG? | EFD9IG
+Welche Auflösung darf der Bildschirm den ich an den PC [TACLTW] anschließe maximal haben? | 1280x720
+Zu welchem Switch führt die Verbindung von Dose [SG3JAVCK]? | MY4AM9453W22
+Kann ich mit dem Telefon [G09A0N] auch laut telefonieren? | False
+Zu welchem Switch gelange ich über die Dose [N5PTI854]? | 5PZWDJVSMSGP
+Hat das Telefon [5MCBVL] einen eingebauten Lautsprecher? | False
+Welche Auflösung unterstützt der PC [77AO1K]? | 1600x900
+Hat das Telefon [Y3H66C] einen eingebauten Lautsprecher? | False
+Der Raum [R 131] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 70.666
+Hat das Telefon [0R32QQ] einen eingebauten Lautsprecher? | False
+Welche Dose in Raum [R 042] ist unbelegt? | QFDQI6LF
+Gibt es einen Signalweg von PC [D2R04N] zu PC Q2PT1D? | Q2PT1D
+Welche Endgeräte sind von einem Ausfall von Patchpanel [X5MCMHRC263SNZ] betroffen? | DQZNRZ
+Welche Endgeräte kommunizieren über Patchpanel [42DX4ZE3AIXV4R]? | 45EW25;EAOD9Q;A2ZT2D;CE5WWX;S7DJ9X;VB0X62
+Gibt es in Raum [R 097] noch freie Dosen? | 1S6ZS7NO;LN853KQ7
+An welches Patchpanel ist die Dose [G549BO34] angeschlossen? | H90U6P3P8THXP9
+An welchen Switch ist die Dose [YQ7YUMIW] angeschlossen? | 1DK31K22XRCO
+Wie groß ist die Grundfläche vom Raum [R 213]? | 33.184
+Zu welchem Patchpanel gelange ich von Dose [VTP6UA1V]? | HVZ7FKI6H7APNA
+Ich bin im Raum [R 100]. Welche PCs sind hier hinterlegt? | ZS4080
+Mit welchem Switch ist die Dose [6AEET5I5] verbunden? | FXRWOQKZYS9V
+Ist die Dose [Q8SYKE8F] bis zum Switch durchgeschaltet? | X2VG7M8CAT4D
+Durch welches Patchpanel läuft die Verbindung von Dose [RPC4ACZ1]? | PMR9T0SQLJ6YRJ
+Welche Endgeräte sind über die Dose [15JPSAQK] mit dem Netzwerk verbunden? | P1M9YR;N1OZT2;O6IUCS
+Zu welcher Switch führt das Ethernetkabel von PC [DGO9DP]? | 7OFJR54VE1CD
+Kann ich mit dem Telefon [V07WSL] auch laut telefonieren? | True
+Zu welchem Switch gelange ich über die Dose [99OR8Y5Q]? | 1DK31K22XRCO
+An welches Patchpanel ist die Dose [7LF4PVLT] angeschlossen? | BQU70IZ1Z443MW
+Nenne mir die Gruppenzugehörigkeit vom Schrank [XKAPHTJQ6ROD]? | TODO
+Wie groß ist die Grundfläche vom Raum [R 128]? | 69.897
+Welche Endgeräte verlieren die Verbindung wenn Dose [U8ZDA9VA] abgeklemmt wird? | U9TJT3
+In welchem Format kann Drucker [T8W8JV] drucken? | A3
+Welche Endgeräte verlieren die Verbindung wenn die Dose [4D6Y4OBT] ausfällt? | LA28PK
+Welche Dose in Raum [R 156] ist unbelegt? | GC7060NP
+An welches Patchpanel ist die Dose [JH20M6KA] angeschlossen? | 688IQRYX9A553C
+Über welche Switch läuft die Verbindung von PC [02RK3Z]? | 89T6CKMKEERQ
+Welche Endgeräte sind an das Patchpanel [6EY4PVXTGISN16] angeschlossen? | B3K8CX;DP5XKV;TATYL8
+Zu welchen Telefonen gelange ich von der Switch [FZE7WCWOTXPG]? | LTFMZC
+Wie groß ist die Grundfläche vom Raum [R 052]? | 176.51
+Welche Endgeräte verlieren die Verbindung wenn Dose [MUQR8BIX] abgeklemmt wird? | LYTGIR
+Welche Endgeräte sind von einem Ausfall der Dose [GWX1DG3X] betroffen? | BJHKJ3
+An welche Dose ist der Drucker [BPKNAP] angeschlossen? | RTS99MUH
+Welche Patchpanels wären von einer fehlerhaften Switch [5PZWDJVSMSGP] betroffen? | R14Y27X33LC58K;RZCGFUPCWLPK95;DSH96HZ1XMI68L
+Welche Endgeräte sind von einem Ausfall der Dose [N5JIM09N] betroffen? | 9DCZS0
+Über welche Dose läuft die Verbindung vom Drucker [4163SZ]? | 9XD09YA7
+Welche Dose in Raum [R 058] ist unbelegt? | NGH0HLAD;1CJN06ZM
+Welche Endgeräte verlieren die Verbindung wenn Dose [2TAC14LJ] abgeklemmt wird? | 91WXIV;T6UYDO
+Ist die Dose [1PX4GEZV] bis zum Switch durchgeschaltet? | M7ZSG021I44M
+Welche Dose in Raum [R 085] ist unbelegt? | WYYAKQBD
+In welchem Raum steht ein [A3] Drucker? | R 074;R 174;R 088;R 184;R 055;R 067;R 152;R 218;R 120;R 100;R 006;R 177;R 218;R 211;R 059;R 121;R 057;R 229;R 074;R 055;R 166;R 215
+Welche Auflösung darf der Bildschirm den ich an den PC [H6XSP0] anschließe maximal haben? | 1920x1080
+Welche Endgeräte verlieren die Verbindung wenn die Dose [4Z6I37A6] ausfällt? | L81GOT
+Wie groß ist die Grundfläche vom Raum [R 211]? | 88.331
+Zu welchen Telefonen gelange ich von der Switch [NUIUZXRIGVAG]? | I72KSN;FJKJJC
+Welche Endgeräte sind über die Switch [OXVV4L4OPQM7] mit dem Netzwerk verbunden? | VSQV2I;ULRFGA
+Zu welchem Switch gelange ich über die Dose [YH0RWW67]? | A3T83DWOTG2I
+Welche Endgeräte kommunizieren über Patchpanel [586PWIKDPBGVKE]? | 0YG3R2;B6NG3F;Q5U0T2;6OBQ4H;EBX7N6;T3FR63;AOABG9;FOXM7D
+Hat das Telefon [6IUB2X] einen eingebauten Lautsprecher? | False
+Gibt es in Raum [R 075] noch freie Dosen? | 4MSOOVVE
+Zu welchem Switch gelange ich über die Dose [77V6XLAJ]? | A3T83DWOTG2I
+Ist die Dose [MOWD0I6N] bis zum Switch durchgeschaltet? | HIQ90CG7JEKB
+Welche Endgeräte sind von einem Ausfall der Dose [DITEMQ8I] betroffen? | 8Q26ME;SL88YS
+Mit welchem Switch ist die Dose [DD7BX6EH] verbunden? | IALE3X0MM8V3
+An welches Patchpanel ist die Dose [SQ8WKLRQ] angeschlossen? | DN5CCPIT2EL632
+Welche Endgeräte kommunizieren über Patchpanel [L5ZA99QU8RBOYB]? | Y3KD8E;6FSCHB;316M85;Y5SOMA;J80HNG;Z4SA0G
+Welche Endgeräte sind über das Patchpanel [F4NU9842D9W6I6] mit dem Netzwerk verbunden? | RH4EL3;59LPLM;UCNVX9;AZ8CC1
+Durch welches Patchpanel läuft die Verbindung von Dose [4FP64V5Z]? | 5XPUNOGDYE7K48
+Welche Endgeräte sind über die Dose [JH20M6KA] mit dem Netzwerk verbunden? | 8078QL
+Durch welches Patchpanel läuft die Verbindung von Dose [77V6XLAJ]? | U5XQI1BXIWO80P
+Welche Endgeräte sind über das Patchpanel [2VAIVGPLAORZRK] mit dem Netzwerk verbunden? | SD8H2E;43F9C3;DMQ266
+Zu welcher Dose läuft das Kabel von Drucker [NG1FUT]? | O799YC1C
+Mit welchem Switch ist die Dose [YLBFXTYS] verbunden? | DKXKM2SKUHL1
+An welches Patchpanel ist die Dose [R3CAUJGB] angeschlossen? | V88OPPZ2WA4XT4
+Welche Endgeräte verlieren die Verbindung wenn Dose [QSJPCIUS] abgeklemmt wird? | HX8N3W
+Welche Endgeräte sind über das Patchpanel [U5XQI1BXIWO80P] mit dem Netzwerk verbunden? | IVZCGK;0ZIFDF;4LGIED;EF3HEB;4W9V3U;FDJI8E
+Kann ich mit dem Telefon [RUNU6P] auch laut telefonieren? | True
+Zu welchem Switch führt die Verbindung von Dose [80NH8UPE]? | 6AM8Y4DBY25B
+Zu welcher Switch führt das Ethernetkabel von PC [4YC3CO]? | D7JCN7THI8RT
+Durch welches Patchpanel läuft die Verbindung von Dose [TE8QKKOA]? | 2AWUST2930TXBU
+Welche Endgeräte verlieren die Verbindung wenn die Dose [2VK0PK3P] ausfällt? | 9F01NL
+Über welche Dose läuft die Verbindung vom Drucker [803EYJ]? | X22G7MFC
+Gibt es in Raum [R 154] noch freie Dosen? | UB9YXPNY
+Gibt es einen Signalweg von PC [XJWV99] zu PC 02RK3Z? | 02RK3Z
+Welche Endgeräte sind an das Patchpanel [Y0HCIREZN7I3KO] angeschlossen? | EIE2V4;UQKTNQ;ZYIM14;QMTK3J;YOWW8D;EKGT47;UAWYPH
+Über welche Dose läuft die Verbindung vom Drucker [56FYS8]? | KKXVL8OA
+Welche Endgeräte verlieren die Verbindung wenn Dose [VCLLMCJ3] abgeklemmt wird? | DJH64L;5ZR9LG
+Welche Dosen in Raum [R 189] sind noch frei? | H2D3ZVZW
+Welche Dose in Raum [R 096] ist unbelegt? | BXM8CK0T
+Durch welches Patchpanel läuft die Verbindung von Dose [KYRHXMEH]? | CQLLDL9LT15OVS
+Welche Endgeräte sind über das Patchpanel [7BE31PAJ0MFC6K] mit dem Netzwerk verbunden? | 3JTATK
+Über welche Switch läuft die Verbindung von PC [FJK2Z7]? | RO023MB1QSMG
+Wie groß ist die Grundfläche vom Raum [R 077]? | 183.394
+Zu welchem Switch gelange ich über die Dose [YKR6S1PM]? | GIQ4BG0OOHYQ
+Welche Patchpanels sind mit der Switch [GC24KAKQ6EWE] verbunden? | PJJ7QHXGLLATLW;H90U6P3P8THXP9;TB9R0F7EXG6GN6
+Zu welchem Patchpanel gelange ich von Dose [MOWD0I6N]? | 4T7HZDEW7PTS10
+Welche Größe ist für den Raum [R 228] hinterlegt? | 198.226
+An welches Patchpanel ist die Dose [YLMPX5HV] angeschlossen? | F4NU9842D9W6I6
+Welche Dosen in Raum [R 137] sind noch frei? | 0Z0N5IGI
+Welche Dose in Raum [R 199] ist unbelegt? | 61J5F9Z6
+Welche Endgeräte verlieren die Verbindung wenn die Dose [R2L6Y3F0] ausfällt? | MZX1M6
+Welche Dosen in Raum [R 040] sind noch frei? | QSJPCIUS
+Durch welches Patchpanel läuft die Verbindung von Dose [SXEDSL6Y]? | ES4SAXLXM91LS4
+In welchem Raum kann ich im Format [A4] drucken? | R 119;R 177;R 190;R 169;R 057;R 011;R 121;R 075;R 212;R 185;R 177;R 141;R 003;R 238;R 156;R 088;R 212;R 073;R 153;R 228;R 018;R 192;R 138
+Durch welches Patchpanel läuft die Verbindung von Dose [X8638QB4]? | 688IQRYX9A553C
+An welche Switch hängt der PC [IK223S]? | 16K8IFCALJ7K
+Zu welchen Telefonen gelange ich von der Switch [DKXKM2SKUHL1]? | 7HHOE6;UTEJOL;ZN862X;4H4GUQ
+Über welche Switch läuft die Verbindung von PC [ET9T75]? | 7WDAX5YK0AVS
+Nenne mir die Gruppenzugehörigkeit vom Schrank [12PDFM0TMCEF]? | TODO
+Welche Auflösung darf der Bildschirm den ich an den PC [BJHKJ3] anschließe maximal haben? | 1600x900
+Was ist die maximale Auflösung von [XZQSSC]? | 1920x1080
+Zu welchem Switch führt die Verbindung von Dose [7RLMVCC0]? | M88AUOFYPLTE
+Durch welches Patchpanel läuft die Verbindung von Dose [HS0HLIJP]? | 63A61XDQRUCUVV
+Welche Endgeräte sind über die Dose [1SSS4D3A] mit dem Netzwerk verbunden? | RS0J0S;M2WT1U;6GOR5P
+Welche Dosen in Raum [R 149] sind noch frei? | E6RD880A
+Über welche Dose läuft die Verbindung vom Drucker [7YIDJE]? | 826FU4HH
+Durch welches Patchpanel läuft die Verbindung von Dose [HXRNYP3A]? | 5XPUNOGDYE7K48
+An welchen Switch ist die Dose [JQ9J78OC] angeschlossen? | 5PZWDJVSMSGP
+Welche Patchpanels sind mit der Switch [M7ZSG021I44M] verbunden? | ZWC9GH8DU4TWK9;MXDZLJXIAY9AY5
+Zu welchem Patchpanel gelange ich von Dose [1PX4GEZV]? | MXDZLJXIAY9AY5
+Welche Endgeräte sind von einem Ausfall der Dose [VBVGR5ZU] betroffen? | CI2YAK
+Nenne mir die Gruppenzugehörigkeit vom Schrank [MB21KFW0JWDE]? | TODO
+Welche Auflösung unterstützt der PC [DIHPUM]? | 1920x1080
+Welche Größe ist für den Raum [R 164] hinterlegt? | 129.071
+Mit welchem Switch ist die Dose [6PE734TA] verbunden? | CU51BT6VK37N
+Welche Endgeräte sind über das Patchpanel [7U0DZAVS0I1E9W] mit dem Netzwerk verbunden? | 4SW7MM;T8W8JV;C17RS0
+Welche Auflösung unterstützt der PC [DGO9DP]? | 1366x768
+Der Raum [R 175] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 20.643
+Welche Patchpanels sind mit der Switch [BICDX2OJ1PMR] verbunden? | 63A61XDQRUCUVV
+Welche Ausgabeformate sind für den Drucker [QTP45Y] hinterlegt? | A5
+Welche Auflösung unterstützt der PC [LFOFCL]? | 1366x768
+Durch welches Patchpanel läuft die Verbindung von Dose [80VA3JRL]? | A18HZ5J7P82W95
+Nenne mir die Gruppenzugehörigkeit vom Schrank [K9YXYGPG3P9Q]? | TODO
+Welche Dosen in Raum [R 239] sind noch frei? | 9ZMOJTOV;7WN6V6PV
+An welches Patchpanel ist die Dose [8CACLVPO] angeschlossen? | PJJ7QHXGLLATLW
+An welchen Switch ist die Dose [PHFE2LQT] angeschlossen? | T1J7ECVKYSZY
+Welche Endgeräte sind über die Switch [HB8I46OO9BWP] mit dem Netzwerk verbunden? | 9I8WEP;BJHKJ3;JO4TZZ;3CXO72;FOVZ0R;RJVGX9;RUKZXD
+Welche Patchpanels sind mit der Switch [AZN3BLDIFXR4] verbunden? | 0P2PX6Y5O32J51
+Durch welches Patchpanel läuft die Verbindung von Dose [PUM95CEH]? | CNQ87SXY9FIA1Z
+Welche Ausgabeformate sind für den Drucker [38J8FA] hinterlegt? | A4, A5, B5
+An welchen Switch ist die Dose [GLPRNCYU] angeschlossen? | PM2NN74P41FM
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [CBTHV2NWYQDJ]? | TODO
+Kann ich mit dem Telefon [SD8H2E] auch laut telefonieren? | False
+Gibt es in Raum [R 187] noch freie Dosen? | NBHNUV1L
+Hat das Telefon [ZN862X] einen eingebauten Lautsprecher? | True
+Welche Größe ist für den Raum [R 165] hinterlegt? | 105.114
+Gibt es in Raum [R 073] noch freie Dosen? | AECOM17N;RLEFB5ZD
+Wie groß ist die Grundfläche vom Raum [R 098]? | 118.593
+Welche Endgeräte sind über das Patchpanel [86X0DO8ES8YFER] mit dem Netzwerk verbunden? | 7YXXH0;ZN862X;E36FNA;1PQXVB
+Wie groß ist die Grundfläche vom Raum [R 151]? | 180.354
+Welche Endgeräte sind von einem Ausfall der Dose [6IEYT1VA] betroffen? | 10ERCR;BGW0D5
+Gibt es einen Signalweg von PC [FOQDQQ] zu PC EYXINC? | EYXINC
+Kann ich mit dem Telefon [8078QL] auch laut telefonieren? | True
+An welches Patchpanel ist die Dose [S0N0ZS6Y] angeschlossen? | DS3TI4I24R9ORX
+Welche Endgeräte sind über die Switch [O394LRSNZLPV] mit dem Netzwerk verbunden? | DJQ05U;DWDC4R;8MXY51;803EYJ
+In welchen Schrank- oder Patchgruppen ist der Schrank [II425SDMINK4] enthalten? | TODO
+An welches Patchpanel ist die Dose [JE8XKO8A] angeschlossen? | T1PQSSFRY94MOR
+Welche PCs stehen in Raum [R 015]? | V9Z6FA;TL6J1L
+Welche Endgeräte kommunizieren über Patchpanel [ONDC935SL5529X]? | CI2YAK;VTXY2U;F2AUF6;EUG7EV
+An welches Patchpanel ist die Dose [MUQR8BIX] angeschlossen? | SNMUEYLHZJK4G2
+Welche Endgeräte sind von einem Ausfall der Dose [9TTR2TNN] betroffen? | G4IHSP
+Zu welcher Dose läuft das Kabel von Drucker [1S5O0R]? | BIDCROOY
+Welche Ausgabeformate sind für den Drucker [R1ENBN] hinterlegt? | A4, A5, B5
+An welches Patchpanel ist die Dose [6KALLR3L] angeschlossen? | G1OHMEH1KO2SCM
+Welche Ausgabeformate sind für den Drucker [DWDC4R] hinterlegt? | A5
+Hat das Telefon [4W9V3U] einen eingebauten Lautsprecher? | True
+Gibt es in Raum [R 064] noch freie Dosen? | SFF4Q962;JU6IGTFW;2RUONUFV
+Wie groß ist die Grundfläche vom Raum [R 185]? | 100.727
+Welche Dose in Raum [R 019] ist unbelegt? | UHFZ7LJB;YH0RWW67;GZIK464W
+Welche Endgeräte kommunizieren über Patchpanel [TIDRGQUGTXS1SA]? | RC1W4K;O6IUCS;N1OZT2;P1M9YR;VXV8CO
+Welche Dose in Raum [R 065] ist unbelegt? | 0P3UKHS7;0HL0OD1W
+Welche Endgeräte sind an das Patchpanel [688IQRYX9A553C] angeschlossen? | LICVVF;81FWBQ;KEG5MW;8078QL;SOTM7O
+Welche Endgeräte sind von einem Ausfall von Patchpanel [3QG7P2305TDRWR] betroffen? | 2GGDOS;BGW0D5;ZWZZOV;706JJL
+Welche Auflösung unterstützt der PC [W5HYVY]? | 1280x720
+Welche Endgeräte sind über das Patchpanel [KTVZ1VU86QMEAX] mit dem Netzwerk verbunden? | CWDNR1;J5UQ1H;PBIM16;AG67Y7;SE7SZC;BPKNAP;XQXI21;HJ8XCY;VCLHSU;3PA0OU;TG2GL1
+Welche Größe ist für den Raum [R 113] hinterlegt? | 61.952
+Zu welchem Patchpanel gelange ich von Dose [G24I3FM1]? | 86X0DO8ES8YFER
+Welche Endgeräte sind über die Dose [TCQAL2CV] mit dem Netzwerk verbunden? | 9I8WEP;RJVGX9
+An welches Patchpanel ist die Dose [98JKO2DM] angeschlossen? | 63A61XDQRUCUVV
+Welche Telefone haben eine Verbindung zur Switch [X2VG7M8CAT4D]? | BGFUP4;6FSCHB;UG0V36
+An welche Dose ist der Drucker [1PQXVB] angeschlossen? | 0HC7LT3A
+Welche Endgeräte sind über die Switch [MM7W99LUIE71] mit dem Netzwerk verbunden? | H6XSP0;H4R9IC;WPMRUF;3036TS
+Welche Größe ist für den Raum [R 235] hinterlegt? | 28.541
+Welche Patchpanel verlieren die Verbindung wenn die Switch [A1FP75ZMX7MS] ausfällt? | KTVZ1VU86QMEAX;FEGDPCAZZRVQN5
+Wie groß ist die Grundfläche vom Raum [R 069]? | 24.985
+Welche Endgeräte sind über das Patchpanel [ZWC9GH8DU4TWK9] mit dem Netzwerk verbunden? | AFAFDS
+Gibt es in Raum [R 011] noch freie Dosen? | N7DUAFWL
+Welche Dose in Raum [R 102] ist unbelegt? | 1PX4GEZV;Y074GP9H
+Zu welchem Patchpanel gelange ich von Dose [0Z0N5IGI]? | 0FPR3PS4JF2BDD
+Welche Größe ist für den Raum [R 041] hinterlegt? | 90.056
+Welche Dosen in Raum [R 084] sind noch frei? | QXUYB8LW
+Welche Patchpanel verlieren die Verbindung wenn die Switch [X2VG7M8CAT4D] ausfällt? | LTU68KJE2ZY9LV;L5ZA99QU8RBOYB;8R5PJ9CTQLBX9T
+Welche Endgeräte sind über die Dose [KPDIB64M] mit dem Netzwerk verbunden? | 0PULER;U6ER30
+Welche PCs stehen in Raum [R 128]? | XELU79
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [3QG7P2305TDRWR] ausfällt? | 10ERCR;706JJL;ZWZZOV;2GGDOS;BGW0D5;JUDLRS
+Gibt es in Raum [R 172] noch freie Dosen? | KPOF3M6O
+Über welche Dose läuft die Verbindung vom Drucker [Q52LSO]? | ZPVVV1RJ
+An welches Patchpanel ist die Dose [T2W80N3P] angeschlossen? | 1H0UI3HIBDFISM
+Ist die Dose [M0B7ITHF] bis zum Switch durchgeschaltet? | 7WDAX5YK0AVS
+Welche Auflösung unterstützt der PC [D2R04N]? | 1280x720
+Welche Patchpanels sind mit der Switch [7OFJR54VE1CD] verbunden? | H344L85CZQJW70;0JHO9NQJXVOA13;WAPVO679KW3F5L
+Mit welchem Switch ist die Dose [RTS99MUH] verbunden? | A1FP75ZMX7MS
+Gibt es in Raum [R 194] noch freie Dosen? | T5S4NSYY
+Welche Endgeräte sind an das Patchpanel [HVZ7FKI6H7APNA] angeschlossen? | C5SRT8;099VDP;IHBU5T;860P4M
+Über welche Switch läuft die Verbindung von PC [G7BQZQ]? | ZA0RZPMPSOQ3
+Kann ich mit dem Telefon [6OBQ4H] auch laut telefonieren? | True
+Mit welchem Switch ist die Dose [0Z0N5IGI] verbunden? | MY4AM9453W22
+Wie groß ist die Grundfläche vom Raum [R 106]? | 11.163
+Welche Endgeräte sind über die Dose [7J9QB6IM] mit dem Netzwerk verbunden? | Z88JBM
+Welche Endgeräte verlieren die Verbindung wenn Dose [N49JHTXX] abgeklemmt wird? | TACLTW;F28WCU
+Über welche Switch läuft die Verbindung von PC [SKCLX6]? | PM2NN74P41FM
+Zu welchem Patchpanel gelange ich von Dose [D5B5TZNB]? | 3QG7P2305TDRWR
+Zu welchem Patchpanel gelange ich von Dose [GWX1DG3X]? | G1OHMEH1KO2SCM
+Welche Ausgabeformate sind für den Drucker [316M85] hinterlegt? | A5
+Ich bin im Raum [R 135]. Welche PCs sind hier hinterlegt? | K8JAJU
+Welche Endgeräte verlieren die Verbindung wenn Dose [DA9IXC48] abgeklemmt wird? | BLSLPG
+Ist die Dose [ODKTNJ5I] bis zum Switch durchgeschaltet? | O394LRSNZLPV
+Durch welches Patchpanel läuft die Verbindung von Dose [VR9GAEZB]? | X5MCMHRC263SNZ
+Welche Endgeräte verlieren die Verbindung wenn die Dose [UJ88YNTJ] ausfällt? | D2R04N;HB6OVY;J4BED2
+Welche Patchpanels wären von einer fehlerhaften Switch [AMJLWMB8SF9N] betroffen? | 5XPUNOGDYE7K48
+Welche PCs stehen in Raum [R 025]? | 45EW25;FYISPB
+Kann ich mit dem Telefon [L81GOT] auch laut telefonieren? | False
+Welche Endgeräte verlieren die Verbindung wenn die Dose [0R20L3K3] ausfällt? | D6Z3WT
+Durch welches Patchpanel läuft die Verbindung von Dose [Q3H54BNX]? | 6TEMAJ5U3IS7UF
+Welche Endgeräte sind über die Dose [MZ11QU53] mit dem Netzwerk verbunden? | XSUWUW;PI51SK
+An welches Patchpanel ist die Dose [QA6XW27W] angeschlossen? | RLUA906J7TXWEU
+Wie groß ist die Grundfläche vom Raum [R 177]? | 24.992
+Zu welchem Switch gelange ich über die Dose [H2D3ZVZW]? | PM2NN74P41FM
+Welche Dose in Raum [R 166] ist unbelegt? | 8LL6YPE6
+An welches Patchpanel ist die Dose [9CD3B9MW] angeschlossen? | SBXB4WX2CMUQ31
+Zu welchem Patchpanel gelange ich von Dose [ARWI5G3B]? | CPXTCU0XTX71NQ
+Sind an die Switch [AC1OEC0L5572] Telefone angeschlossen? | YJJIWM;SL88YS
+Welche Endgeräte sind über die Dose [2RUONUFV] mit dem Netzwerk verbunden? | 3WLPSO
+Zu welchem Switch führt die Verbindung von Dose [JP6B9G3M]? | 56RZGE2GIWR5
+Kann ich mit dem Telefon [DKOJ7D] auch laut telefonieren? | True
+Durch welches Patchpanel läuft die Verbindung von Dose [3WXC7TDB]? | RZCGFUPCWLPK95
+Zu welchem Patchpanel gelange ich von Dose [SG3JAVCK]? | 42DX4ZE3AIXV4R
+Zu welchem Switch führt die Verbindung von Dose [37DIWND4]? | T1J7ECVKYSZY
+Wie groß ist die Grundfläche vom Raum [R 089]? | 119.581
+Hat das Telefon [1LZPWR] einen eingebauten Lautsprecher? | True
+Welche PCs stehen in Raum [R 226]? | FOQDQQ;A34ZN5
+Welche Endgeräte sind über die Dose [RQ5WR08S] mit dem Netzwerk verbunden? | Q3I2BK
+Zu welcher Dose läuft das Kabel von Drucker [M2WT1U]? | 1SSS4D3A
+Über welche Dose läuft die Verbindung vom Drucker [87E1WW]? | QYF8BPN3
+Ich bin im Raum [R 141]. Welche PCs sind hier hinterlegt? | 6FF9V0
+Welche Auflösung darf der Bildschirm den ich an den PC [T1NLO7] anschließe maximal haben? | 1366x768
+Zu welchem Switch führt die Verbindung von Dose [V3JWZ8S9]? | 1DK31K22XRCO
+Mit welchem Switch ist die Dose [P7O3416E] verbunden? | IALE3X0MM8V3
+Welche Endgeräte verlieren die Verbindung wenn die Switch [DJ5L2NYT7PI9] ausfällt? | 34W7RI;HXMGEG;V07WSL
+In welchen Schrank- oder Patchgruppen ist der Schrank [JLL3Y4T9BNFS] enthalten? | TODO
+Welche Endgeräte verlieren die Verbindung wenn die Dose [U61EO81Q] ausfällt? | ZBNIKS
+Welche Endgeräte sind über die Dose [WKXCKL3M] mit dem Netzwerk verbunden? | RTU5C4
+An welches Patchpanel ist die Dose [R1U0MLVS] angeschlossen? | 4OVJZCXL7LDBU5
+Welche Endgeräte verlieren die Verbindung wenn Dose [KQBJIKXW] abgeklemmt wird? | A7OWMS;GLSLZQ
+Durch welches Patchpanel läuft die Verbindung von Dose [RZ6K9GJX]? | PJJ7QHXGLLATLW
+Zu welcher Schrank- oder Patchgruppe gehört der Schrank [9A524HH2ZBPA]? | TODO
+Gibt es in Raum [R 246] noch freie Dosen? | SF6AO63M
+Zu welchem Switch gelange ich über die Dose [JO07MGVC]? | BICDX2OJ1PMR
+Welche Endgeräte sind von einem Ausfall von Switch [X2VG7M8CAT4D] betroffen? | INM4KB;BGFUP4;J2BRHS;JF3776;6FSCHB;UG0V36;316M85;Y5SOMA;J80HNG;Z4SA0G
+Welche Endgeräte sind von einem Ausfall von Switch [RO023MB1QSMG] betroffen? | DB1K8U;SEW5N2;QVDBEG;FLAKFI;QTP45Y;MXOG3L;882VGU;02K9OL;D9YYLR;B9Z0OQ;FJK2Z7;L8T5QE;DU0UMY;FYISPB;RB6L9E;XPT1XK;II51KH;YPWOSL;FTR0ZB
+Welche Endgeräte sind über die Dose [NHV744HF] mit dem Netzwerk verbunden? | KMBMR0
+In welchem Format kann Drucker [IE8FMT] drucken? | A4
+Der Raum [R 097] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 32.931
+Welche Patchpanels wären von einer fehlerhaften Switch [O5EUUXNW4IIC] betroffen? | ONDC935SL5529X
+Was ist die maximale Auflösung von [YPWOSL]? | 1280x720
+Welche Endgeräte verlieren die Verbindung wenn Dose [JMWMQKU6] abgeklemmt wird? | OPNUWA
+Gibt es in Raum [R 230] noch freie Dosen? | 700A7CKI
+Welche Endgeräte verlieren die Verbindung wenn Dose [9ZMOJTOV] abgeklemmt wird? | FAVQDT
+Welche Endgeräte sind von einem Ausfall der Dose [SGZHKOE7] betroffen? | J2BRHS
+Welche PCs stehen in Raum [R 131]? | 140RO5
+Mit welchem Switch ist die Dose [07C0FV2L] verbunden? | MM7W99LUIE71
+An welches Patchpanel ist die Dose [37DIWND4] angeschlossen? | 586PWIKDPBGVKE
+Ist die Dose [5U1NK4F9] bis zum Switch durchgeschaltet? | FXRWOQKZYS9V
+Der Raum [R 129] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 51.74
+Zu welchem Switch führt die Verbindung von Dose [YYCMBNQO]? | TBWKJHRMUUXA
+Welche Größe ist für den Raum [R 066] hinterlegt? | 122.02
+Welche Endgeräte verlieren die Verbindung wenn die Dose [HXRNYP3A] ausfällt? | 6P6QT3
+An welches Patchpanel ist die Dose [V3JWZ8S9] angeschlossen? | 6TEMAJ5U3IS7UF
+Welche Endgeräte sind über die Dose [WYYAKQBD] mit dem Netzwerk verbunden? | PHL8WK
+Nenne mir den Signalweg von PC [XQXI21] zu PC TG2GL1. | TG2GL1
+Zu welchem Patchpanel gelange ich von Dose [53UYDRSG]? | ASQBA2TUFUC5JY
+Durch welches Patchpanel läuft die Verbindung von Dose [KMKLBFO3]? | 74XS9BC0UKPCM0
+Welche Endgeräte sind über die Dose [3WXC7TDB] mit dem Netzwerk verbunden? | RPU990
+Welche Endgeräte sind von einem Ausfall von Switch [NUIUZXRIGVAG] betroffen? | I72KSN;ALMA4R;YUQS5E;S1M1S2;FJKJJC
+Zu welchem Switch gelange ich über die Dose [PK31PKLE]? | AC1OEC0L5572
+Wie groß ist die Grundfläche vom Raum [R 244]? | 145.317
+Welche Endgeräte sind über das Patchpanel [WPRIEV18OKL869] mit dem Netzwerk verbunden? | FJK2Z7;02K9OL;B9Z0OQ;DB1K8U;II51KH;QTP45Y;YPWOSL;FTR0ZB
+Welche Dosen in Raum [R 162] sind noch frei? | Z82GHL0K;8I549L4E
+Hat das Telefon [LTFMZC] einen eingebauten Lautsprecher? | False
+Kann ich mit dem Telefon [4H4GUQ] auch laut telefonieren? | False
+Welche Endgeräte sind über die Switch [NDXCLV7DUOO6] mit dem Netzwerk verbunden? | ZM60XF;BGY67J;PZVFBD;2JZZNH;76COZZ
+An welchen Switch ist die Dose [J08GA7F1] angeschlossen? | R5SP6S0YEVZ8
+Welche Endgeräte sind über die Dose [YH0RWW67] mit dem Netzwerk verbunden? | 4LGIED
+Welche Endgeräte sind über das Patchpanel [5BLJO0PLMRVCWZ] mit dem Netzwerk verbunden? | 0DT702
+Welche Endgeräte verlieren die Verbindung wenn die Dose [9XD09YA7] ausfällt? | 4163SZ;BT81HN
+Welche Dose in Raum [R 129] ist unbelegt? | GVJJYKQ1
+Welche Größe ist für den Raum [R 143] hinterlegt? | 86.971
+Gibt es einen Signalweg von PC [6PWAKX] zu PC DY7JBE? | DY7JBE
+An welche Dose ist der Drucker [EF3HEB] angeschlossen? | VZIQ9F9T
+Welche Patchpanels wären von einer fehlerhaften Switch [O394LRSNZLPV] betroffen? | 4EOWJ36839KMVZ;3T1DV2ZQYB2S73
+Gibt es in Raum [R 176] noch freie Dosen? | YLXR1AVM
+Welche Endgeräte verlieren die Verbindung wenn die Dose [4IW4UXRV] ausfällt? | D9TJQR
+Durch welches Patchpanel läuft die Verbindung von Dose [N5JIM09N]? | HV2CHI2EBAHHXL
+Kann ich mit dem Telefon [MXOG3L] auch laut telefonieren? | True
+An welches Patchpanel ist die Dose [CR54GCSC] angeschlossen? | WPRIEV18OKL869
+Hat das Telefon [ZUAJ72] einen eingebauten Lautsprecher? | True
+Über welche Dose läuft die Verbindung vom Drucker [C973UI]? | PA4U0VON
+An welches Patchpanel ist die Dose [1HK6ED6M] angeschlossen? | ZPURE1OX708TZT
+An welches Patchpanel ist die Dose [DD7BX6EH] angeschlossen? | SNMUEYLHZJK4G2
+Welche Endgeräte sind über die Dose [X8MJ8EK6] mit dem Netzwerk verbunden? | EIE2V4;YOWW8D;ZYIM14
+An welchen Switch ist die Dose [4IYBT6LD] angeschlossen? | O394LRSNZLPV
+Welche Ausgabeformate sind für den Drucker [QK8KT6] hinterlegt? | A4
+Welches Format unterstützt der Drucker [NG1FUT]? | A5
+Welche Patchpanels sind mit der Switch [ZS6PWCNL0KR9] verbunden? | 8UI7OFYQZYTAE3
+Hat das Telefon [YJJIWM] einen eingebauten Lautsprecher? | False
+Nenne mir die Gruppenzugehörigkeit vom Schrank [KI6XLCIY94Q4]? | TODO
+Welches Format unterstützt der Drucker [O7YWRQ]? | A4
+Durch welches Patchpanel läuft die Verbindung von Dose [XVC2SBVR]? | EB9046QVBL0H2Q
+Der Raum [R 126] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 77.147
+Welche Endgeräte sind an das Patchpanel [PJJ7QHXGLLATLW] angeschlossen? | TL6J1L;4ILUAA;V9Z6FA;N7EOQJ;AJVUP8;G09A0N;2E8OBG
+Welche Endgeräte sind von einem Ausfall von Switch [9H8EKLRZYSNF] betroffen? | DQZNRZ;C17RS0;H9ZUPY;T8W8JV;4SW7MM;QBEZV7
+Welche Dosen in Raum [R 140] sind noch frei? | PSJPN7T8;404KWD2T
+Welche Endgeräte kommunizieren über Patchpanel [2VAIVGPLAORZRK]? | SD8H2E;43F9C3;DMQ266
+An welche Switch hängt der PC [EYXINC]? | 6AM8Y4DBY25B
+Welche Größe ist für den Raum [R 156] hinterlegt? | 20.428
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [KTVZ1VU86QMEAX] ausfällt? | CWDNR1;J5UQ1H;NFT1YF;PBIM16;AG67Y7;097TEN;BPKNAP;XQXI21;SE7SZC;HJ8XCY;VCLHSU;3PA0OU;TG2GL1
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [JBCBJIQTTV9OJ6] ausfällt? | YJJIWM;8Q26ME;SL88YS
+Welche Endgeräte sind über die Dose [2IYU06NX] mit dem Netzwerk verbunden? | CE5WWX;EAOD9Q
+Welche Endgeräte sind über das Patchpanel [ZNJ0TEIVLPNA05] mit dem Netzwerk verbunden? | Y3H66C;ZDU9GG
+Welche Größe ist für den Raum [R 018] hinterlegt? | 74.07
+Hat das Telefon [FQO3ZX] einen eingebauten Lautsprecher? | False
+Gibt es in Raum [R 195] noch freie Dosen? | BYXIVA1B
+Welche Auflösung unterstützt der PC [KMBMR0]? | 1366x768
+Zu welchem Patchpanel gelange ich von Dose [NHV744HF]? | U1M8I1EV6DOPIK
+Mit welchem Switch ist die Dose [7J9QB6IM] verbunden? | 56RZGE2GIWR5
+Zu welcher Switch führt das Ethernetkabel von PC [LFOFCL]? | R5SP6S0YEVZ8
+Gibt es in Raum [R 038] noch freie Dosen? | ARWI5G3B;NEGAV15D
+Zu welcher Dose läuft das Kabel von Drucker [HF2U25]? | 0KZT4I3K
+Zu welchem Switch gelange ich über die Dose [J8QI1E22]? | GIQ4BG0OOHYQ
+Welche Größe ist für den Raum [R 212] hinterlegt? | 63.264
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [XHN6N9YDGU6DOY] ausfällt? | YUQS5E;9GRWZ5;FJKJJC
+Durch welches Patchpanel läuft die Verbindung von Dose [N49JHTXX]? | IUS6AQIDVPU9FQ
+An welche Switch hängt der PC [BJHKJ3]? | HB8I46OO9BWP
+An welches Patchpanel ist die Dose [RXBK6XTB] angeschlossen? | 3T1DV2ZQYB2S73
+Der Raum [R 023] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 154.749
+Ich bin im Raum [R 139]. Welche PCs sind hier hinterlegt? | 58NP7F;T1NLO7
+Zu welcher Switch führt das Ethernetkabel von PC [FLAKFI]? | RO023MB1QSMG
+Nenne mir die Gruppenzugehörigkeit vom Schrank [R19FEBB0OJO1]? | TODO
+Welche Auflösung darf der Bildschirm den ich an den PC [KP7T2E] anschließe maximal haben? | 1366x768
+Welche Endgeräte sind an das Patchpanel [LQEHO8MI67LIWL] angeschlossen? | W5HYVY;CCRD8S;Z88JBM
+Mit welchem Switch ist die Dose [6KALLR3L] verbunden? | HB8I46OO9BWP
+An welches Patchpanel ist die Dose [80NH8UPE] angeschlossen? | JN714L9L1ALSR8
+Hat das Telefon [H9ZUPY] einen eingebauten Lautsprecher? | True
+Wie groß ist die Grundfläche vom Raum [R 011]? | 199.367
+Wie groß ist die Grundfläche vom Raum [R 108]? | 111.793
+Ich bin im Raum [R 206]. Welche PCs sind hier hinterlegt? | 77QT9S
+Wie groß ist die Grundfläche vom Raum [R 133]? | 61.086
+Durch welches Patchpanel läuft die Verbindung von Dose [4Z6I37A6]? | BQU70IZ1Z443MW
+Welches Format unterstützt der Drucker [IKONKB]? | A4, A5, B5
+Gibt es in Raum [R 000] noch freie Dosen? | BUQXG8DR
+Welche Dose in Raum [R 209] ist unbelegt? | F8ENJVJC;M4W4M50A
+Kann ich mit dem Telefon [8MXY51] auch laut telefonieren? | False
+In welchem Format kann Drucker [Q96WOG] drucken? | A3
+Welche Endgeräte verlieren die Verbindung wenn die Dose [1C4L7E7I] ausfällt? | 316M85;Y5SOMA
+Welche Endgeräte sind von einem Ausfall von Patchpanel [00F3T5PVUFRPV7] betroffen? | 3CO3CS;XRPGZX
+Durch welches Patchpanel läuft die Verbindung von Dose [5GZJVLUO]? | SBXB4WX2CMUQ31
+In welchem Format kann Drucker [5J399W] drucken? | A5
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [PW4XADO6BITV7I] ausfällt? | MY1Y4T;4ZLDI4;15NYK8;BYYVRL;PUQKB5;TUFWSP
+Kann ich mit dem Telefon [DU0UMY] auch laut telefonieren? | False
+Welche Auflösung unterstützt der PC [77QT9S]? | 1920x1080
+Zu welchem Patchpanel gelange ich von Dose [UB9YXPNY]? | 2AWUST2930TXBU
+Nenne mir den Signalweg von PC [EFD9IG] zu PC O52OKG. | O52OKG
+Welche Endgeräte sind von einem Ausfall der Dose [O799YC1C] betroffen? | QYIYM3;NG1FUT
+An welchen Switch ist die Dose [QSJPCIUS] angeschlossen? | FZE7WCWOTXPG
+Welche Dosen in Raum [R 203] sind noch frei? | MJOOMMKT
+Welche Endgeräte sind über das Patchpanel [4EOWJ36839KMVZ] mit dem Netzwerk verbunden? | DJQ05U;8MXY51;803EYJ
+An welchen Switch ist die Dose [TXZMURIE] angeschlossen? | MM7W99LUIE71
+Zu welchem Switch gelange ich über die Dose [S1AEKWK1]? | 9H8EKLRZYSNF
+Welche Endgeräte verlieren die Verbindung wenn die Dose [DD7BX6EH] ausfällt? | YNKDQ6;O2HMNI;BCI8PE
+Der Raum [R 017] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 184.434
+Kann ich mit dem Telefon [77TWPD] auch laut telefonieren? | False
+Kann ich mit dem Telefon [WZOJ30] auch laut telefonieren? | True
+Welche Endgeräte sind von einem Ausfall von Patchpanel [LYVR2PQ7EIHA7P] betroffen? | 5MCBVL;XELU79
+Zu welcher Switch führt das Ethernetkabel von PC [ULRFGA]? | OXVV4L4OPQM7
+Über welche Dose läuft die Verbindung vom Drucker [18SPF3]? | R4F5DUZ8
+Wie groß ist die Grundfläche vom Raum [R 051]? | 35.131
+Wie groß ist die Grundfläche vom Raum [R 135]? | 60.211
+Welche Ausgabeformate sind für den Drucker [02K9OL] hinterlegt? | A5
+Hat das Telefon [3RN9FZ] einen eingebauten Lautsprecher? | True
+Welche Auflösung unterstützt der PC [EFD9IG]? | 2560x1440
+An welches Patchpanel ist die Dose [GZ0QJI1Q] angeschlossen? | ZNJ0TEIVLPNA05
+Zu welchem Patchpanel gelange ich von Dose [RH6C8PHA]? | 8R5PJ9CTQLBX9T
+An welches Patchpanel ist die Dose [7CSZ7T19] angeschlossen? | RLUA906J7TXWEU
+Zu welchem Patchpanel gelange ich von Dose [SI64G53H]? | V88OPPZ2WA4XT4
+Zu welcher Switch führt das Ethernetkabel von PC [XELU79]? | FHJVBLNLS4DN
+In welchem Format kann Drucker [AEHKU9] drucken? | A4, A5, B5
+Wie groß ist die Grundfläche vom Raum [R 022]? | 40.547
+Welche Dose in Raum [R 243] ist unbelegt? | NZ7B1BJR
+Welche Größe ist für den Raum [R 138] hinterlegt? | 180.236
+Hat das Telefon [XUHR16] einen eingebauten Lautsprecher? | True
+An welchen Switch ist die Dose [7H1RSBKZ] angeschlossen? | A1FP75ZMX7MS
+An welchen Switch ist die Dose [D5HVHEI8] angeschlossen? | HIQ90CG7JEKB
+Ist die Dose [TE8QKKOA] bis zum Switch durchgeschaltet? | EC50W4F5IT42
+Welche Endgeräte sind von einem Ausfall der Dose [7CSZ7T19] betroffen? | 9RP3JU;R4G7OW
+Zu welchem Patchpanel gelange ich von Dose [SFF4Q962]? | WPRIEV18OKL869
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [5XPUNOGDYE7K48] ausfällt? | 6P6QT3;T79ISD
+Welche Endgeräte verlieren die Verbindung wenn die Dose [QJVWYEP0] ausfällt? | 1P368P;AKCT62;RHWXZP;BSKPNP
+Welche Größe ist für den Raum [R 206] hinterlegt? | 131.246
+Zu welchem Patchpanel gelange ich von Dose [10C9BM5Y]? | PW4XADO6BITV7I
+Sind an die Switch [RO023MB1QSMG] Telefone angeschlossen? | DB1K8U;XPT1XK;QVDBEG;DU0UMY;MXOG3L
+In welchem Format kann Drucker [QYIYM3] drucken? | A4, A5, B5
+Welche Ausgabeformate sind für den Drucker [T79ISD] hinterlegt? | A3
+Welche Endgeräte verlieren die Verbindung wenn Dose [JP6B9G3M] abgeklemmt wird? | W5HYVY
+Über welche Dose läuft die Verbindung vom Drucker [AQIRT2]? | N5PTI854
+Mit welchem Switch ist die Dose [M5OZ7UF0] verbunden? | 1DK31K22XRCO
+An welches Patchpanel ist die Dose [SZ1L94YD] angeschlossen? | 0ZGHAIC3KB76ES
+Welche Endgeräte verlieren die Verbindung wenn die Dose [TA2BG8O3] ausfällt? | 7K5O23
+Zu welchem Patchpanel gelange ich von Dose [5GSXQQOO]? | V88OPPZ2WA4XT4
+Welche Endgeräte sind über die Switch [5PZWDJVSMSGP] mit dem Netzwerk verbunden? | PUYHX6;RPU990;M1P4T7;BAVUDM;AQIRT2
+Welche Endgeräte sind von einem Ausfall der Dose [YKK5ZLO2] betroffen? | LTFMZC
+Welches Format unterstützt der Drucker [18SPF3]? | A3
+Zu welchem Switch führt die Verbindung von Dose [4VFKD53M]? | RO023MB1QSMG
+An welches Patchpanel ist die Dose [QSJPCIUS] angeschlossen? | 2W51R8C5VM7951
+In welchem Format kann Drucker [OMH3MJ] drucken? | A4, A5, B5
+An welche Dose ist der Drucker [4ZR25T] angeschlossen? | WDFUWGG0
+Der Raum [R 137] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 172.6
+Welche Größe ist für den Raum [R 042] hinterlegt? | 19.902
+Welche Größe ist für den Raum [R 086] hinterlegt? | 47.902
+Der Raum [R 239] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 137.702
+Zu welchem Switch gelange ich über die Dose [3249ULGW]? | AMDFTMPOPYA2
+Gibt es in Raum [R 241] noch freie Dosen? | I96ZD9OV;4D6Y4OBT;4E1VAK4K
+Welche Dosen in Raum [R 083] sind noch frei? | O5ULIVE7;P7O3416E
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [3RXV1KCTAFAQ6I] ausfällt? | D6Z3WT;LZPIWK
+Welche Endgeräte sind über das Patchpanel [WAPVO679KW3F5L] mit dem Netzwerk verbunden? | 7MGXSH;XSUWUW;DGO9DP;WKECHQ;VEXC4M
+Welche Auflösung darf der Bildschirm den ich an den PC [AEEAW2] anschließe maximal haben? | 1920x1080
+Ich bin im Raum [R 201]. Welche PCs sind hier hinterlegt? | EYXINC
+Welche Größe ist für den Raum [R 240] hinterlegt? | 88.595
+Über welche Switch läuft die Verbindung von PC [WQF28R]? | EC50W4F5IT42
+Welche Auflösung darf der Bildschirm den ich an den PC [TG2GL1] anschließe maximal haben? | 1366x768
+Welche Endgeräte sind über die Dose [GVJJYKQ1] mit dem Netzwerk verbunden? | H4R9IC
+Mit welchem Switch ist die Dose [KWDWM10M] verbunden? | R5SP6S0YEVZ8
+Welche Endgeräte sind über das Patchpanel [0XAFEJ6QMCQQCG] mit dem Netzwerk verbunden? | RX7JB6;9F01NL;UZ524L
+Welche Endgeräte sind von einem Ausfall der Dose [CR54GCSC] betroffen? | II51KH;QTP45Y
+Welche Endgeräte verlieren die Verbindung wenn die Dose [700A7CKI] ausfällt? | RUKZXD
+Welche Endgeräte kommunizieren über Patchpanel [F4NU9842D9W6I6]? | RH4EL3;59LPLM;UCNVX9;AZ8CC1
+Welche Endgeräte verlieren die Verbindung wenn das Patchpanel [PJJ7QHXGLLATLW] ausfällt? | TL6J1L;4ILUAA;V9Z6FA;N7EOQJ;AJVUP8;G09A0N;2E8OBG
+Der Raum [R 082] benötigt neue Teppichböden. Wieviel Quadratmeter Teppich muss ich bestellen? | 101.556
+An welche Switch hängt der PC [LH967B]? | AMDFTMPOPYA2
+Welche Endgeräte verlieren die Verbindung wenn die Dose [UB9YXPNY] ausfällt? | A0ET24

@@ -1,0 +1,634 @@
+.venv) container@29b355857737:~/ARACHNE/ToG-2/ToG-2$ python main_tog2.py   --dataset InfoCable2   --LLM_type gemma3:27b   --LLM_type_rp gemma3:27b   --max_length 256   --temperature_exploration 0   --temperature_reasoning 0   --width 5   --depth 5   --embedding_model_name bm25   --topic_prune False   --clue_query Falseclear
+Available GPU IDs: 0
+loading rank model bm25...
+Start Running ToG on InfoCable2 dataset.
+Dataset length: 398
+Test samples length: 2000
+[DEBUG] loading KG from: ../data/InfoCable2/kb.txt
+****************** Start stage 1: reasoning preparation ...
+****** Question: Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+****** CoT SC score: 0.1
+
+
+Question   Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+topic_entity   R 075
+
+
+No topic prune.
+---------------collecting topic_entity docs---------------
+
+-----------------------depth: 1-----------------------
+
+---------------Find relation for: R 075.---------------
+---------------total 5 rels
+[{'relation': 'IST_IN_RAUM', 'score': 10.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': False}, {'relation': 'ETAGE', 'score': 7.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'FLÄCHE', 'score': 3.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'NUTZUNGSART', 'score': 2.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 1.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}]
+
+
+
+-------------------------------Searching R 075relation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'QASRWJQA', 'name': 'QASRWJQA'}, {'id': '0OUA3KYG', 'name': '0OUA3KYG'}, {'id': '6KL3W5PB', 'name': '6KL3W5PB'}, {'id': 'FBZ9X553', 'name': 'FBZ9X553'}, {'id': 'TY5TZ8', 'name': 'TY5TZ8'}, {'id': '3EZWOB', 'name': '3EZWOB'}, {'id': 'C65C7F', 'name': 'C65C7F'}, {'id': 'Z95TVG', 'name': 'Z95TVG'}, {'id': '3J8TCB', 'name': '3J8TCB'}, {'id': '4TM6MW', 'name': '4TM6MW'}, {'id': 'NMGOK8', 'name': 'NMGOK8'}, {'id': 'NGET4V', 'name': 'NGET4V'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  ETAGE
+
+---------------Collected entity_candidates---------------
+[{'id': '0', 'name': '0'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  FLÄCHE
+
+---------------Collected entity_candidates---------------
+[{'id': '110.664', 'name': '110.664'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  NUTZUNGSART
+
+---------------Collected entity_candidates---------------
+[{'id': 'Sanitärraum', 'name': 'Sanitärraum'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Raum', 'name': 'Raum'}]
+
+---------------Collecting entity_candidates docs---------------
+QASRWJQA 2.4467798386485935 IST_IN_RAUM
+FBZ9X553 1.0986678573670718 IST_IN_RAUM
+6KL3W5PB 0.4936632902596336 IST_IN_RAUM
+0OUA3KYG 0.22181721483506053 IST_IN_RAUM
+Raum 0.09845846038014598 HAT_KOMPONENTENTYP
+-----------reasoning result-----------
+{No}. {We need to find which of the listed doses (QASRWJQA, FBZ9X553, 6KL3W5PB, 0OUA3KYG) are connected to the switch.}
+
+Given a technical network/building question, retrieved knowledge triplets, and retrieved references, decide whether the current information is sufficient to answer the question.
+Your answer must begin with {Yes} or {No}.
+If {Yes}, provide the answer in curly brackets {xxxxxx}.
+If {No}, provide a short clue in curly brackets {xxxxxx} describing what still needs to be found.
+
+Example 1:
+Question:
+Zu welchem Patchpanel gelange ich von Dose JKWMJ288?
+Clues: None
+Knowledge Triplets:
+JKWMJ288, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+JKWMJ288 is connected to PP_A12.
+PP_A12 is a patchpanel.
+Answer:
+{Yes}. The answer is {PP_A12}.
+
+Example 2:
+Question:
+An welchen Switch ist die Dose Z82LCI9W angeschlossen?
+Clues: None
+Knowledge Triplets:
+Z82LCI9W, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+The socket is connected to patchpanel PP_A12.
+Answer:
+{No}. The current information identifies the patchpanel but not the switch. The clue is {find the entity connected to PP_A12 that has component type Switch}.
+
+Now carefully consider the following case:
+### Question:Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+### Knowledge Triplets:
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('R 075', 'IST_IN_RAUM', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+clue:
+
+### Retrieved References:
+
+R 075 HAT_KOMPONENTENTYP Raum.
+R 075 ID d152305a-4739-4705-b322-cfe45a16c9d1.
+R 075 NUTZUNGSART Sanitärraum.
+QASRWJQA HAT_KOMPONENTENTYP Dose.
+QASRWJQA IST_IN_RAUM R 075.
+FBZ9X553 HAT_KOMPONENTENTYP Dose.
+6KL3W5PB HAT_KOMPONENTENTYP Dose.
+0OUA3KYG HAT_KOMPONENTENTYP Dose.
+### Answer:
+
+-----------------------depth 1 still not find the answer.
+
+-----------------------depth: 2-----------------------
+
+---------------Find relation for: QASRWJQA,FBZ9X553,6KL3W5PB,0OUA3KYG,Raum.---------------
+---------------total 8 rels
+[{'relation': 'IST_VERSCHALTET_MIT', 'score': 10.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 5.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'PORTSHINTENBELEGT', 'score': 3.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'PORTSVORNEBELEGT', 'score': 2.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'IST_IN_RAUM', 'score': 2.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'IST_VERSCHALTET_MIT', 'score': 10.0, 'entity_id': 'FBZ9X553', 'entity_name': 'FBZ9X553', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 5.0, 'entity_id': 'FBZ9X553', 'entity_name': 'FBZ9X553', 'head': True}, {'relation': 'PORTSHINTENBELEGT', 'score': 3.0, 'entity_id': 'FBZ9X553', 'entity_name': 'FBZ9X553', 'head': True}]
+
+
+
+-------------------------------Searching QASRWJQArelation:  IST_VERSCHALTET_MIT
+
+---------------Collected entity_candidates---------------
+[{'id': '3ONH9WAOTRU5YJ', 'name': '3ONH9WAOTRU5YJ'}, {'id': 'TY5TZ8', 'name': 'TY5TZ8'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Dose', 'name': 'Dose'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  PORTSHINTENBELEGT
+
+---------------Collected entity_candidates---------------
+[{'id': '1', 'name': '1'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  PORTSVORNEBELEGT
+
+---------------Collected entity_candidates---------------
+[{'id': '1', 'name': '1'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'R 075', 'name': 'R 075'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching FBZ9X553relation:  IST_VERSCHALTET_MIT
+
+---------------Collected entity_candidates---------------
+[{'id': '355FWEK4A9LZFQ', 'name': '355FWEK4A9LZFQ'}, {'id': 'C65C7F', 'name': 'C65C7F'}, {'id': 'Z95TVG', 'name': 'Z95TVG'}, {'id': '3J8TCB', 'name': '3J8TCB'}, {'id': 'NMGOK8', 'name': 'NMGOK8'}, {'id': 'NGET4V', 'name': 'NGET4V'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching FBZ9X553relation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Dose', 'name': 'Dose'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching FBZ9X553relation:  PORTSHINTENBELEGT
+
+---------------Collected entity_candidates---------------
+[{'id': '1', 'name': '1'}]
+
+---------------Collecting entity_candidates docs---------------
+R 075 6.5174168887062836 IST_IN_RAUM
+Z95TVG 1.232783657124083 IST_VERSCHALTET_MIT
+TY5TZ8 0.24889472781406954 IST_VERSCHALTET_MIT
+NMGOK8 0.0020483406517444822 IST_VERSCHALTET_MIT
+-----------reasoning result-----------
+{No}. {We need to find which of the doses (QASRWJQA, FBZ9X553, 6KL3W5PB, 0OUA3KYG) is connected to a switch.}
+
+Given a technical network/building question, retrieved knowledge triplets, and retrieved references, decide whether the current information is sufficient to answer the question.
+Your answer must begin with {Yes} or {No}.
+If {Yes}, provide the answer in curly brackets {xxxxxx}.
+If {No}, provide a short clue in curly brackets {xxxxxx} describing what still needs to be found.
+
+Example 1:
+Question:
+Zu welchem Patchpanel gelange ich von Dose JKWMJ288?
+Clues: None
+Knowledge Triplets:
+JKWMJ288, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+JKWMJ288 is connected to PP_A12.
+PP_A12 is a patchpanel.
+Answer:
+{Yes}. The answer is {PP_A12}.
+
+Example 2:
+Question:
+An welchen Switch ist die Dose Z82LCI9W angeschlossen?
+Clues: None
+Knowledge Triplets:
+Z82LCI9W, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+The socket is connected to patchpanel PP_A12.
+Answer:
+{No}. The current information identifies the patchpanel but not the switch. The clue is {find the entity connected to PP_A12 that has component type Switch}.
+
+Now carefully consider the following case:
+### Question:Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+### Knowledge Triplets:
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('R 075', 'IST_IN_RAUM', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+(('QASRWJQA', 'IST_IN_RAUM', 'R 075'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'Z95TVG'), ('QASRWJQA', 'IST_VERSCHALTET_MIT', 'TY5TZ8'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'NMGOK8'))
+clue:
+
+### Retrieved References:
+
+R 075 HAT_KOMPONENTENTYP Raum.
+R 075 NUTZUNGSART Sanitärraum.
+QASRWJQA IST_IN_RAUM R 075.
+Z95TVG IST_IN_RAUM R 075.
+TY5TZ8 IST_IN_RAUM R 075.
+R 075 ETAGE 0.
+NMGOK8 IST_IN_RAUM R 075.
+QASRWJQA HAT_KOMPONENTENTYP Dose.
+FBZ9X553 HAT_KOMPONENTENTYP Dose.
+6KL3W5PB HAT_KOMPONENTENTYP Dose.
+### Answer:
+
+-----------------------depth 2 still not find the answer.
+
+-----------------------depth: 3-----------------------
+
+---------------Find relation for: R 075,Z95TVG,TY5TZ8,NMGOK8.---------------
+---------------total 9 rels
+[{'relation': 'IST_IN_RAUM', 'score': 10.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': False}, {'relation': 'NUTZUNGSART', 'score': 3.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'ETAGE', 'score': 2.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'FLÄCHE', 'score': 1.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 1.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'IST_VERSCHALTET_MIT', 'score': 10.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 5.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}, {'relation': 'IST_IN_RAUM', 'score': 3.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}, {'relation': 'NENNLEISTUNG', 'score': 0.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}]
+
+
+
+-------------------------------Searching R 075relation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'QASRWJQA', 'name': 'QASRWJQA'}, {'id': '0OUA3KYG', 'name': '0OUA3KYG'}, {'id': '6KL3W5PB', 'name': '6KL3W5PB'}, {'id': 'FBZ9X553', 'name': 'FBZ9X553'}, {'id': 'TY5TZ8', 'name': 'TY5TZ8'}, {'id': '3EZWOB', 'name': '3EZWOB'}, {'id': 'C65C7F', 'name': 'C65C7F'}, {'id': 'Z95TVG', 'name': 'Z95TVG'}, {'id': '3J8TCB', 'name': '3J8TCB'}, {'id': '4TM6MW', 'name': '4TM6MW'}, {'id': 'NMGOK8', 'name': 'NMGOK8'}, {'id': 'NGET4V', 'name': 'NGET4V'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  NUTZUNGSART
+
+---------------Collected entity_candidates---------------
+[{'id': 'Sanitärraum', 'name': 'Sanitärraum'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  ETAGE
+
+---------------Collected entity_candidates---------------
+[{'id': '0', 'name': '0'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  FLÄCHE
+
+---------------Collected entity_candidates---------------
+[{'id': '110.664', 'name': '110.664'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Raum', 'name': 'Raum'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  IST_VERSCHALTET_MIT
+
+---------------Collected entity_candidates---------------
+[{'id': 'FBZ9X553', 'name': 'FBZ9X553'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Lautsprecher', 'name': 'Lautsprecher'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'R 075', 'name': 'R 075'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  NENNLEISTUNG
+
+---------------Collected entity_candidates---------------
+[{'id': '6', 'name': '6'}]
+
+---------------Collecting entity_candidates docs---------------
+QASRWJQA 2.4403672934321343 IST_IN_RAUM
+FBZ9X553 1.5892293671953979 IST_VERSCHALTET_MIT
+6KL3W5PB 0.22138512613458636 IST_IN_RAUM
+0OUA3KYG 0.09947474939701413 IST_IN_RAUM
+Raum 0.031744485855820403 HAT_KOMPONENTENTYP
+-----------reasoning result-----------
+{No}. {We need to identify which of the doses (QASRWJQA, FBZ9X553, 6KL3W5PB, 0OUA3KYG) are connected to a switch and are currently not occupied.}
+
+Given a technical network/building question, retrieved knowledge triplets, and retrieved references, decide whether the current information is sufficient to answer the question.
+Your answer must begin with {Yes} or {No}.
+If {Yes}, provide the answer in curly brackets {xxxxxx}.
+If {No}, provide a short clue in curly brackets {xxxxxx} describing what still needs to be found.
+
+Example 1:
+Question:
+Zu welchem Patchpanel gelange ich von Dose JKWMJ288?
+Clues: None
+Knowledge Triplets:
+JKWMJ288, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+JKWMJ288 is connected to PP_A12.
+PP_A12 is a patchpanel.
+Answer:
+{Yes}. The answer is {PP_A12}.
+
+Example 2:
+Question:
+An welchen Switch ist die Dose Z82LCI9W angeschlossen?
+Clues: None
+Knowledge Triplets:
+Z82LCI9W, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+The socket is connected to patchpanel PP_A12.
+Answer:
+{No}. The current information identifies the patchpanel but not the switch. The clue is {find the entity connected to PP_A12 that has component type Switch}.
+
+Now carefully consider the following case:
+### Question:Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+### Knowledge Triplets:
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('R 075', 'IST_IN_RAUM', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+(('QASRWJQA', 'IST_IN_RAUM', 'R 075'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'Z95TVG'), ('QASRWJQA', 'IST_VERSCHALTET_MIT', 'TY5TZ8'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'NMGOK8'))
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('Z95TVG', 'IST_VERSCHALTET_MIT', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+clue:
+
+### Retrieved References:
+
+R 075 HAT_KOMPONENTENTYP Raum.
+R 075 NUTZUNGSART Sanitärraum.
+QASRWJQA IST_IN_RAUM R 075.
+Z95TVG IST_IN_RAUM R 075.
+TY5TZ8 IST_IN_RAUM R 075.
+R 075 ETAGE 0.
+NMGOK8 IST_IN_RAUM R 075.
+QASRWJQA HAT_KOMPONENTENTYP Dose.
+FBZ9X553 HAT_KOMPONENTENTYP Dose.
+6KL3W5PB HAT_KOMPONENTENTYP Dose.
+### Answer:
+
+-----------------------depth 3 still not find the answer.
+
+-----------------------depth: 4-----------------------
+
+---------------Find relation for: QASRWJQA,FBZ9X553,6KL3W5PB,0OUA3KYG,Raum.---------------
+---------------total 8 rels
+[{'relation': 'IST_VERSCHALTET_MIT', 'score': 10.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 5.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'PORTSHINTENBELEGT', 'score': 3.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'PORTSVORNEBELEGT', 'score': 2.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'IST_IN_RAUM', 'score': 2.0, 'entity_id': 'QASRWJQA', 'entity_name': 'QASRWJQA', 'head': True}, {'relation': 'IST_VERSCHALTET_MIT', 'score': 10.0, 'entity_id': 'FBZ9X553', 'entity_name': 'FBZ9X553', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 5.0, 'entity_id': 'FBZ9X553', 'entity_name': 'FBZ9X553', 'head': True}, {'relation': 'PORTSHINTENBELEGT', 'score': 3.0, 'entity_id': 'FBZ9X553', 'entity_name': 'FBZ9X553', 'head': True}]
+
+
+
+-------------------------------Searching QASRWJQArelation:  IST_VERSCHALTET_MIT
+
+---------------Collected entity_candidates---------------
+[{'id': '3ONH9WAOTRU5YJ', 'name': '3ONH9WAOTRU5YJ'}, {'id': 'TY5TZ8', 'name': 'TY5TZ8'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Dose', 'name': 'Dose'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  PORTSHINTENBELEGT
+
+---------------Collected entity_candidates---------------
+[{'id': '1', 'name': '1'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  PORTSVORNEBELEGT
+
+---------------Collected entity_candidates---------------
+[{'id': '1', 'name': '1'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching QASRWJQArelation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'R 075', 'name': 'R 075'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching FBZ9X553relation:  IST_VERSCHALTET_MIT
+
+---------------Collected entity_candidates---------------
+[{'id': '355FWEK4A9LZFQ', 'name': '355FWEK4A9LZFQ'}, {'id': 'C65C7F', 'name': 'C65C7F'}, {'id': 'Z95TVG', 'name': 'Z95TVG'}, {'id': '3J8TCB', 'name': '3J8TCB'}, {'id': 'NMGOK8', 'name': 'NMGOK8'}, {'id': 'NGET4V', 'name': 'NGET4V'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching FBZ9X553relation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Dose', 'name': 'Dose'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching FBZ9X553relation:  PORTSHINTENBELEGT
+
+---------------Collected entity_candidates---------------
+[{'id': '1', 'name': '1'}]
+
+---------------Collecting entity_candidates docs---------------
+R 075 6.5174168887062836 IST_IN_RAUM
+Z95TVG 1.232783657124083 IST_VERSCHALTET_MIT
+TY5TZ8 0.24889472781406954 IST_VERSCHALTET_MIT
+NMGOK8 0.0020483406517444822 IST_VERSCHALTET_MIT
+-----------reasoning result-----------
+{No}. {Determine which of the Doses (QASRWJQA, FBZ9X553, 6KL3W5PB, 0OUA3KYG) are connected to a switch.}
+
+Given a technical network/building question, retrieved knowledge triplets, and retrieved references, decide whether the current information is sufficient to answer the question.
+Your answer must begin with {Yes} or {No}.
+If {Yes}, provide the answer in curly brackets {xxxxxx}.
+If {No}, provide a short clue in curly brackets {xxxxxx} describing what still needs to be found.
+
+Example 1:
+Question:
+Zu welchem Patchpanel gelange ich von Dose JKWMJ288?
+Clues: None
+Knowledge Triplets:
+JKWMJ288, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+JKWMJ288 is connected to PP_A12.
+PP_A12 is a patchpanel.
+Answer:
+{Yes}. The answer is {PP_A12}.
+
+Example 2:
+Question:
+An welchen Switch ist die Dose Z82LCI9W angeschlossen?
+Clues: None
+Knowledge Triplets:
+Z82LCI9W, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+The socket is connected to patchpanel PP_A12.
+Answer:
+{No}. The current information identifies the patchpanel but not the switch. The clue is {find the entity connected to PP_A12 that has component type Switch}.
+
+Now carefully consider the following case:
+### Question:Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+### Knowledge Triplets:
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('R 075', 'IST_IN_RAUM', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+(('QASRWJQA', 'IST_IN_RAUM', 'R 075'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'Z95TVG'), ('QASRWJQA', 'IST_VERSCHALTET_MIT', 'TY5TZ8'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'NMGOK8'))
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('Z95TVG', 'IST_VERSCHALTET_MIT', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+(('QASRWJQA', 'IST_IN_RAUM', 'R 075'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'Z95TVG'), ('QASRWJQA', 'IST_VERSCHALTET_MIT', 'TY5TZ8'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'NMGOK8'))
+clue:
+
+### Retrieved References:
+
+R 075 HAT_KOMPONENTENTYP Raum.
+R 075 NUTZUNGSART Sanitärraum.
+QASRWJQA IST_IN_RAUM R 075.
+Z95TVG IST_IN_RAUM R 075.
+TY5TZ8 IST_IN_RAUM R 075.
+R 075 ETAGE 0.
+NMGOK8 IST_IN_RAUM R 075.
+QASRWJQA HAT_KOMPONENTENTYP Dose.
+FBZ9X553 HAT_KOMPONENTENTYP Dose.
+6KL3W5PB HAT_KOMPONENTENTYP Dose.
+### Answer:
+
+-----------------------depth 4 still not find the answer.
+
+-----------------------depth: 5-----------------------
+
+---------------Find relation for: R 075,Z95TVG,TY5TZ8,NMGOK8.---------------
+---------------total 9 rels
+[{'relation': 'IST_IN_RAUM', 'score': 10.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': False}, {'relation': 'NUTZUNGSART', 'score': 3.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'ETAGE', 'score': 2.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'FLÄCHE', 'score': 1.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 1.0, 'entity_id': 'R 075', 'entity_name': 'R 075', 'head': True}, {'relation': 'IST_VERSCHALTET_MIT', 'score': 10.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}, {'relation': 'HAT_KOMPONENTENTYP', 'score': 5.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}, {'relation': 'IST_IN_RAUM', 'score': 3.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}, {'relation': 'NENNLEISTUNG', 'score': 0.0, 'entity_id': 'Z95TVG', 'entity_name': 'Z95TVG', 'head': True}]
+
+
+
+-------------------------------Searching R 075relation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'QASRWJQA', 'name': 'QASRWJQA'}, {'id': '0OUA3KYG', 'name': '0OUA3KYG'}, {'id': '6KL3W5PB', 'name': '6KL3W5PB'}, {'id': 'FBZ9X553', 'name': 'FBZ9X553'}, {'id': 'TY5TZ8', 'name': 'TY5TZ8'}, {'id': '3EZWOB', 'name': '3EZWOB'}, {'id': 'C65C7F', 'name': 'C65C7F'}, {'id': 'Z95TVG', 'name': 'Z95TVG'}, {'id': '3J8TCB', 'name': '3J8TCB'}, {'id': '4TM6MW', 'name': '4TM6MW'}, {'id': 'NMGOK8', 'name': 'NMGOK8'}, {'id': 'NGET4V', 'name': 'NGET4V'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  NUTZUNGSART
+
+---------------Collected entity_candidates---------------
+[{'id': 'Sanitärraum', 'name': 'Sanitärraum'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  ETAGE
+
+---------------Collected entity_candidates---------------
+[{'id': '0', 'name': '0'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  FLÄCHE
+
+---------------Collected entity_candidates---------------
+[{'id': '110.664', 'name': '110.664'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching R 075relation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Raum', 'name': 'Raum'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  IST_VERSCHALTET_MIT
+
+---------------Collected entity_candidates---------------
+[{'id': 'FBZ9X553', 'name': 'FBZ9X553'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  HAT_KOMPONENTENTYP
+
+---------------Collected entity_candidates---------------
+[{'id': 'Lautsprecher', 'name': 'Lautsprecher'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  IST_IN_RAUM
+
+---------------Collected entity_candidates---------------
+[{'id': 'R 075', 'name': 'R 075'}]
+
+---------------Collecting entity_candidates docs---------------
+
+-------------------------------Searching Z95TVGrelation:  NENNLEISTUNG
+
+---------------Collected entity_candidates---------------
+[{'id': '6', 'name': '6'}]
+
+---------------Collecting entity_candidates docs---------------
+QASRWJQA 2.4403672934321343 IST_IN_RAUM
+FBZ9X553 1.5892293671953979 IST_VERSCHALTET_MIT
+6KL3W5PB 0.22138512613458636 IST_IN_RAUM
+0OUA3KYG 0.09947474939701413 IST_IN_RAUM
+Raum 0.031744485855820403 HAT_KOMPONENTENTYP
+-----------reasoning result-----------
+{No}. The information shows several doses in room R 075, but doesn't indicate which ones are connected to the switch or are currently unoccupied. {find the unoccupied doses connected to the switch}.
+
+Given a technical network/building question, retrieved knowledge triplets, and retrieved references, decide whether the current information is sufficient to answer the question.
+Your answer must begin with {Yes} or {No}.
+If {Yes}, provide the answer in curly brackets {xxxxxx}.
+If {No}, provide a short clue in curly brackets {xxxxxx} describing what still needs to be found.
+
+Example 1:
+Question:
+Zu welchem Patchpanel gelange ich von Dose JKWMJ288?
+Clues: None
+Knowledge Triplets:
+JKWMJ288, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+JKWMJ288 is connected to PP_A12.
+PP_A12 is a patchpanel.
+Answer:
+{Yes}. The answer is {PP_A12}.
+
+Example 2:
+Question:
+An welchen Switch ist die Dose Z82LCI9W angeschlossen?
+Clues: None
+Knowledge Triplets:
+Z82LCI9W, IST_VERSCHALTET_MIT, PP_A12
+PP_A12, HAT_KOMPONENTENTYP, Patchpanel
+Retrieved References:
+The socket is connected to patchpanel PP_A12.
+Answer:
+{No}. The current information identifies the patchpanel but not the switch. The clue is {find the entity connected to PP_A12 that has component type Switch}.
+
+Now carefully consider the following case:
+### Question:Welche unbelegte Dose in Raum [R 075] ist bis zum Switch durchgeschaltet?
+### Knowledge Triplets:
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('R 075', 'IST_IN_RAUM', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+(('QASRWJQA', 'IST_IN_RAUM', 'R 075'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'Z95TVG'), ('QASRWJQA', 'IST_VERSCHALTET_MIT', 'TY5TZ8'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'NMGOK8'))
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('Z95TVG', 'IST_VERSCHALTET_MIT', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+(('QASRWJQA', 'IST_IN_RAUM', 'R 075'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'Z95TVG'), ('QASRWJQA', 'IST_VERSCHALTET_MIT', 'TY5TZ8'), ('FBZ9X553', 'IST_VERSCHALTET_MIT', 'NMGOK8'))
+(('R 075', 'IST_IN_RAUM', 'QASRWJQA'), ('Z95TVG', 'IST_VERSCHALTET_MIT', 'FBZ9X553'), ('R 075', 'IST_IN_RAUM', '6KL3W5PB'), ('R 075', 'IST_IN_RAUM', '0OUA3KYG'), ('R 075', 'HAT_KOMPONENTENTYP', 'Raum'))
+clue:
+
+### Retrieved References:
+
+R 075 HAT_KOMPONENTENTYP Raum.
+R 075 NUTZUNGSART Sanitärraum.
+QASRWJQA IST_IN_RAUM R 075.
+Z95TVG IST_IN_RAUM R 075.
+TY5TZ8 IST_IN_RAUM R 075.
+R 075 ETAGE 0.
+NMGOK8 IST_IN_RAUM R 075.
+QASRWJQA HAT_KOMPONENTENTYP Dose.
+FBZ9X553 HAT_KOMPONENTENTYP Dose.
+6KL3W5PB HAT_KOMPONENTENTYP Dose.
+### Answer:
+
+-----------------------depth 5 still not find the answer.
+Last situation.Not into depth. whether it trigger
+(.venv) container@29b355857737:~/ARACHNE/ToG-2/ToG-2$ 

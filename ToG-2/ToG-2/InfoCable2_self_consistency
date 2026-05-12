@@ -1,0 +1,1 @@
+{"question": "Welche Dose in Raum [R 095] ist unbelegt?", "entities": {"R 095": "R 095"}, "answer": "67SPY5AB", "id": 215, "cot_sc_score": 0.1, "cot_sc_response": "First, identify room R 095.\nSecond, retrieve all sockets in this room and check for the \"unbelegt\" (unoccupied) attribute.\nThe answer is {R76B5W}.", "cot_sc_answer": "{r76b5w}."}

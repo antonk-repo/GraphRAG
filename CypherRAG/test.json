@@ -1,0 +1,2310 @@
+[
+    {
+        "value": {
+            "HEIGHT_IN_CM": {
+                "type": "relationship",
+                "count": 650,
+                "properties": {}
+            },
+            "LoudspeakerFunction": {
+                "count": 2,
+                "relationships": {
+                    "HAS_LOUDSPEAKER_FUNCTION": {
+                        "count": 102,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Phone"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FocalDistanceTo": {
+                "count": 65,
+                "relationships": {
+                    "FOCAL_DISTANCE_TO": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "TiltFrom": {
+                "count": 39,
+                "relationships": {
+                    "TILT_FROM": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Gender": {
+                "count": 3,
+                "relationships": {
+                    "HAS_GENDER": {
+                        "count": 198,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Loudspeaker": {
+                "count": 111,
+                "relationships": {
+                    "SOUND_PRESSURE_LEVEL": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "SoundPressureLevel"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "HAS_IMPEDANCE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Impedance"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    },
+                    "NOMINAL_CAPACITY": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NominalCapacity"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Employee"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "RamMByte": {
+                "count": 6,
+                "relationships": {
+                    "RAM_IN_MBYTE": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Department": {
+                "count": 15,
+                "relationships": {
+                    "BELONGS_TO_DEPARTMENT": {
+                        "count": 198,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "CONNECTED_TO": {
+                "type": "relationship",
+                "count": 2100,
+                "properties": {}
+            },
+            "Telefax": {
+                "count": 90,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 85,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "RAM_IN_MBYTE": {
+                "type": "relationship",
+                "count": 101,
+                "properties": {}
+            },
+            "Street": {
+                "count": 1,
+                "relationships": {
+                    "HAS_STREET": {
+                        "count": 1,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Building"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "REAR_PORTS": {
+                "type": "relationship",
+                "count": 400,
+                "properties": {}
+            },
+            "PrintLanguage": {
+                "count": 4,
+                "relationships": {
+                    "SUPPORTS_PRINT_LANGUAGES": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HeightCm": {
+                "count": 408,
+                "relationships": {
+                    "HEIGHT_IN_CM": {
+                        "count": 400,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "NetworkSocket",
+                            "Door"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FrontPorts": {
+                "count": 7,
+                "relationships": {
+                    "FRONT_PORTS": {
+                        "count": 400,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FOCAL_DISTANCE_TO": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "SoundPressureLevel": {
+                "count": 70,
+                "relationships": {
+                    "SOUND_PRESSURE_LEVEL": {
+                        "count": 111,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Loudspeaker"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "SignalType": {
+                "count": 1,
+                "relationships": {
+                    "HAS_SIGNAL_TYPE": {
+                        "count": 102,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Phone"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FreeUserPorts": {
+                "count": 2,
+                "relationships": {
+                    "FREE_USER_PORTS": {
+                        "count": 400,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "IS_ON_FLOOR": {
+                "type": "relationship",
+                "count": 250,
+                "properties": {}
+            },
+            "SUPPORTS_DATA": {
+                "type": "relationship",
+                "count": 102,
+                "properties": {}
+            },
+            "SUPPORTS_PRINT_LANGUAGES": {
+                "type": "relationship",
+                "count": 101,
+                "properties": {}
+            },
+            "PixelY": {
+                "count": 5,
+                "relationships": {
+                    "PIXEL_Y": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "MaximumResolution": {
+                "count": 3,
+                "relationships": {
+                    "MAXIMUM_RESOLUTION": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PixelX": {
+                "count": 5,
+                "relationships": {
+                    "PIXEL_X": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Employee": {
+                "count": 198,
+                "relationships": {
+                    "HAS_GENDER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Gender"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 102,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Phone",
+                            "Loudspeaker",
+                            "Camera",
+                            "PC",
+                            "Printer",
+                            "Telefax"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "HAS_EMAIL": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Email"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    },
+                    "PHONE_NUMBER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PhoneNumber"
+                        ]
+                    },
+                    "LAST_NAME": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "LastName"
+                        ]
+                    },
+                    "BELONGS_TO_DEPARTMENT": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Department"
+                        ]
+                    },
+                    "FIRST_NAME": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "FirstName"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Switch": {
+                "count": 80,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 150,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PatchPanel"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HAS_RESOLUTION": {
+                "type": "relationship",
+                "count": 90,
+                "properties": {}
+            },
+            "Impedance": {
+                "count": 1,
+                "relationships": {
+                    "HAS_IMPEDANCE": {
+                        "count": 111,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Loudspeaker"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PHONE_NUMBER": {
+                "type": "relationship",
+                "count": 198,
+                "properties": {}
+            },
+            "SUPPORTS_FORMAT": {
+                "type": "relationship",
+                "count": 101,
+                "properties": {}
+            },
+            "Building": {
+                "count": 1,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "HAS_LOCATION": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Location"
+                        ]
+                    },
+                    "HAS_STREET": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Street"
+                        ]
+                    },
+                    "IS_IN_BUILDING": {
+                        "count": 250,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "HAS_NUMBER_OF_FLOORS": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NumberOfFloors"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PAN_TO": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "PatchPanel": {
+                "count": 150,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 510,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket",
+                            "Switch"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "CHIP_X": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "TYPE_OF_USE": {
+                "type": "relationship",
+                "count": 250,
+                "properties": {}
+            },
+            "COST_CENTER": {
+                "type": "relationship",
+                "count": 798,
+                "properties": {}
+            },
+            "CHIP_Y": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "LAST_NAME": {
+                "type": "relationship",
+                "count": 198,
+                "properties": {}
+            },
+            "PanTo": {
+                "count": 1,
+                "relationships": {
+                    "PAN_TO": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "TILT_TO": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "AreaSqm": {
+                "count": 250,
+                "relationships": {
+                    "HAS_AREA_SQM": {
+                        "count": 250,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Room"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "TILT_FROM": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "MassKg": {
+                "count": 37,
+                "relationships": {
+                    "MASS_IN_KG": {
+                        "count": 90,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "PC",
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PAN_FROM": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "PowerConsumptionW": {
+                "count": 98,
+                "relationships": {
+                    "POWER_CONSUMPTION_IN_W": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FirstName": {
+                "count": 69,
+                "relationships": {
+                    "FIRST_NAME": {
+                        "count": 198,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "TiltTo": {
+                "count": 81,
+                "relationships": {
+                    "TILT_TO": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HAS_EMAIL": {
+                "type": "relationship",
+                "count": 198,
+                "properties": {}
+            },
+            "AlphaMaximum": {
+                "count": 80,
+                "relationships": {
+                    "ALPHA_MAXIMUM": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PanFrom": {
+                "count": 1,
+                "relationships": {
+                    "PAN_FROM": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "IS_IN_ROOM": {
+                "type": "relationship",
+                "count": 1480,
+                "properties": {}
+            },
+            "AlphaMinimum": {
+                "count": 25,
+                "relationships": {
+                    "ALPHA_MINIMUM": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PhoneNumber": {
+                "count": 198,
+                "relationships": {
+                    "PHONE_NUMBER": {
+                        "count": 198,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Email": {
+                "count": 198,
+                "relationships": {
+                    "HAS_EMAIL": {
+                        "count": 198,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "OccupiedFrontPorts": {
+                "count": 9,
+                "relationships": {
+                    "OCCUPIED_FRONT_PORTS": {
+                        "count": 400,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HAS_AREA_SQM": {
+                "type": "relationship",
+                "count": 250,
+                "properties": {}
+            },
+            "HAS_STREET": {
+                "type": "relationship",
+                "count": 1,
+                "properties": {}
+            },
+            "Printer": {
+                "count": 101,
+                "relationships": {
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 90,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    },
+                    "HAS_DEVICE_TYPE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "DeviceType"
+                        ]
+                    },
+                    "RAM_IN_MBYTE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "RamMByte"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Employee"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "MASS_IN_KG": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "MassKg"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    },
+                    "MAXIMUM_RESOLUTION": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "MaximumResolution"
+                        ]
+                    },
+                    "POWER_CONSUMPTION_IN_W": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PowerConsumptionW"
+                        ]
+                    },
+                    "SUPPORTS_PRINT_LANGUAGES": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PrintLanguage"
+                        ]
+                    },
+                    "SUPPORTS_FORMAT": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Format"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "RearPorts": {
+                "count": 1,
+                "relationships": {
+                    "REAR_PORTS": {
+                        "count": 400,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "ChipY": {
+                "count": 10,
+                "relationships": {
+                    "CHIP_Y": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "MAXIMUM_RESOLUTION": {
+                "type": "relationship",
+                "count": 101,
+                "properties": {}
+            },
+            "ChipX": {
+                "count": 10,
+                "relationships": {
+                    "CHIP_X": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HAS_SIGNAL_TYPE": {
+                "type": "relationship",
+                "count": 102,
+                "properties": {}
+            },
+            "HAS_ID": {
+                "type": "relationship",
+                "count": 1929,
+                "properties": {}
+            },
+            "Camera": {
+                "count": 106,
+                "relationships": {
+                    "PAN_TO": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PanTo"
+                        ]
+                    },
+                    "PIXEL_X": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PixelX"
+                        ]
+                    },
+                    "FOCAL_DISTANCE_TO": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "FocalDistanceTo"
+                        ]
+                    },
+                    "PAN_FROM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PanFrom"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Employee"
+                        ]
+                    },
+                    "CHIP_X": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "ChipX"
+                        ]
+                    },
+                    "ALPHA_MAXIMUM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "AlphaMaximum"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    },
+                    "CHIP_Y": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "ChipY"
+                        ]
+                    },
+                    "FOCAL_DISTANCE_FROM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "FocalDistanceFrom"
+                        ]
+                    },
+                    "TILT_TO": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "TiltTo"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 91,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "TILT_FROM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "TiltFrom"
+                        ]
+                    },
+                    "PIXEL_Y": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "PixelY"
+                        ]
+                    },
+                    "ALPHA_MINIMUM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "AlphaMinimum"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FocalDistanceFrom": {
+                "count": 5,
+                "relationships": {
+                    "FOCAL_DISTANCE_FROM": {
+                        "count": 106,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Camera"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "POWER_CONSUMPTION_IN_W": {
+                "type": "relationship",
+                "count": 101,
+                "properties": {}
+            },
+            "FOCAL_DISTANCE_FROM": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "SupportsData": {
+                "count": 2,
+                "relationships": {
+                    "SUPPORTS_DATA": {
+                        "count": 102,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Phone"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "DeviceType": {
+                "count": 3,
+                "relationships": {
+                    "HAS_DEVICE_TYPE": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HAS_IMPEDANCE": {
+                "type": "relationship",
+                "count": 111,
+                "properties": {}
+            },
+            "HAS_DEVICE_TYPE": {
+                "type": "relationship",
+                "count": 101,
+                "properties": {}
+            },
+            "HAS_GENDER": {
+                "type": "relationship",
+                "count": 198,
+                "properties": {}
+            },
+            "OCCUPIED_REAR_PORTS": {
+                "type": "relationship",
+                "count": 400,
+                "properties": {}
+            },
+            "LastName": {
+                "count": 67,
+                "relationships": {
+                    "LAST_NAME": {
+                        "count": 198,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PIXEL_Y": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "ALPHA_MINIMUM": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "Resolution": {
+                "count": 5,
+                "relationships": {
+                    "HAS_RESOLUTION": {
+                        "count": 90,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "PC"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "NetworkSocket": {
+                "count": 400,
+                "relationships": {
+                    "HEIGHT_IN_CM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "HeightCm"
+                        ]
+                    },
+                    "FRONT_PORTS": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "FrontPorts"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 900,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Printer",
+                            "PC",
+                            "PatchPanel",
+                            "Phone",
+                            "Camera",
+                            "Telefax",
+                            "Loudspeaker"
+                        ]
+                    },
+                    "FREE_USER_PORTS": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "FreeUserPorts"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "OCCUPIED_FRONT_PORTS": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "OccupiedFrontPorts"
+                        ]
+                    },
+                    "OCCUPIED_REAR_PORTS": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "OccupiedRearPorts"
+                        ]
+                    },
+                    "REAR_PORTS": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "RearPorts"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FRONT_PORTS": {
+                "type": "relationship",
+                "count": 400,
+                "properties": {}
+            },
+            "IdValue": {
+                "count": 1929,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 80,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Switch",
+                            "PatchPanel",
+                            "NetworkSocket",
+                            "Phone",
+                            "Loudspeaker",
+                            "Camera",
+                            "PC",
+                            "Printer",
+                            "Telefax",
+                            "Room",
+                            "Building",
+                            "Employee",
+                            "Door"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PIXEL_X": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "ASSIGNED_TO_EMPLOYEE": {
+                "type": "relationship",
+                "count": 600,
+                "properties": {}
+            },
+            "MASS_IN_KG": {
+                "type": "relationship",
+                "count": 191,
+                "properties": {}
+            },
+            "ALPHA_MAXIMUM": {
+                "type": "relationship",
+                "count": 106,
+                "properties": {}
+            },
+            "UsageType": {
+                "count": 7,
+                "relationships": {
+                    "TYPE_OF_USE": {
+                        "count": 250,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Room"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "NumberOfFloors": {
+                "count": 1,
+                "relationships": {
+                    "HAS_NUMBER_OF_FLOORS": {
+                        "count": 1,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Building"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FIRST_NAME": {
+                "type": "relationship",
+                "count": 198,
+                "properties": {}
+            },
+            "HAS_NUMBER_OF_FLOORS": {
+                "type": "relationship",
+                "count": 1,
+                "properties": {}
+            },
+            "Format": {
+                "count": 18,
+                "relationships": {
+                    "SUPPORTS_FORMAT": {
+                        "count": 101,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Printer"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "CostCenter": {
+                "count": 15,
+                "relationships": {
+                    "COST_CENTER": {
+                        "count": 102,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Phone",
+                            "Loudspeaker",
+                            "Camera",
+                            "PC",
+                            "Printer",
+                            "Telefax",
+                            "Employee"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Phone": {
+                "count": 102,
+                "relationships": {
+                    "HAS_LOUDSPEAKER_FUNCTION": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "LoudspeakerFunction"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 93,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Employee"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    },
+                    "SUPPORTS_DATA": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "SupportsData"
+                        ]
+                    },
+                    "HAS_SIGNAL_TYPE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "SignalType"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "OCCUPIED_FRONT_PORTS": {
+                "type": "relationship",
+                "count": 400,
+                "properties": {}
+            },
+            "Room": {
+                "count": 250,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "TYPE_OF_USE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "UsageType"
+                        ]
+                    },
+                    "IS_ON_FLOOR": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Floor"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 80,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Switch",
+                            "PatchPanel",
+                            "NetworkSocket",
+                            "Phone",
+                            "Loudspeaker",
+                            "Camera",
+                            "PC",
+                            "Printer",
+                            "Telefax",
+                            "Door"
+                        ]
+                    },
+                    "IS_IN_BUILDING": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Building"
+                        ]
+                    },
+                    "HAS_AREA_SQM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "AreaSqm"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "Floor": {
+                "count": 3,
+                "relationships": {
+                    "IS_ON_FLOOR": {
+                        "count": 250,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Room"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "HAS_LOUDSPEAKER_FUNCTION": {
+                "type": "relationship",
+                "count": 102,
+                "properties": {}
+            },
+            "SOUND_PRESSURE_LEVEL": {
+                "type": "relationship",
+                "count": 111,
+                "properties": {}
+            },
+            "NominalCapacity": {
+                "count": 10,
+                "relationships": {
+                    "NOMINAL_CAPACITY": {
+                        "count": 111,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Loudspeaker"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "NOMINAL_CAPACITY": {
+                "type": "relationship",
+                "count": 111,
+                "properties": {}
+            },
+            "HAS_LOCATION": {
+                "type": "relationship",
+                "count": 1,
+                "properties": {}
+            },
+            "Door": {
+                "count": 250,
+                "relationships": {
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "HEIGHT_IN_CM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "HeightCm"
+                        ]
+                    },
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "PC": {
+                "count": 90,
+                "relationships": {
+                    "IS_IN_ROOM": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Room"
+                        ]
+                    },
+                    "CONNECTED_TO": {
+                        "count": 80,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    },
+                    "ASSIGNED_TO_EMPLOYEE": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Employee"
+                        ]
+                    },
+                    "HAS_RESOLUTION": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "Resolution"
+                        ]
+                    },
+                    "HAS_ID": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "IdValue"
+                        ]
+                    },
+                    "MASS_IN_KG": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "MassKg"
+                        ]
+                    },
+                    "COST_CENTER": {
+                        "count": 0,
+                        "properties": {},
+                        "direction": "out",
+                        "labels": [
+                            "CostCenter"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "FREE_USER_PORTS": {
+                "type": "relationship",
+                "count": 400,
+                "properties": {}
+            },
+            "OccupiedRearPorts": {
+                "count": 2,
+                "relationships": {
+                    "OCCUPIED_REAR_PORTS": {
+                        "count": 400,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "NetworkSocket"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            },
+            "IS_IN_BUILDING": {
+                "type": "relationship",
+                "count": 250,
+                "properties": {}
+            },
+            "BELONGS_TO_DEPARTMENT": {
+                "type": "relationship",
+                "count": 198,
+                "properties": {}
+            },
+            "Location": {
+                "count": 1,
+                "relationships": {
+                    "HAS_LOCATION": {
+                        "count": 1,
+                        "properties": {},
+                        "direction": "in",
+                        "labels": [
+                            "Building"
+                        ]
+                    }
+                },
+                "type": "node",
+                "properties": {
+                    "Name": {
+                        "existence": false,
+                        "type": "STRING",
+                        "indexed": false,
+                        "unique": false
+                    }
+                },
+                "labels": []
+            }
+        }
+    }
+]

@@ -1,0 +1,21 @@
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+[load-WebCWQ]WebCWQ_saved_model.pt
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+[load-WebCWQ]WebCWQ_saved_model.pt
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+[load-WebCWQ]WebCWQ_saved_model.pt
+0  +[1][VAL] H@1:0.4122 H@10:0.7143	[TEST] H@1:0.3894 	[TIME] train:798.5689 inference:45.2993
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+[load-WebCWQ]WebCWQ_saved_model.pt
+0  +[1][VAL] H@1:0.4122 H@10:0.7061	[TEST] H@1:0.3876 	[TIME] train:761.5110 inference:42.4375
+1, 200, 0.000010, 0.9991, 0.000010,  256, 5, 3, 20, 0.1000,idd
+[load-WebCWQ]WebCWQ_saved_model.pt
+0  +[1][VAL] H@1:0.4041 H@10:0.7184	[TEST] H@1:0.3900 	[TIME] train:773.6220 inference:42.5091
+1  +[1][VAL] H@1:0.5102 H@10:0.8000	[TEST] H@1:0.5000 	[TIME] train:1545.0786 inference:43.4723
+2  +[1][VAL] H@1:0.5551 H@10:0.8490	[TEST] H@1:0.5498 	[TIME] train:2312.3502 inference:42.8163
+3  +[1][VAL] H@1:0.5837 H@10:0.8449	[TEST] H@1:0.5657 	[TIME] train:3081.8083 inference:43.4696
+4  +[1][VAL] H@1:0.5837 H@10:0.8449	[TEST] H@1:0.5799 	[TIME] train:3851.4244 inference:42.1574
+5  +[1][VAL] H@1:0.5714 H@10:0.8163	[TEST] H@1:0.5713 	[TIME] train:4614.6368 inference:42.3814
+6  +[1][VAL] H@1:0.6082 H@10:0.8612	[TEST] H@1:0.5928 	[TIME] train:5377.0276 inference:43.3027

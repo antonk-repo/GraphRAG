@@ -1,0 +1,9 @@
+DualR/llama/llama/
+DualR/__pycache__/
+DualR/*.pyc
+text2cypher/.venv
+text2cypher/text2cypher/question_answering/unsloth_compiled_cache/
+__pycache__/
+*.pyc
+text2cypher/question_answering/unsloth_compiled_cache/
+Tog-2/__pycache__
