@@ -1,0 +1,155 @@
+## Neo4j Schema
+
+### Nodes
+- (:Server {Name: STRING}) Beispiele: `ORSN4R`, `UCZE4E`, `NOBYN4`, `QUGOE8`, `RARBBY`
+- (:LoudspeakerFunction {Name: STRING}) Beispiele: `n`, `y`
+- (:FocalDistanceTo {Name: STRING}) Beispiele: `36`, `31`, `62`, `69`, `21`
+- (:TiltFrom {Name: STRING}) Beispiele: `-15`, `3`, `2`, `19`, `13`
+- (:Gender {Name: STRING}) Beispiele: `d`, `m`, `w`
+- (:Loudspeaker {Name: STRING}) Beispiele: `DPBE62`, `VHM63O`, `VUW3JJ`, `30JLWK`, `YOU34J`
+- (:RamMByte {Name: STRING}) Beispiele: `48.0`, `384.0`, `16.0`, `128.0`, `512.0`
+- (:Department {Name: STRING}) Beispiele: `Marketing`, `Business Development`, `Operations`, `Finance`, `Sales`
+- (:Telefax {Name: STRING}) Beispiele: `2OR72X`, `XH9B9S`, `K2GJC2`, `7IW3SF`, `51YBSG`
+- (:Street {Name: STRING}) Beispiele: `5Q6N7KHI Str. 18`
+- (:PrintLanguage {Name: STRING}) Beispiele: `UFRII-LT, PCL5e/6, PS`, `PCL6, PS`, `PCL3`, `PCL5e, PCL6, PS`
+- (:HeightCm {Name: STRING}) Beispiele: `53.08`, `59.04`, `121.83`, `107.84`, `25.02`
+- (:FrontPorts {Name: STRING}) Beispiele: `2`, `3`, `4`, `5`
+- (:SoundPressureLevel {Name: STRING}) Beispiele: `67`, `71`, `82`, `58`, `27`
+- (:SignalType {Name: STRING}) Beispiele: `d`
+- (:FreeUserPorts {Name: STRING}) Beispiele: `False`, `True`
+- (:PixelY {Name: STRING}) Beispiele: `900`, `768`, `1080`, `720`, `1440`
+- (:MaximumResolution {Name: STRING}) Beispiele: `1200`, `2400, 600`, `600`
+- (:PixelX {Name: STRING}) Beispiele: `1280`, `1600`, `1366`, `1920`, `2560`
+- (:Employee {Name: STRING}) Beispiele: `Thomas Martin`, `Amanda Young`, `Anthony Murphy`, `Lisa Brown`, `Michael Hill`
+- (:Switch {Name: STRING}) Beispiele: `QHNF805OTNWY`, `T903LCAIJNIM`, `MUIQVXZNL3SO`, `2NT693QD16FL`, `XEGC6CK3QPUE`
+- (:Impedance {Name: STRING}) Beispiele: `1667.0`
+- (:Building {Name: STRING}) Beispiele: `NYACBYBM`
+- (:PatchPanel {Name: STRING}) Beispiele: `PI2ODRCUGQCY5Z`, `7QDPO540XOIBE7`, `9Z8I0ANJ6W98SQ`, `6AIPU14FDXL3GT`, `NGSNZHBBBQ8UFQ`
+- (:PanTo {Name: STRING}) Beispiele: `180.0`
+- (:AreaSqm {Name: STRING}) Beispiele: `134.516`, `73.619`, `47.398`, `12.308`, `104.624`
+- (:MassKg {Name: STRING}) Beispiele: `8`, `15`, `27`, `33`, `20`
+- (:PowerConsumptionW {Name: STRING}) Beispiele: `382`, `1172`, `1121`, `582`, `1277`
+- (:FirstName {Name: STRING}) Beispiele: `Thomas`, `Amanda`, `Anthony`, `Lisa`, `Michael`
+- (:TiltTo {Name: STRING}) Beispiele: `78`, `85`, `141`, `86`, `87`
+- (:AlphaMaximum {Name: STRING}) Beispiele: `63`, `101`, `49`, `89`, `160`
+- (:PanFrom {Name: STRING}) Beispiele: `-180.0`
+- (:AlphaMinimum {Name: STRING}) Beispiele: `20`, `23`, `18`, `7`, `8`
+- (:PhoneNumber {Name: STRING}) Beispiele: `(591) 774-8031`, `(797) 484-7095`, `(711) 364-2212`, `(818) 300-7704`, `(500) 704-2998`
+- (:IpAddress {Name: STRING}) Beispiele: `10.10.1.8`, `10.10.1.9`, `10.10.1.10`, `10.10.1.11`, `10.10.1.12`
+- (:Email {Name: STRING}) Beispiele: `Thomas.Martin@veridan.com`, `Amanda.Young@veridan.com`, `Anthony.Murphy@veridan.com`, `Lisa.Brown@veridan.com`, `Michael.Hill@veridan.com`
+- (:OccupiedFrontPorts {Name: STRING}) Beispiele: `2`, `3`, `1`, `0`, `4`
+- (:Printer {Name: STRING}) Beispiele: `6WOTE6`, `BBFB35`, `PUN9WR`, `J1YPNP`, `PO1PK9`
+- (:RearPorts {Name: STRING}) Beispiele: `2`
+- (:ChipY {Name: STRING}) Beispiele: `3`, `10`, `5`, `1`, `6`
+- (:ChipX {Name: STRING}) Beispiele: `3`, `8`, `10`, `9`, `4`
+- (:Camera {Name: STRING}) Beispiele: `7D1OIC`, `NNOROL`, `GDWTLH`, `0VZLLO`, `28II0J`
+- (:FocalDistanceFrom {Name: STRING}) Beispiele: `3`, `5`, `2`, `4`, `1`
+- (:SupportsData {Name: STRING}) Beispiele: `n`, `y`
+- (:DeviceType {Name: STRING}) Beispiele: `Laser`, `Color laser`, `Color ink`
+- (:LastName {Name: STRING}) Beispiele: `Martin`, `Young`, `Murphy`, `Brown`, `Hill`
+- (:Resolution {Name: STRING}) Beispiele: `2560x1440`, `1600x900`, `1920x1080`, `1366x768`, `1280x720`
+- (:NetworkSocket {Name: STRING}) Beispiele: `GWX3K0IW`, `OOAN9K0B`, `2OIXA4NC`, `66FQF7HR`, `C0HG0BWN`
+- (:UsageType {Name: STRING}) Beispiele: `Hall`, `Installations room`, `Office`, `Sanitary room`, `Stairway`
+- (:NumberOfFloors {Name: STRING}) Beispiele: `4`
+- (:Format {Name: STRING}) Beispiele: `B5`, `Legal`, `B6`, `Letter`, `10x15`
+- (:CostCenter {Name: STRING}) Beispiele: `CC-1200`, `CC-1300`, `CC-2000`, `CC-2300`, `CC-2100`
+- (:Phone {Name: STRING}) Beispiele: `Q83RA5`, `07AJI1`, `DZVR2N`, `QOVYNH`, `RV5FB8`
+- (:Room {Name: STRING}) Beispiele: `R 000`, `R 001`, `R 002`, `R 003`, `R 004`
+- (:Floor {Name: STRING}) Beispiele: `0`, `1`, `2`
+- (:NominalCapacity {Name: STRING}) Beispiele: `1`, `4`, `8`, `3`, `9`
+- (:PC {Name: STRING}) Beispiele: `CBA04L`, `7MCMGX`, `K45K2Y`, `XDDGY3`, `VT9I2N`
+- (:OccupiedRearPorts {Name: STRING}) Beispiele: `1`, `0`
+- (:Location {Name: STRING}) Beispiele: `Berlin`
+
+### Relationships
+- (:Server)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Server)-[:IS_IN_ROOM]->(:Room)
+- (:Server)-[:HAS_IP_ADDRESS]->(:IpAddress)
+- (:Server)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:Server)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:Loudspeaker)-[:IS_IN_ROOM]->(:Room)
+- (:Loudspeaker)-[:HAS_IMPEDANCE]->(:Impedance)
+- (:Loudspeaker)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:Loudspeaker)-[:HAS_NOMINAL_CAPACITY]->(:NominalCapacity)
+- (:Loudspeaker)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:Loudspeaker)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Loudspeaker)-[:HAS_SOUND_PRESSURE_LEVEL]->(:SoundPressureLevel)
+- (:Telefax)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Telefax)-[:IS_IN_ROOM]->(:Room)
+- (:Telefax)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:Telefax)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:Employee)-[:HAS_GENDER]->(:Gender)
+- (:Employee)-[:HAS_PHONE_NUMBER]->(:PhoneNumber)
+- (:Employee)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Employee)-[:HAS_EMAIL]->(:Email)
+- (:Employee)-[:HAS_LAST_NAME]->(:LastName)
+- (:Employee)-[:BELONGS_TO_DEPARTMENT]->(:Department)
+- (:Employee)-[:HAS_FIRST_NAME]->(:FirstName)
+- (:Switch)-[:IS_IN_ROOM]->(:Room)
+- (:Switch)-[:CONNECTED_TO]->(:PatchPanel)
+- (:Building)-[:HAS_LOCATION]->(:Location)
+- (:Building)-[:HAS_STREET]->(:Street)
+- (:Building)-[:HAS_NUMBER_OF_FLOORS]->(:NumberOfFloors)
+- (:PatchPanel)-[:IS_IN_ROOM]->(:Room)
+- (:PatchPanel)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:PatchPanel)-[:CONNECTED_TO]->(:Switch)
+- (:Printer)-[:IS_IN_ROOM]->(:Room)
+- (:Printer)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:Printer)-[:HAS_DEVICE_TYPE]->(:DeviceType)
+- (:Printer)-[:HAS_RAM_MBYTE]->(:RamMByte)
+- (:Printer)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:Printer)-[:HAS_POWER_CONSUMPTION_W]->(:PowerConsumptionW)
+- (:Printer)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Printer)-[:HAS_MASS_KG]->(:MassKg)
+- (:Printer)-[:HAS_MAXIMUM_RESOLUTION]->(:MaximumResolution)
+- (:Printer)-[:SUPPORTS_PRINT_LANGUAGES]->(:PrintLanguage)
+- (:Printer)-[:SUPPORTS_FORMAT]->(:Format)
+- (:Camera)-[:HAS_FOCAL_DISTANCE_MAX]->(:FocalDistanceTo)
+- (:Camera)-[:HAS_TILT_MAX]->(:TiltTo)
+- (:Camera)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:Camera)-[:HAS_PAN_MIN]->(:PanFrom)
+- (:Camera)-[:HAS_ALPHA_MIN]->(:AlphaMinimum)
+- (:Camera)-[:HAS_CHIP_Y]->(:ChipY)
+- (:Camera)-[:HAS_CHIP_X]->(:ChipX)
+- (:Camera)-[:HAS_PIXEL_X]->(:PixelX)
+- (:Camera)-[:HAS_PIXEL_Y]->(:PixelY)
+- (:Camera)-[:HAS_PAN_MAX]->(:PanTo)
+- (:Camera)-[:IS_IN_ROOM]->(:Room)
+- (:Camera)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:Camera)-[:HAS_TILT_MIN]->(:TiltFrom)
+- (:Camera)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Camera)-[:HAS_ALPHA_MAX]->(:AlphaMaximum)
+- (:Camera)-[:HAS_FOCAL_DISTANCE_MIN]->(:FocalDistanceFrom)
+- (:NetworkSocket)-[:IS_IN_ROOM]->(:Room)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:Camera)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:Loudspeaker)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:PC)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:PatchPanel)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:Phone)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:Printer)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:Server)
+- (:NetworkSocket)-[:CONNECTED_TO]->(:Telefax)
+- (:NetworkSocket)-[:HAS_HEIGHT_CM]->(:HeightCm)
+- (:NetworkSocket)-[:HAS_REAR_PORTS]->(:RearPorts)
+- (:NetworkSocket)-[:HAS_OCCUPIED_FRONT_PORTS]->(:OccupiedFrontPorts)
+- (:NetworkSocket)-[:HAS_FREE_USER_PORTS]->(:FreeUserPorts)
+- (:NetworkSocket)-[:HAS_OCCUPIED_REAR_PORTS]->(:OccupiedRearPorts)
+- (:NetworkSocket)-[:HAS_FRONT_PORTS]->(:FrontPorts)
+- (:Phone)-[:HAS_LOUDSPEAKER_FUNCTION]->(:LoudspeakerFunction)
+- (:Phone)-[:IS_IN_ROOM]->(:Room)
+- (:Phone)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:Phone)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:Phone)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:Phone)-[:SUPPORTS_DATA]->(:SupportsData)
+- (:Phone)-[:HAS_SIGNAL_TYPE]->(:SignalType)
+- (:Room)-[:IS_ON_FLOOR]->(:Floor)
+- (:Room)-[:IS_IN_BUILDING]->(:Building)
+- (:Room)-[:HAS_USAGE_TYPE]->(:UsageType)
+- (:Room)-[:HAS_AREA_SQM]->(:AreaSqm)
+- (:PC)-[:IS_IN_ROOM]->(:Room)
+- (:PC)-[:HAS_IP_ADDRESS]->(:IpAddress)
+- (:PC)-[:CONNECTED_TO]->(:NetworkSocket)
+- (:PC)-[:ASSIGNED_TO_EMPLOYEE]->(:Employee)
+- (:PC)-[:HAS_RESOLUTION]->(:Resolution)
+- (:PC)-[:HAS_COST_CENTER]->(:CostCenter)
+- (:PC)-[:HAS_MASS_KG]->(:MassKg)

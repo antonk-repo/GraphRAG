@@ -1,0 +1,2119 @@
+Which network sockets are still available in room [R 189]? | HEOY7XZC
+Which room contains the pc [AYA1BI]? | R 026
+Can you tell me the power consumption of the printer [KZWOLC]? | 490
+Which phones are part of the network via switch [E992W5SNRRJ7]? | M5YTM2;KWZDGX
+What phones are linked to the switch [XEGC6CK3QPUE]? | T79F1D
+What devices are connected through the network socket [X65B4PW8]? | PC HZJTA9;Phone 8T67P4;Printer 5R4B7W
+To which patch panel is the network socket [BW9GQ7B1] patched? | 9VRBDWX0RD6Q3M
+What is the total number of rear ports on the network socket [WFQYIV7M]? | 2
+Which printers have a connection to the server [AZKX5J]? | Printer 1DTOS7
+What is the energy consumption of the printer [VCXO5M]? | 122
+How can I reach [Paul Wright]? | (580) 407-4445
+Which PCs does room [R 035] have? | 6DMN7N
+To which switch is the PC [XR7X7F] connected? | X9PRNQEHFC2C
+Which devices are linked to the network through socket [YPW2DH3N]? | Printer JEJXZG;PC HML8ZO;Printer 6O9TG2
+Which PCs does room [R 094] have? | YUC0CA
+How many watts does the printer [3K8W5B] consume? | 265
+What connection links PC [C1PO9Q] to printer 6O9TG2? | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer 6O9TG2
+Does the socket [VEC1XZ7D] have unoccupied front ports? | Yes
+Which paper sizes can I print with the [F1RMN7] printer? | A4
+What network socket does the PC of [Sharon Hernandez] use? | SSF8RWDD
+How are the switches [Z3ETW9VM29GG] and 0MEDD3J7H16F connected to each other? | Switch Z3ETW9VM29GG -> PatchPanel NGSNZHBBBQ8UFQ -> Switch 0MEDD3J7H16F
+Which devices lose their connection if the patch panel [2NZW1KZSA2L9KN] fails? | Printer 2X735B;Printer FIYF7X
+What devices are connected through the switch [FT08GNMGFUT7]? | Loudspeaker 10F98V;Telefax JRC37T;Phone ANN2RS;Phone 6ECIDI;PC 6IJRSK;Loudspeaker 73GDBA;Loudspeaker 2ZYSTU;Loudspeaker YOU34J
+Which PCs can I reach from the switch [FT08GNMGFUT7]? | 6IJRSK
+How do I contact [Brian Roberts] by phone? | (928) 613-6396
+Who is the telefax [DASQN7] assigned to? | Anthony Murphy
+Which organizational unit is [Gary Davis] part of? | Finance
+What patch panel does the cable from socket [948BDW73] lead to? | ZSDPOO6IOBSGAT
+Which department is [Lisa Brown] a member of? | Finance
+Which devices would go offline if the network socket [2OIXA4NC] stopped working? | Telefax MZJAMP;PC 5NBWMH;Loudspeaker S2QIH2
+Which patch panel is linked to the network socket [1T513VP7]? | M6Q2LSM0QDHVYH
+In which department can I find [Steven Cook]? | Legal
+Which department does [Kenneth Roberts] belong to? | Finance
+What devices are connected through the network socket [8SKZT3C4]? | Loudspeaker 5JF893
+Can you tell me which network sockets have free front ports in room [R 249]? | 37OR1PQK
+Which PCs are available in room [R 112]? | KURBLZ
+I need to renovate room [R 017]. What is its floor area? | 46.659 m²
+How large is room [R 051]? | 177.63 m²
+What is the recorded power usage of the printer [TSLYTU]? | 917
+Which patch panels depend on the switch [INY58RVY9EW9]? | FSMAKATQUILOSE;XGDOJ40NBT8WR0
+What patch panels are linked to the switch [UUN5FURCBB0G]? | SEMW262KYCO32E
+Can you tell me the installation height of the network socket [DJWUYO8H]? | 183.14 cm
+Which route does the network traffic take from PC [AV6LLY] to PC 2A8KVN? | PC AV6LLY -> NetworkSocket SSF8RWDD -> PatchPanel K0BGVXE3F6HEYH -> NetworkSocket ISYDNEU2 -> PC 2A8KVN
+Which links are involved in the connection between PC [HZJTA9] and printer 5R4B7W? | PC HZJTA9 -> NetworkSocket X65B4PW8 -> Printer 5R4B7W
+Which devices communicate via the patch panel [QTTYGE5LNCP7SD]? | PC NLH5TP;Loudspeaker 01HMC5;Printer DFSE2U;Camera BALNL9
+What is the network path from switch [9W9EE6P4CJGX] to switch 1FZC2M0PX9KL? | Switch 9W9EE6P4CJGX -> PatchPanel XHYOZXKP7QRFWC -> Switch 1FZC2M0PX9KL
+Which phones does the PC [ZYN9Z7] have access to? | Phone 20OWCC
+In which room do I find the printer [JODYM6]? | R 096
+I am looking for employee [Michael Sanchez]. Which number do I need to call? | (827) 608-7525
+How can I reach [Timothy Adams]? | (463) 657-3587
+Which network path connects PC [9BG14F] to PC S910I2? | PC 9BG14F -> NetworkSocket J6HOE07Z -> PC S910I2
+Which switch is the PC [0JUZLA] patched into? | ATDYMNEQ8T7M
+How much electrical power does the printer [6CI3O0] draw? | 642
+Which network socket is assigned to the printer [FY7S8V]? | I34NVKKB
+Can you tell me which network sockets have free front ports in room [R 120]? | BARVCQOQ
+Is there a free front port available on the socket [80STD7TM]? | Yes
+How does the signal travel from PC [69ZHLP] to PC S910I2? | PC 69ZHLP -> NetworkSocket DLVE35AQ -> PatchPanel 7QDPO540XOIBE7 -> NetworkSocket J6HOE07Z -> PC S910I2
+Which person is the printer [7FP7VN] registered to? | Sarah Parker
+Which paper sizes can I print with the [K5PO20] printer? | Square 5x5
+Which uplinks connect switch [UWIDRJK6U4Z9] to switch 74XT2VSGIMH7? | Switch UWIDRJK6U4Z9 -> PatchPanel TCPZLIMRUGIL8Z -> Switch 3PC7LSR60KCU -> PatchPanel W05UCPBG3L489X -> Switch 74XT2VSGIMH7
+What is the switch that network socket [OB1H7V8L] is connected to? | 80A1GVVDPDX2;X9PRNQEHFC2C
+Can you tell me the power consumption of the printer [2X735B]? | 300
+Which employee is responsible for the loudspeaker [S0WAUY]? | Timothy Reed
+Which printers are accessible from the server [QZGG8Z]? | Printer 3GH1TQ
+What is the recorded height of the network socket [QAEQ7BV2]? | 148.68 cm
+Which network port is the printer [7ZG36E] patched into? | 0Y2I4E0Y
+Which devices lose their connection if the patch panel [FIM7AKW252OB2Z] fails? | PC RZJ2ZL;Telefax 6EXYEN;Printer U9PB8P;Loudspeaker EZ5JKJ
+Which devices are linked to the network through patch panel [QU1WYDNK5VXYX5]? | PC HNPGLH;PC 7UVCRD;PC 4BHWTA
+Which network socket does the cable from printer [3K8W5B] connect to? | ZN9EWN0P
+To which network socket is [Richard Nguyen]'s PC connected? | J6HOE07Z
+Is there a speakerphone feature on the [ME5AGO]? | Yes
+What are the power requirements of the printer [OK3MT6]? | 76
+What patch panels would be affected if the switch [EJ6WSLF609L3] fails? | M0DBOP7SSBL3EJ
+Which devices would be affected if I disconnect the patch panel [4WAMGN49XSSA06]? | Phone KWZDGX
+Through which patch panel does the network socket [7I2N6OJ8] operate? | 9L89CROHBFFHO5
+How far from the floor is the network socket [DRUYU420] mounted? | 40.06 cm
+Can you tell me which switch the network socket [F402CEQG] is connected to? | ZN5JBQKDHHGI
+What is the department of [Angela Bailey]? | Research & Development
+Which PCs does the server [CCDJTK] have connections to? | PC XVPSE7
+What is the maximum resolution of [ZYN9Z7]? | 1600x900
+Who uses the loudspeaker [WHP0CU]? | Joshua Nelson
+Which patch panel does network socket [J17QFKF0] connect to? | AKJ2VTB5SSE7JB
+Which phones can I reach from the switch [3ROVN69DBN21]? | T79F1D
+Which network socket is the PC of [Steven Cook] plugged into? | V33QPJOH
+What is the contact number for [Timothy Robinson]? | (725) 456-4893
+Which devices are connected to the network via the switch [EJ6WSLF609L3]? | Phone 5J57ZL;Loudspeaker I4GV3M
+What redundant paths exist between switches [0MEDD3J7H16F] and Z3ETW9VM29GG? | Switch 0MEDD3J7H16F -> PatchPanel NGSNZHBBBQ8UFQ -> Switch Z3ETW9VM29GG
+How many and which PCs are located in room [R 090]? | NLH5TP
+I need to know which devices are connected to the patch panel [9LAX2UD49JDIKZ]. | Printer PZ09M9;Camera KJKOXV;Printer WQSVZG;Camera GSIU2N
+Which PCs have a connection to server [JLD1N9]? | PC LO2CPR
+What PCs are linked to the patch panel [OXFRW8CMZFIAVE]? | PC IBS18Z;PC Z55NYX
+Which employee is responsible for the pc [DNYV62]? | Joshua Nelson
+What is the highest resolution supported by [HNPGLH]? | 1600x900
+Which network sockets in room [R 106] have free ports? | VZSHVX74
+At what elevation is the network socket [DLVE35AQ] positioned? | 74.21 cm
+Which devices depend on the network socket [6PCDOR5F] for their network connection? | Telefax JCR7AR
+Which outlet is [Amanda Mitchell]'s PC connected to? | I34NVKKB
+Through which phones can the switch [JVFXB88LVEBO] be reached? | 0Z5O0K
+Which devices would go offline if the patch panel [H6KCZ7OCED5FDD] stopped working? | Printer X2X97L;Printer J1YPNP;PC KURBLZ;Phone LZFXAO
+Which devices are routed through the switch [X9PRNQEHFC2C]? | Printer 1NVH4C;Loudspeaker E8HYBF;Loudspeaker CDE98N;Phone 7UQ8L1;Phone VOANRZ;Telefax SPE7H1;PC PWTMMG;Loudspeaker JN93EF;Phone MLKKHA;PC XR7X7F;PC B9FMBJ
+Up to which resolution does the PC [VMRINS] support? | 1920x1080
+I need to know the number of rear ports on the network socket [ZR5NUUSU]. | 2
+Does the phone [VOANRZ] have a built-in speaker? | No
+Where is the pc [0JUZLA] situated? | R 139
+What display resolution can I use with [S4UPN8]? | 1366x768
+What telephone number is assigned to [Melissa Wilson]? | (396) 500-2926
+Where in the organization does [Michael Sanchez] work? | Research & Development
+To which patch panel is the network socket [A923HBKD] patched? | QU8ZLF8FQN02IN
+Who does the camera [19ET65] belong to? | Linda Bailey
+Which switch does the Ethernet cable from PC [DNYV62] connect to? | F85KWZ6FB3BC
+Which PCs communicate via the switch [ATDYMNEQ8T7M]? | 6DD4LM;0JUZLA
+What is the recorded number of rear ports for the network socket [UAJPCU4H]? | 2
+What is the maximum resolution for the monitor I'm connecting to the PC [K45K2Y]? | 1280x720
+What is the maximum resolution for the monitor I'm connecting to the PC [3JV081]? | 1366x768
+What is the network socket that the printer [YJW8LZ] is wired to? | KX1SAW2A
+I need a free network socket port in room [R 218]. Which ones have available front ports? | D60T68XV
+Which devices would be affected if I unplug the network socket [NDK6XAV8]? | Camera GDWTLH;Printer 1MXU2Z;Loudspeaker RX5JGA
+Can you tell me which switch the network socket [0R2E7TW2] is connected to? | XEGC6CK3QPUE;3ROVN69DBN21
+Which switch handles the network connection of the PC [9BG14F]? | 9W9EE6P4CJGX;OQ3H1ABDKKQS
+Which patch panels depend on the switch [XLTZEOHH469T]? | GAV3ZKAWZ8VLI6
+What is the maximum display resolution of the PC [040ACO]? | 1920x1080
+Which patch panel is the network socket [7MYYS2IX] connected to? | OMMHAKM2XSKQOF
+How large is room [R 129]? | 127.6 m²
+How does the signal travel from PC [C1PO9Q] to PC DAUWEG? | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PC DAUWEG
+Are there available front ports on the network socket [QEPSQ8Q0]? | No
+What is the highest resolution supported by [Z55NYX]? | 1280x720
+Which phones can I reach from PC [5K5TFD]? | Phone 55ISYJ
+I need a PC in room [R 149]. Which ones are there? | AV6LLY
+Can you tell me which network sockets have free front ports in room [R 105]? | 73F6VHKW;XEZN1IZ9;VJL263ZJ
+What are the power requirements of the printer [N15TTP]? | 520
+Which network sockets are still available in room [R 135]? | 6LBBNS9L;KYJV87QZ
+Is there a speakerphone feature on the [7TH6VF]? | No
+Does the [UJIAQP] support a built-in loudspeaker? | Yes
+Is there a signal path from PC [ZNBY0S] to printer FY7S8V? | PC ZNBY0S -> NetworkSocket I34NVKKB -> Printer FY7S8V
+I need to know how switch [80A1GVVDPDX2] connects to switch VN13CKH57WY8. | Switch 80A1GVVDPDX2 -> PatchPanel 9Z8I0ANJ6W98SQ -> Switch VN13CKH57WY8
+What devices are connected through the network socket [C3JF98WQ]? | Telefax 9HKBY3;Loudspeaker 34F7YH
+Which devices are routed through the switch [CALZI99UPKNF]? | Loudspeaker W2W0SW;Loudspeaker CW6PD4;Printer G652R9;Telefax JCR7AR;Loudspeaker 4NRFU3;Loudspeaker 5JF893;Loudspeaker 1MQXL5
+Which paper formats does the [1DTOS7] printer support? | A3
+Which phones are patched into the switch [ZN5JBQKDHHGI]? | 55ISYJ
+Which devices are affected by the failure of switch [1FZC2M0PX9KL]? | Printer ND16V5;Phone IUY4ZH;PC 1SDK60;Phone 0O640D;Phone ZLGRJ4
+Which switch handles the network connection of the PC [HZJTA9]? | XE7ZUWVJ0CZL
+Which PCs would lose their connection if the patch panel [YG9UYGEOKH5M9B] fails? | PC ZNBY0S;PC ULHA16;PC C1PO9Q;PC HML8ZO;PC DAUWEG
+How many back-side ports does the network socket [Y0FCYJ09] offer? | 2
+What resolution can the PC [Y9SLOO] handle? | 1280x720
+Which network sockets in room [R 108] have free ports? | Y837C9HK;YA9I19BR
+What is the total number of rear ports on the network socket [9S6ZUTGV]? | 2
+Which devices are routed through the network socket [VZSHVX74]? | Camera A5ATNL
+How high above the floor is the network socket [B817E9KA]? | 15.1 cm
+What's the organizational unit of employee [Brenda Martin]? | Information Technology
+Which phones are wired to the switch [IEM2QDZUSP0S]? | BSCM4D
+How much does [5NBWMH] weigh? | 9
+Which devices use the network socket [2OTMRO73] for their network connectivity? | Camera WEWTY7
+Can the phone [DM3ZNE] be used hands-free? | No
+What computers are connected to the patch panel [7QDPO540XOIBE7]? | PC S910I2;PC 69ZHLP;PC 9BG14F
+Which route does the network traffic take from PC [ADNKAF] to PC ARLALB? | PC ADNKAF -> NetworkSocket PKWMBE7M -> PatchPanel 7GURC3SC6SMTQC -> NetworkSocket 779NYFFI -> PC ARLALB
+I need to know which PCs are connected to the patch panel [QFH5CZBFRC902D]. | PC RAQGZS;PC 5FV421;PC K1QEKQ
+What is the network socket that [Donna Wright]'s PC is patched into? | C19ALSOK
+Does the network socket [T0CZ1AOH] have any free front ports? | Yes
+Which patch panels use the switch [NG1WT04SGMGQ] for their network connectivity? | ULCXZF8KFI0C7W;7H65TANC5LREUQ;FYNQO6KPCBRILQ;86ALGGZB24FPG0;14SZRXNMCBGLLJ
+Which devices would go offline if the network socket [C19ALSOK] stopped working? | Printer OTAO9Z;PC ARN5GX;Telefax UHJMBE
+What patch panels would be affected if the switch [OQ3H1ABDKKQS] fails? | XHYOZXKP7QRFWC;7GURC3SC6SMTQC;L9397LHCTW78VI;7QDPO540XOIBE7
+What PCs are linked to the switch [UKLTV2ZS5I8J]? | TBTV0Q
+Which socket is the PC of [Kenneth Roberts] connected to? | D60T68XV
+Who is the loudspeaker [PBWOJP] assigned to? | Brenda Martin
+How can I reach [Anna Smith]? | (466) 913-3765
+Can you tell me which patch panel the network socket [0H7F73E7] is connected to? | 5JIQIWR2BJCR98
+Which devices would be affected if I disconnect the patch panel [E1L6F5Q070BSRR]? | Loudspeaker VUW3JJ
+Which devices depend on the patch panel [V49245JFVPQY94] for their network connection? | PC ZYN9Z7;Telefax LJWAOL;PC Y16C0O;Phone 20OWCC
+Through which components does the connection from PC [C1PO9Q] to PC HML8ZO run? | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> PC HML8ZO
+Can you tell me which department [Amanda Cox] is in? | Information Technology
+Who has been assigned the phone [UJIAQP]? | Elizabeth Carter
+What's the weight of [PQ6ZAZ]? | 6
+Which devices have their network connection running through the patch panel [J64NOWKMB9YONN]? | PC 0SBUFC;Loudspeaker INPJGF;Loudspeaker A3F2BV;Printer N15TTP
+Which patch panel receives the connection from network socket [J3SG7YSW]? | W05UCPBG3L489X
+Who does the pc [HML8ZO] belong to? | Betty Nguyen
+In which room is the printer [ZDI6U9] located? | R 072
+In which room is the pc [XR7X7F] located? | R 234
+What is the recorded weight of the PC [UCFEAF]? | 16
+What is the floor area of room [R 177]? | 66.098 m²
+What devices are connected through the switch [F57K894KNL8T]? | Phone VKJRL2;Printer PUN9WR;Loudspeaker YVWB6K;PC Y9SLOO;Loudspeaker VUW3JJ;Loudspeaker 30JLWK;Loudspeaker 7VQOC2
+I need to know which PCs are connected to the switch [1UODUF8JQNY4]. | UKIW1K
+Which devices have their network connection running through the patch panel [QU8ZLF8FQN02IN]? | Phone JAYD4M;Phone QNLF0W;PC 1WY99Z
+What is the highest screen resolution I can use with the PC [QIP3XZ]? | 1920x1080
+What computers are located in room [R 178]? | RAQGZS
+Which devices depend on the patch panel [IQIN7T6KMSJYWN] for their network connection? | Telefax XA3LPG;Loudspeaker MAWLIB;Loudspeaker GFKDBY;Printer YJW8LZ
+Which devices are affected by an outage of patch panel [BV8YMGKL3T261G]? | Loudspeaker YZFRDK;Telefax JW32LO;Telefax K2GJC2;PC RSEACL
+Which devices are connected to the network via the switch [Y13WZDW5WEGS]? | Phone 07AJI1;Printer 7FP7VN;Phone 5U7NQZ;PC QIP3XZ;Telefax Z1OSWU
+How do I contact [Nancy Nelson] by phone? | (682) 656-5736
+Which cameras is the PC [HNPGLH] connected to? | Camera IS2R88
+Which patch panels are routed through the switch [W85OQUFQSGET]? | FIM7AKW252OB2Z;9PG9VPH4438REP
+Are any PCs connected to the switch [AW33353K69GI]? | AYA1BI
+Which rooms offer [B5] printing? | R 088;R 051;R 184;R 212;R 198
+How many and which PCs are located in room [R 245]? | 3JV081
+What PCs are linked to the switch [F85KWZ6FB3BC]? | SE87MH;DNYV62
+Which organizational unit is [Emma Kelly] part of? | Information Technology
+Where exactly is the printer [OTAO9Z] placed? | R 214
+What does the PC [8NMOPG] weigh? | 10
+To which department does employee [Cynthia Nguyen] belong? | Sales
+Which outlet is [George Torres]'s PC connected to? | C8GMV2UT
+At what height is the network socket [OKOO75S7] located? | 77.0 cm
+What PCs are linked to the switch [17LEHBWGO2OL]? | XVPSE7
+Which devices depend on the patch panel [5JB5TSJMQO9PD0] for their network connection? | Phone 07AJI1;Printer 7FP7VN;Phone 5U7NQZ;PC QIP3XZ;Telefax Z1OSWU
+Which network socket is assigned to the printer [4GD93C]? | 56A1RFTK
+How are PC [ULHA16] and PC ZNBY0S connected to each other? | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> PC ZNBY0S
+Which patch panels depend on the switch [WXBAJYYY9X4S]? | 5JIQIWR2BJCR98
+What devices are connected through the network socket [ZDOM3BN5]? | Camera 2VYIUE
+I want to transport the PC [FIF0EJ]. How much does it weigh? | 14
+Which network socket is assigned to the printer [1NVH4C]? | YAB2AI1D
+What room is the camera [2VYIUE] in? | R 231
+Can you tell me which network socket the printer [WQSVZG] is connected to? | MDED1VV8
+Which network switch does the PC [7PDD9O] use? | NG1WT04SGMGQ
+Where can [Panoramic 12x36] documents be printed? | R 180;R 181;R 070;R 245;R 177;R 025
+Which switch is the network socket [UAGA3L6P] connected to? | XEGC6CK3QPUE
+I need a PC in room [R 129]. Which ones are there? | UCFEAF
+What department is [Jacob Martinez] assigned to? | Engineering
+Who is the loudspeaker [1MQXL5] assigned to? | Barbara Gomez
+How is switch [3ROVN69DBN21] linked to switch XEGC6CK3QPUE? | Switch 3ROVN69DBN21 -> PatchPanel WRAPL6I66SD7N1 -> Switch XEGC6CK3QPUE
+I need to know which printers are reachable from the server [BO68XA]. | Printer 1H3FE3
+Which devices use the patch panel [GVI019CB8X4NXL] for their network connectivity? | Loudspeaker 5JF893;Telefax JCR7AR
+How much power does printer [H3ZP29] use? | 71
+Where exactly is the camera [JEFNA8] placed? | R 216
+Which switch is linked to the network socket [SYYTOC9F]? | 1FZC2M0PX9KL;9W9EE6P4CJGX
+What is the power consumption of the printer [60V48L]? | 158
+Can you tell me the weight of the PC [UOUNBF]? | 7
+Which PCs can I reach from the switch [80A1GVVDPDX2]? | 94GGAT;PWTMMG;B9FMBJ
+Through which switch does the PC [Z55NYX] access the network? | 1FX6J5EXKRQG
+Which department does [Ronald Turner] belong to? | Information Technology
+Can you tell me which printers I can use when I'm on the server [Y18F47]? | Printer J1YPNP;Printer X2X97L
+Which network sockets in room [R 240] can I use? | 0E1PM7D9
+I need to know which printers are reachable from the server [KJS7L6]. | Printer 6IOLUF
+What are the supported paper sizes of the [1E3D59] printer? | A2
+What formats of paper does the [SFB690] printer accept? | A4, B4
+Which switch can I access via the socket [K4HHEHA1]? | XE7ZUWVJ0CZL
+Which patch panel does the connection from socket [B817E9KA] go through? | QU8ZLF8FQN02IN
+Which socket provides the network connection for [Shirley Rivera]'s PC? | HK45DUTD
+How many square meters does room [R 210] have? | 50.759 m²
+Which devices would be affected if the patch panel [7QDPO540XOIBE7] were disconnected? | Loudspeaker YU1CWL;Telefax B2W8M3;Loudspeaker Z1J0MB;Loudspeaker 6PGUTX;PC 9BG14F;PC S910I2;Phone 7TH6VF;PC 69ZHLP;Loudspeaker 95CIL5
+Which patch panels would go offline if the switch [LCPD4E3SKSGK] stopped working? | 1RQ4NY045WEJX0;BV8YMGKL3T261G;6M7VVHK2O5G7Z6
+What are the supported paper sizes of the [FIYF7X] printer? | B5
+Which network socket is the PC of [Betty Nguyen] plugged into? | 6ZXZEWJ1;YPW2DH3N
+What does the PC [XR7X7F] weigh? | 8
+What is the total number of rear ports on the network socket [8Z4HG77M]? | 2
+Which PCs are patched into the switch [C3IO4SOEIC63]? | LO2CPR
+Which patch panels depend on the switch [JGLADRRA36J3]? | M0DVY17FNRUIJJ;L4UWJBGFPCCXXN;A8Q38920FG3PTP
+How many cables can be plugged into the back of network socket [0H7F73E7]? | 2
+How much energy does the printer [JYL9GP] consume? | 541
+Which room contains the pc [NLH5TP]? | R 090
+Which network socket does the cable from printer [PUN9WR] connect to? | 2DDUB2BQ
+Which switch receives the connection from the PC [1WY99Z]? | 1ZF9W23F7P3C
+What is the wattage of the printer [TLV309]? | 1364
+Which room contains the phone [OBJVER]? | R 050
+What patch panel does the cable from socket [420WNVGW] lead to? | A5BL1GK6JYM1WA
+Which paper sizes can I print with the [G652R9] printer? | Legal
+What is the phone number of [Angela King]? | (423) 309-7379
+Can you tell me the size of room [R 068]? | 188.089 m²
+Which PCs are patched into the switch [1FZC2M0PX9KL]? | 1SDK60
+I want to transport the PC [7PDD9O]. How much does it weigh? | 3
+I am looking for the camera [35QG6F]. Where is it? | R 216
+I need to know which devices are connected to the patch panel [BNWT9XDVNLSR7D]. | Loudspeaker 8AQS45;Loudspeaker WHP0CU
+Which devices would go offline if the patch panel [K0BGVXE3F6HEYH] stopped working? | PC 2A8KVN;Printer 25Y1U7;PC AV6LLY;Loudspeaker BUX85V;Phone ME5AGO
+Which patch panel does the connection from socket [I5EHYHH1] go through? | A8Q38920FG3PTP
+Where is the pc [FIF0EJ] situated? | R 133
+How many ports are on the back of the network socket [RHK53ICQ]? | 2
+Which devices lose their connection if the patch panel [ZAMQP6U1AV9NZO] fails? | Printer 4GD93C;Phone 0SMYVM;Printer JYL9GP;Loudspeaker W5UO1L;Telefax DASQN7;Printer 6WOTE6
+What is the resolution limit of the PC [7PDD9O]? | 2560x1440
+Which switch does the Ethernet cable from PC [TBTV0Q] connect to? | UKLTV2ZS5I8J
+Are any phones connected to the PC [ARLALB]? | Phone BSCM4D
+Which paper formats are available on the [OTAO9Z] printer? | 8x10
+Which devices are linked to the network through switch [80A1GVVDPDX2]? | Printer 1NVH4C;Loudspeaker CDE98N;Phone 7UQ8L1;Phone VOANRZ;Telefax SPE7H1;PC PWTMMG;Loudspeaker JN93EF;Loudspeaker FITSRO;Phone MLKKHA;PC B9FMBJ;PC 94GGAT
+Which switch does the Ethernet cable from PC [Q5JP5R] connect to? | XEGC6CK3QPUE;3ROVN69DBN21
+Which switch is on the other end of the cable from network socket [7DQ6AG2W]? | NG1WT04SGMGQ
+Can you tell me which phones are connected to the switch [NQ4RXC8ZN36B]? | 1ITP80
+I am interested in the total number of rear ports of network socket [J3SG7YSW]. | 2
+How much power does printer [9JGNA9] use? | 1350
+I want to transport the PC [1SDK60]. How much does it weigh? | 11
+I need to know the number of rear ports on the network socket [FP0OA9KQ]. | 2
+Which devices depend on the patch panel [5KQJSRVSH62LMS] for their network connection? | Loudspeaker 10F98V;Telefax JRC37T;Phone ANN2RS;Phone 6ECIDI;PC 6IJRSK;Loudspeaker 73GDBA;Loudspeaker 2ZYSTU;Loudspeaker YOU34J
+How large is room [R 095]? | 191.523 m²
+What patch panels are linked to the switch [E4SCFAZ1HEUG]? | LLLT80PM745MJT;7540M71VIXSEXE;6S0C9NPRZB6KQO
+Through which switch does the network socket [KK1NZP3M] operate? | CALZI99UPKNF;AO32JGMFGFM4
+How does the signal travel from PC [HML8ZO] to PC ZNBY0S? | PC HML8ZO -> NetworkSocket YPW2DH3N -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> PC ZNBY0S
+How many and which printers can be reached from the server [QN49W4]? | Printer 1NVH4C
+Which outlet is [Jonathan Cooper]'s PC connected to? | C0OGDU9X
+Which computers are available in room [R 017]? | 1WY99Z
+I need to renovate room [R 175]. What is its floor area? | 55.244 m²
+To which printers does the server [CCDJTK] have a connection? | Printer 3K8W5B
+Which devices have their network connection running through the patch panel [JAGDTNX15XIXRC]? | Loudspeaker 4P3N8K;Camera 8W69JH;Printer VCXO5M;Printer J28GJW
+What number can I call to reach [Angela Gonzalez]? | (829) 994-2206
+What number of rear ports is specified for the network socket [Y837C9HK]? | 2
+To which patch panel is the network socket [5SRX34FT] patched? | NOTQZRIQBEHKL1
+I need to find the network socket of the printer [1J15UP]. Which one is it? | 2HP2GZH4
+Which patch panels depend on the switch [Z2W8H1YEOEZ4]? | SHXSNRCIXWW330;EJL0A6ZFF7U5EC
+Where is the pc [UCFEAF] situated? | R 129
+How are the switches [X9PRNQEHFC2C] and 80A1GVVDPDX2 connected to each other? | Switch X9PRNQEHFC2C -> PatchPanel AKJ2VTB5SSE7JB -> Switch 80A1GVVDPDX2
+What weight is specified for the PC [94GGAT]? | 9
+Can I activate a hands-free mode on the phone [D4DPM4]? | No
+How many watts does the printer [MC2HOL] consume? | 1066
+Who does the printer [6CI3O0] belong to? | Kevin Perez
+Are there free network socket ports in room [R 203]? | J17QFKF0
+What connection links PC [ULHA16] to printer 6O9TG2? | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer 6O9TG2
+Does the [WIVFEY] support a built-in loudspeaker? | Yes
+Which devices would be affected if I disconnect the patch panel [5RXMFH8ULRTA6P]? | Telefax TUW305;Telefax 1FAQVZ
+What is the network socket that the printer [OTAO9Z] is wired to? | C19ALSOK
+I need to find the network socket of the printer [20GCQS]. Which one is it? | ALZ2RATX
+What is the network path from switch [Z3ETW9VM29GG] to switch AO32JGMFGFM4? | Switch Z3ETW9VM29GG -> PatchPanel PI2ODRCUGQCY5Z -> Switch AO32JGMFGFM4
+How high is the network socket [96X3SKV0] hanging? | 61.31 cm
+Which phones are wired to the switch [Z2W8H1YEOEZ4]? | 1BFE5P;ZGQ548
+What computers are located in room [R 064]? | HNPGLH;7UVCRD
+What paper sizes does the [5R4B7W] printer support? | Panoramic 12x36
+What is the mass of the PC [TBTV0Q]? | 11
+I need to trace the connection from PC [HML8ZO] to PC C1PO9Q. What is the path? | PC HML8ZO -> NetworkSocket YPW2DH3N -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket 1Z605TI1 -> PC C1PO9Q
+Which network socket is the printer [F1RMN7] connected to? | J3SG7YSW
+What is the max resolution of the PC [7UVCRD]? | 1366x768
+Which PCs can reach the server [DJA7GF]? | PC 6IJRSK
+What's the organizational unit of employee [Jonathan Flores]? | Supply Chain
+Which devices would go offline if the patch panel [1V64JQ1E1HZ4OK] stopped working? | Printer 87LGOM;Telefax XY5PKQ;Loudspeaker IU1E5O;Phone RV5FB8;Loudspeaker D0D4S4;PC TRP65Y;Loudspeaker N2084L
+How many square meters does room [R 039] have? | 49.886 m²
+Which paper output formats are documented for the printer [3K8W5B]? | 4x6
+I need to know which devices run through the network socket [1T77BVFD]. | Phone AMNZO8
+How many rear connections does the network socket [VSTCNNYR] have? | 2
+Which socket does the connection from the printer [PZ09M9] go through? | I7ZY3D13
+What number can I call to reach [Thomas Roberts]? | (913) 559-5289
+Which devices lose their connection if the [M9Z4NNFB] socket fails? | Printer 2CLCR6
+Which network switch does the PC [IBS18Z] use? | 1FX6J5EXKRQG
+How much does [C1PO9Q] weigh? | 3
+Which devices would be affected if I disconnect the switch [JGLADRRA36J3]? | Printer MDTB4E
+Which switch is on the other end of the cable from network socket [7YVNSXCW]? | C3IO4SOEIC63
+Can you tell me which PCs are in room [R 185]? | 1EYPEJ
+Which front ports of the network socket [377PMDK8] are not in use? | No
+Which patch panel does the connection from socket [94PKFQ6R] go through? | MZT0M42P6V6CKX
+What switch is the PC [8NMOPG] wired to? | 9NTTRH80JT38
+What is the highest screen resolution I can use with the PC [YUC0CA]? | 1280x720
+Which route does the network traffic take from PC [6DMN7N] to printer Z48Q5Z? | PC 6DMN7N -> NetworkSocket O5818XTP -> PatchPanel L9SWN26UN4CL34 -> NetworkSocket VLBN0G7V -> Printer Z48Q5Z
+How high on the wall is the network socket [YA9I19BR] located? | 133.29 cm
+Where do I find the telefax [C9K4YS]? | R 178
+I need to find the switch for network socket [H0QO34IZ]. Which one is it? | 17LEHBWGO2OL
+Which patch panel does network socket [ISYDNEU2] connect to? | K0BGVXE3F6HEYH
+How does the signal travel from PC [ULHA16] to PC DAUWEG? | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket 1Z605TI1 -> PC DAUWEG
+Which devices are routed through the patch panel [PI2ODRCUGQCY5Z]? | Telefax V7JJ63;Loudspeaker HXY4DJ;Printer 2GPYSO
+What is the maximum resolution for the monitor I'm connecting to the PC [CBA04L]? | 1920x1080
+Where can [8x10] documents be printed? | R 214;R 233
+In which room do I find the printer [IJLS0M]? | R 156
+Where do I find the pc [HNPGLH]? | R 064
+Which network ports in room [R 144] are still available? | S2VMK0MX
+Which staff member is the camera [Z87YGP] associated with? | Shirley Rivera
+Which network switch does socket [G48TT5WM] connect to? | ZN5JBQKDHHGI
+What switch is the PC [AV6LLY] wired to? | Z9Y98AXQCOH9
+Who is listed as the user of the printer [K5PO20]? | Brian Hill
+Are any phones connected to the PC [RAQGZS]? | Phone C6K5F4
+I need to move the PC [QW5MGT]. What is its weight? | 11
+What is the resolution limit of the PC [NLH5TP]? | 1600x900
+What's the phone number of [Linda Bailey]? | (878) 850-5901
+Which uplinks connect switch [9W9EE6P4CJGX] to switch OQ3H1ABDKKQS? | Switch 9W9EE6P4CJGX -> PatchPanel 7QDPO540XOIBE7 -> Switch OQ3H1ABDKKQS
+Who uses the pc [QW5MGT]? | Amanda Mitchell
+What resolution can the PC [IBS18Z] handle? | 1920x1080
+At what wall height is the network socket [8Y9ECXE1] fixed? | 185.0 cm
+Does the PC [1SDK60] have connections to any phones? | Phone IUY4ZH
+I am in room [R 026]. Which PCs are located here? | AYA1BI
+How many and which PCs are connected to the switch [0MEDD3J7H16F]? | TKA8WX
+How many and which PCs can connect to the server [BO68XA]? | PC 0JUZLA
+Which paper output formats are documented for the printer [JODYM6]? | A3
+Is the phone [PYRPKC] equipped with a built-in speaker? | No
+Which devices are routed through the network socket [7MSW9KCL]? | Printer UX5NFQ
+To which patch panel is the network socket [8Z4HG77M] patched? | CUJOCGC5L9T5R8
+What is the max resolution of the PC [0JUZLA]? | 2560x1440
+I need to move the PC [J8EJX5]. What is its weight? | 4
+Where are the [4x6] printers? | R 209;R 213;R 097;R 149;R 064;R 195
+Can you tell me which devices are connected to the patch panel [B00DGVH9YHOFG4]? | Loudspeaker 91KL8S;PC SE87MH;Telefax 1MFXA5
+Which devices are routed through the switch [W85OQUFQSGET]? | Telefax 6EXYEN;Loudspeaker EZ5JKJ;Printer U9PB8P;Loudspeaker CUB6S6;Phone TOS5HN;PC RZJ2ZL
+What is the energy consumption of the printer [VTI47G]? | 1046
+I need to find the network socket of the printer [K5PO20]. Which one is it? | GJ9012EK
+How do switch [MUIQVXZNL3SO] and switch DOYQT6DVKERU communicate with each other? | Switch MUIQVXZNL3SO -> PatchPanel NOTQZRIQBEHKL1 -> Switch DOYQT6DVKERU
+Does the network socket [0Y2I4E0Y] have any free front ports? | No
+I need a free network socket port in room [R 100]. Which ones have available front ports? | V3S3FSWU
+What is the network path from PC [7UVCRD] to PC 4BHWTA? | PC 7UVCRD -> NetworkSocket F402CEQG -> PatchPanel QU1WYDNK5VXYX5 -> NetworkSocket KK3GS7U2 -> PC 4BHWTA
+Which patch panels are patched into the switch [6ZZN8PEOJ2GP]? | J64NOWKMB9YONN;MI6XH51ZH67V41;M1TXGURGZ3P0WN
+Can you tell me which phones are connected to the switch [5P1IAW8FKOQ2]? | DHMMZ4
+Which printers does the server [YRYN0E] have access to? | Printer 4AQV3B
+Which organizational unit is [Brian Hill] part of? | Legal
+Which devices would go offline if the patch panel [WZ9XDVSFCQIM8D] stopped working? | Camera C8WQ2R;Telefax WYGVFT
+Which paper sizes can I print with the [BIVOPD] printer? | A4, B4
+To which switch is the network socket [73F6VHKW] patched? | XEGC6CK3QPUE;3ROVN69DBN21
+What is the recorded height of the network socket [9E9SGP9A]? | 46.71 cm
+Where is the telefax [O24JZD] located? | R 051
+What resolution can the PC [VT9I2N] handle? | 2560x1440
+Does the socket [F0A2N78Q] still have open front ports? | Yes
+At what height is the network socket [7COKF01U] located? | 45.72 cm
+Which devices depend on the patch panel [9Z8I0ANJ6W98SQ] for their network connection? | Loudspeaker FITSRO;PC 94GGAT
+Where is [A4, B4] printing available? | R 179;R 063;R 044
+Which staff member is the phone [AMNZO8] associated with? | Jacob Martinez
+What resolution can the PC [DNYV62] handle? | 1920x1080
+Tell me the signal path from PC [0SBUFC] to printer N15TTP. | PC 0SBUFC -> NetworkSocket 76MX4U28 -> Printer N15TTP
+What is the connection between PC [ZNBY0S] and PC C1PO9Q? | PC ZNBY0S -> NetworkSocket I34NVKKB -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket 1Z605TI1 -> PC C1PO9Q
+Which devices would be affected if I disconnect the patch panel [M6Q2LSM0QDHVYH]? | Phone DK6A65;Telefax AD1WOG
+Which servers are linked to the PC [RZJ2ZL]? | Server LG168I
+How many and which phones are connected to the PC [2A8KVN]? | Phone ME5AGO
+Which devices lose their connection if the [GJ9012EK] socket fails? | PC 8NMOPG;Printer K5PO20;Loudspeaker Z2B4Y9
+How many and which phones are connected to the switch [1ZF9W23F7P3C]? | QNLF0W;JAYD4M
+I need to trace the connection from PC [3JV081] to printer 6IOLUF. What is the path? | PC 3JV081 -> NetworkSocket 9VHAQO3S -> Printer 6IOLUF
+Which devices are connected to the network via the network socket [KNOCIQDO]? | Camera U1KPYO
+Which PCs does room [R 079] have? | 2A8KVN
+Is hands-free calling possible with the phone [JAYD4M]? | Yes
+Can I make hands-free calls with the phone [FRYMP5]? | No
+Which devices use the network socket [X8MMW6TU] for their network connectivity? | Camera PCKJ6X
+Which switch does the connection from PC [UOUNBF] go through? | E6725C7MN3XW
+What department is [Matthew Adams] assigned to? | Business Development
+What is the floor area of room [R 119]? | 158.626 m²
+I need to find the network socket of [Deborah Turner]'s PC. Which one is it? | DLVE35AQ
+What is the connection between switch [X9PRNQEHFC2C] and switch VN13CKH57WY8? | Switch X9PRNQEHFC2C -> PatchPanel AKJ2VTB5SSE7JB -> Switch 80A1GVVDPDX2 -> PatchPanel 9Z8I0ANJ6W98SQ -> Switch VN13CKH57WY8
+What is the network path from PC [7UVCRD] to PC HNPGLH? | PC 7UVCRD -> NetworkSocket F402CEQG -> PC HNPGLH
+Which devices depend on the network socket [S1LYSITE] for their network connection? | Telefax 7IW3SF
+Which person is the loudspeaker [Z2B4Y9] registered to? | Larry Bailey
+How many cables can I connect to the rear of network socket [9S8WM94Z] in total? | 2
+What is the department of [Susan Clark]? | Business Development
+I need to find the patch panel for network socket [WFQYIV7M]. Which one is it? | L9SWN26UN4CL34
+Where is the loudspeaker [MI7U14] situated? | R 202
+At what height is the network socket [2U7EJ1NP] mounted? | 24.06 cm
+Which devices lose their connection if the patch panel [9LAX2UD49JDIKZ] fails? | Printer PZ09M9;Printer WQSVZG
+Can I use the [KWZDGX] without holding it to my ear? | Yes
+I need to find the patch panel for network socket [ALZ2RATX]. Which one is it? | THWR1JKXAX1CP8
+In which room do I find the printer [EJ268P]? | R 169
+Which switch can I access via the socket [FU4KZQXV]? | UUN5FURCBB0G
+Which patch panels use the switch [R6MDW6BKM5MK] for their network connectivity? | M6Q2LSM0QDHVYH;9LAX2UD49JDIKZ
+What is the resolution limit of the PC [1EYPEJ]? | 1600x900
+Can you tell me which patch panel the network socket [I34NVKKB] is connected to? | YG9UYGEOKH5M9B
+Which devices would go offline if the patch panel [9L89CROHBFFHO5] stopped working? | PC UOUNBF;Phone L8UB7O;Telefax Y2LG05;PC FP5YLZ;Loudspeaker 4U341U
+Which PCs can reach the server [DWUZRN]? | PC 69ZHLP;PC 9BG14F;PC S910I2
+Which devices are linked to the network through switch [UKLTV2ZS5I8J]? | Printer BBFB35;Printer IJLS0M;Loudspeaker AQIXGA;Printer JODYM6;Printer KZWOLC;Phone 28F2Z4;PC TBTV0Q
+Which switch receives the connection from network socket [IP9DA6W4]? | IC73EQPKUU8K
+Which patch panels are connected to the switch [ATDYMNEQ8T7M]? | OMMHAKM2XSKQOF;QRDWUNUQHOG2U7
+Which PCs are able to communicate with the server [KJS7L6]? | PC 3JV081
+Which PCs would be affected by a failure of patch panel [V49245JFVPQY94]? | PC ZYN9Z7;PC Y16C0O
+What division does [James Allen] work in? | Research & Development
+Through which connections are switch [VN13CKH57WY8] and switch 80A1GVVDPDX2 linked? | Switch VN13CKH57WY8 -> PatchPanel 9Z8I0ANJ6W98SQ -> Switch 80A1GVVDPDX2
+How much electrical power does the printer [IJLS0M] draw? | 1195
+In which room is the camera [TO5G48] located? | R 197
+What network socket does the printer [J0OLTO] use? | WF7JTBSL
+What connection links PC [DAUWEG] to PC C1PO9Q? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PC C1PO9Q
+I need to call [James Allen]. What is their number? | (343) 248-6617
+What department is [Nancy Nelson] assigned to? | Supply Chain
+Which department does [Joseph Brown] belong to? | Customer Support
+Which PCs does room [R 172] have? | ULHA16
+What patch panels would be affected if the switch [0MEDD3J7H16F] fails? | NGSNZHBBBQ8UFQ;PI2ODRCUGQCY5Z;5J4ZP7HTRXW8FT
+What is the maximum resolution for the monitor I'm connecting to the PC [6DMN7N]? | 1280x720
+Which employee does the camera [98TT0S] belong to? | Jeffrey Rivera
+Which front ports of the network socket [Y2NE1ZE7] are not in use? | No
+Which patch panel receives the connection from network socket [7H6SD3DR]? | QFH5CZBFRC902D
+Which outlet is [Shirley Williams]'s PC connected to? | HKHONITD
+Which switch is the network socket [ZXA1H36I] connected to? | IJVDC47QM49K
+What connection links PC [XN53ML] to printer 3O1AS6? | PC XN53ML -> NetworkSocket HK45DUTD -> PatchPanel KDGCA3YEVBJD2Q -> NetworkSocket J542XVEU -> Printer 3O1AS6
+What is the recorded floor space for room [R 226]? | 63.339 m²
+What is the area of room [R 213]? | 97.695 m²
+What sizes of paper can the [ZDI6U9] printer process? | A5
+Which PCs are accessible from the switch [8V0ZOFJBX9R3]? | 3JV081
+Which patch panels depend on the switch [AO32JGMFGFM4]? | 5DGHO8YQMRQ88A;6AIPU14FDXL3GT;GVI019CB8X4NXL;NGSNZHBBBQ8UFQ;PI2ODRCUGQCY5Z
+What screen resolution does [UCFEAF] support? | 1366x768
+Which employee has the loudspeaker [8CUBGN] assigned to them? | Margaret Flores
+Is there a built-in speaker on the phone [TOS5HN]? | No
+How energy-intensive is the printer [2GPYSO]? | 993
+Which person is the printer [3GH1TQ] registered to? | Joseph Adams
+To which switch is the PC [Y16C0O] connected? | Q5822LF6E3LI
+Can you tell me which switch the PC [1EYPEJ] is connected to? | 9BKKPZ6D05P7
+Are any PCs connected to the switch [LCPD4E3SKSGK]? | S4UPN8;RSEACL
+Can you give me the phone number of [Larry Bailey]? | (604) 741-3799
+I need to trace the connection from PC [B9FMBJ] to PC PWTMMG. What is the path? | PC B9FMBJ -> NetworkSocket OB1H7V8L -> PatchPanel AKJ2VTB5SSE7JB -> NetworkSocket UDD1INTX -> PC PWTMMG
+What is the size of room [R 077]? | 127.198 m²
+Which devices use the switch [9NTTRH80JT38] for their network connectivity? | Loudspeaker VO2JLL;PC 8NMOPG;Phone BWYLZ5;Printer X2X97L;Printer J1YPNP;Printer K5PO20;Phone LZFXAO;Telefax ZDJ35V;PC KURBLZ;Loudspeaker Z2B4Y9
+What network socket does the PC of [Jeffrey Carter] use? | PKWMBE7M;JT6ZOZM1
+Which devices are patched through the patch panel [6RI6QA7D35BC8R]? | Telefax IGLSBQ;Camera X0W19H;Printer 6CI3O0;Telefax DMMCM6;Phone 9Y8EC9
+Which department does [Angela King] belong to? | Public Relations
+To which employee is the phone [1ITP80] allocated? | Timothy Reed
+Which switch does the connection from PC [LO2CPR] go through? | C3IO4SOEIC63
+Which switch is the PC [XN53ML] connected to? | IJVDC47QM49K
+I need a free front port on socket [LHRWZMAJ]. Are any available? | Yes
+Which network sockets are still available in room [R 235]? | 62210LZ4
+Which devices use the switch [NG1WT04SGMGQ] for their network connectivity? | Printer 3GH1TQ;Phone 50PFLK;Loudspeaker I65WEM;Telefax B2BOTU;Phone TEEVTX;Printer PKTXF7;Printer J0OLTO;PC 7PDD9O
+Can you tell me the installation height of the network socket [7SYS6T9E]? | 47.66 cm
+Which port does the connection from [John Ward]'s PC go through? | XZW4HSGD
+At which height can I find the network socket [TZXWVLFQ]? | 192.36 cm
+Under which number can I reach [Paul Cox]? | (677) 607-9572
+What paper formats can I use with the [3O1AS6] printer? | 10x12
+Which devices depend on the network socket [YZ4GTWIL] for their network connection? | Camera N6RSVV
+How many cables can be plugged into the back of network socket [V49Y4YDI]? | 2
+How are PC [ULHA16] and PC C1PO9Q connected to each other? | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket 1Z605TI1 -> PC C1PO9Q
+Are there any available network sockets ports in room [R 017]? | HKHONITD;G48TT5WM
+Who is the owner of the pc [AYA1BI]? | Brenda Howard
+What phones are linked to the switch [DOYQT6DVKERU]? | NJ92J1
+Which patch panels would lose network access if the switch [IC73EQPKUU8K] were disconnected? | RAHO4ZA81SA5RS;A5BL1GK6JYM1WA
+Does the phone [VKJRL2] have a built-in speaker? | Yes
+Which devices are routed through the patch panel [NRIXNMATLMINUA]? | Telefax UJW4LT
+What patch panels are linked to the switch [713WMNBH6BRE]? | MC58JGE6YVBPX3
+Which patch panels are routed through the switch [Y13WZDW5WEGS]? | UPQWMSOFRNQG3Q;GPDYRRMM5I2PFV;5JB5TSJMQO9PD0
+Does the socket [M34WRE61] still have open front ports? | Yes
+How heavy is the PC [AYA1BI]? | 19
+I need a PC in room [R 011]. Which ones are there? | 040ACO;QW5MGT
+Which links are involved in the connection between PC [Y16C0O] and PC ZYN9Z7? | PC Y16C0O -> NetworkSocket ZVX8LH25 -> PC ZYN9Z7
+How large is room [R 043]? | 101.079 m²
+I need to find the switch for the PC [UKIW1K]. Which one is it? | 1UODUF8JQNY4
+What is the highest resolution supported by [XVPSE7]? | 1280x720
+What switch is the network socket [588WJENR] wired to? | 3ROVN69DBN21
+Is hands-free calling possible with the phone [DZVR2N]? | Yes
+Which switch is on the other end of the cable from PC [5K5TFD]? | ZN5JBQKDHHGI
+Can you tell me which network socket the printer [05RI12] is connected to? | UCLITA1V
+Which uplinks connect switch [CALZI99UPKNF] to switch Z3ETW9VM29GG? | Switch CALZI99UPKNF -> PatchPanel 6AIPU14FDXL3GT -> Switch AO32JGMFGFM4 -> PatchPanel PI2ODRCUGQCY5Z -> Switch Z3ETW9VM29GG
+What number of rear ports is specified for the network socket [XZW4HSGD]? | 2
+Are there available front ports on the network socket [QB9FUHKG]? | Yes
+How many rear-facing ports does the network socket [BW9GQ7B1] provide? | 2
+Which phones are patched into the switch [E6725C7MN3XW]? | L8UB7O
+Which devices are connected to the network via the network socket [OZZ3312T]? | Loudspeaker AQIXGA;Camera NNOROL
+Which devices have their network connection running through the patch panel [VHEJK6Z6OFPQMT]? | Printer K5PO20;PC 8NMOPG;Loudspeaker Z2B4Y9
+How many cables can be plugged into the back of network socket [6LBBNS9L]? | 2
+Which phones can I reach from PC [S910I2]? | Phone 7TH6VF
+Which switch is the PC [0SBUFC] patched into? | 6ZZN8PEOJ2GP
+Which room contains the telefax [2YV94A]? | R 174
+Which devices are connected to the network via the network socket [J542XVEU]? | PC YUPN5A;Printer 3O1AS6
+Which socket does the connection from the printer [X2X97L] go through? | RPHPNKYN
+Can you tell me which network socket the printer [1BNA3A] is connected to? | TVSWJ7HC
+Which computers are available in room [R 136]? | SE87MH
+Which PCs does room [R 217] have? | 7MCMGX
+Can I connect more cables to the front of network socket [6O40ZU4L]? | Yes
+Are any front ports on the socket [D4LPDWOC] currently unused? | Yes
+How many rear connections does the network socket [QEPSQ8Q0] have? | 2
+Which devices communicate via the patch panel [SHXSNRCIXWW330]? | Phone ZGQ548;Phone 1BFE5P
+Through which components does the connection from PC [PWTMMG] to printer 1NVH4C run? | PC PWTMMG -> NetworkSocket UDD1INTX -> PatchPanel AKJ2VTB5SSE7JB -> NetworkSocket YAB2AI1D -> Printer 1NVH4C
+At what wall height is the network socket [ZOOOLNZB] fixed? | 190.7 cm
+What devices are linked to the patch panel [6M7VVHK2O5G7Z6]? | Loudspeaker PYD5MV;Loudspeaker Z6XBTJ;Telefax O24JZD;Camera 8HMWL0;Phone Q83RA5;Camera UWYKX1;Telefax 34UKMO;Camera 7D1OIC;Loudspeaker ISRXKD;Telefax 9LJOAF;Loudspeaker T4QFOW;PC S4UPN8;Telefax WKSV1A
+Which network socket is the PC of [Michael Hill] plugged into? | 8JEW57VG
+Which servers does PC [3JV081] have a network connection to? | Server KJS7L6
+Which switch does the connection from PC [ARLALB] go through? | IEM2QDZUSP0S;OQ3H1ABDKKQS
+I am in room [R 097]. Which PCs are located here? | IBS18Z;XVPSE7
+Are there any free front ports on socket [O3K3I63E]? | Yes
+What are the power requirements of the printer [1MXU2Z]? | 53
+What is the switch that the PC [4BHWTA] is connected to? | ZN5JBQKDHHGI
+Which servers are reachable from PC [XVPSE7]? | Server CCDJTK
+Can you tell me which network sockets have free front ports in room [R 070]? | YIWCLJO3;OK9GPNU6;APHC09WK;BVZAUR4Q
+Does the [MXMLNS] support a built-in loudspeaker? | Yes
+Which switch receives the connection from the PC [QIP3XZ]? | Y13WZDW5WEGS
+Which network switch does socket [3Z2TS94E] connect to? | Q5822LF6E3LI
+What department is [James Gonzalez] assigned to? | Marketing
+Which front ports of the network socket [U7692XFE] are not in use? | No
+In which room is a [A5] printer available? | R 128;R 179;R 090;R 037;R 059;R 072
+Which switch handles the network connection of the PC [FP5YLZ]? | E6725C7MN3XW
+I need to find the network socket of the printer [ND16V5]. Which one is it? | U38SOWEC
+Where in the organization does [Donald Phillips] work? | Human Resources
+Which devices are connected to the patch panel [5RXMFH8ULRTA6P]? | Telefax TUW305;Telefax 1FAQVZ;Camera WJHQKH
+What is the network socket that [Carol Hernandez]'s PC is patched into? | X65B4PW8;1Z605TI1
+Which PCs does room [R 101] have? | UKIW1K;TBTV0Q
+Which devices use the patch panel [QFH5CZBFRC902D] for their network connectivity? | Printer 1BNA3A;PC RAQGZS;Phone C6K5F4;Loudspeaker XLN7DX;PC 5FV421;PC K1QEKQ
+Are there any free front ports on socket [2HP2GZH4]? | No
+Can you tell me which devices are connected via the network socket [JO3ODVXQ]? | Camera DFMVGI;Printer OKLYSU;Phone 6Z1FQN
+How much electrical power does the printer [PZ09M9] draw? | 692
+How do I contact [Jessica Cox] by phone? | (805) 291-2789
+What cameras are linked to the PC [AV6LLY]? | Camera BE2GZT
+Which network path connects PC [ARN5GX] to printer 60V48L? | PC ARN5GX -> NetworkSocket C19ALSOK -> PatchPanel 6G7S242ZL76W3M -> NetworkSocket DYU8DPOE -> Printer 60V48L
+I need to find the switch for network socket [5KRWLGH0]. Which one is it? | UUN5FURCBB0G
+Which patch panel is linked to the network socket [96X3SKV0]? | 9L89CROHBFFHO5
+How can I reach [Emily Flores]? | (476) 611-7962
+To which network socket is the printer [Y7I54P] connected? | 779NYFFI
+What does the PC [RAQGZS] weigh? | 6
+What is the maximum resolution of [5FV421]? | 2560x1440
+What connection links PC [2A8KVN] to PC AV6LLY? | PC 2A8KVN -> NetworkSocket ISYDNEU2 -> PatchPanel K0BGVXE3F6HEYH -> NetworkSocket SSF8RWDD -> PC AV6LLY
+What computers does room [R 077] contain? | 5K5TFD
+How many and which servers can the PC [ARN5GX] reach? | Server WU614Q
+I need to trace the connection from PC [1EYPEJ] to printer UX5NFQ. What is the path? | PC 1EYPEJ -> NetworkSocket YUQCMK4T -> PatchPanel H4VQHNQGKJVRI0 -> NetworkSocket 7MSW9KCL -> Printer UX5NFQ
+To which network socket is [Susan Lopez]'s PC connected? | 651OTNY2
+Which devices are connected to the network via the network socket [Q01W17CN]? | Loudspeaker N2084L;Camera P0714Q;Phone RV5FB8
+I need to know which devices run through the network socket [420WNVGW]. | Printer 4AQV3B
+How much energy does the printer [NVTS1I] consume? | 857
+What patch panel does the cable from socket [9PUFU3IM] lead to? | ZXTVI1LG19PBG9
+What sizes of paper can the [1H3FE3] printer process? | A4
+Can you tell me the installation height of the network socket [A66BZXDC]? | 32.16 cm
+What is the mounting height of the network socket [LHRWZMAJ]? | 115.9 cm
+To which servers is the PC [6DD4LM] connected? | Server CXQUCX
+Which switch handles the network connection of the PC [PWTMMG]? | 80A1GVVDPDX2;X9PRNQEHFC2C
+What height is the network socket [BARVCQOQ] installed at? | 86.81 cm
+What devices are patched through the patch panel [V49245JFVPQY94]? | PC ZYN9Z7;Telefax LJWAOL;PC Y16C0O;Phone 20OWCC
+Does the [SIUZPV] phone have a speakerphone? | No
+Which socket provides the network connection for [Susan Nelson]'s PC? | LC2SSCUZ;2OIXA4NC
+To which phones is the PC [PWTMMG] connected? | Phone VOANRZ
+What devices are connected through the switch [AW33353K69GI]? | Loudspeaker PR7JZQ;Phone 16BP1Q;Printer Q0OJKT;PC AYA1BI
+I need to trace the connection from PC [5FV421] to printer 1BNA3A. What is the path? | PC 5FV421 -> NetworkSocket TVSWJ7HC -> Printer 1BNA3A
+How much does [ADNKAF] weigh? | 8
+Which socket is the PC of [Barbara Gomez] connected to? | TVSWJ7HC
+Which devices are routed through the switch [F85KWZ6FB3BC]? | Printer UU093S;Loudspeaker 91KL8S;PC SE87MH;Telefax 1MFXA5;PC DNYV62
+Up to which resolution does the PC [UKIW1K] support? | 1600x900
+Which switch handles the connection of network socket [WFQYIV7M]? | DOYQT6DVKERU
+What is the recorded floor space for room [R 045]? | 55.497 m²
+What's the weight of [K45K2Y]? | 18
+To which network socket is [Anna Williams]'s PC connected? | ISYDNEU2
+Which network sockets in room [R 088] have free ports? | 6V0FVY24
+Which devices depend on the network socket [WFQYIV7M] for their network connection? | Loudspeaker 80NNP2
+Which devices are linked to the network through socket [FU4KZQXV]? | Camera 0ZSSDU;Printer NVTS1I
+Can you tell me which devices are connected via the patch panel [14SZRXNMCBGLLJ]? | Printer PKTXF7;Printer J0OLTO;Phone 50PFLK
+How many watts does the printer [XL8XPQ] consume? | 1257
+What is the recorded number of rear ports for the network socket [73F6VHKW]? | 2
+What height is the network socket [ZXA1H36I] installed at? | 65.64 cm
+To which phones is the PC [VT9I2N] connected? | Phone SINRRR
+I am looking for the camera [AP75S6]. Where is it? | R 175
+Which devices are routed through the patch panel [6M7VVHK2O5G7Z6]? | Loudspeaker PYD5MV;Loudspeaker Z6XBTJ;Telefax O24JZD;Phone Q83RA5;Telefax 34UKMO;Loudspeaker ISRXKD;Telefax 9LJOAF;Loudspeaker T4QFOW;PC S4UPN8;Telefax WKSV1A
+Which devices use the switch [9W9EE6P4CJGX] for their network connectivity? | Loudspeaker YU1CWL;Telefax B2W8M3;Loudspeaker Z1J0MB;Loudspeaker 6PGUTX;Phone ZLGRJ4;PC 9BG14F;PC S910I2;Phone 7TH6VF;PC 69ZHLP;Printer ND16V5;Loudspeaker 95CIL5;Phone IUY4ZH;Phone 0O640D;PC 1SDK60
+Which devices have their network connection running through the patch panel [1V64JQ1E1HZ4OK]? | Printer 87LGOM;Telefax XY5PKQ;Loudspeaker IU1E5O;Camera P0714Q;Phone RV5FB8;Loudspeaker D0D4S4;PC TRP65Y;Loudspeaker N2084L
+Which paper output formats are documented for the printer [NUAQEQ]? | Square 5x5
+Which network switch does socket [0E1PM7D9] connect to? | Q5822LF6E3LI
+Which patch panel is on the other end of the cable from socket [8CVC5ZVX]? | FMXALEZH43JZCD
+Which devices depend on the network socket [ZAC2N1QS] for their network connection? | PC K45K2Y;Phone 7GPBBC
+Which switch receives the connection from network socket [WNN6MA3G]? | UUN5FURCBB0G
+Which devices use the switch [1UODUF8JQNY4] for their network connectivity? | PC UKIW1K;Printer OLLZ23;Loudspeaker 8CUBGN;Loudspeaker JRW044
+Which devices use the patch panel [XE7RY0LGTPAFMF] for their network connectivity? | Printer JODYM6;Printer KZWOLC;Printer BBFB35
+Which devices depend on the switch [Q5822LF6E3LI] for their network connection? | Printer 2X735B;Printer FIYF7X;PC Y16C0O;Phone 20OWCC;PC ZYN9Z7;Telefax LJWAOL;Telefax UJW4LT
+Where can I find the printer [UU093S]? | R 024
+How many and which printers can be reached from the server [OPVUA5]? | Printer Q0OJKT
+Which links are involved in the connection between PC [Z55NYX] and printer BWT6FZ? | PC Z55NYX -> NetworkSocket HNA1MWS8 -> Printer BWT6FZ
+I need to find the patch panel for network socket [ABQC6BXK]. Which one is it? | 5519BH2AK2IT57
+How many cables can I connect to the rear of network socket [MN65B1YR] in total? | 2
+Through which network socket does [James Gonzalez]'s PC access the network? | KK3GS7U2;U1JS0VHR
+Which patch panels are on the other end of the switch [80A1GVVDPDX2]? | F51R5182ZL9JY6;KUASAO2QBHQ16M;7PO0SNOWG0T5IV;7L0EXYQXWVSBP0;9Z8I0ANJ6W98SQ;AKJ2VTB5SSE7JB
+Which devices are connected to the network via the network socket [RRUBLZ77]? | PC ULHA16;Loudspeaker WGTN1I
+What patch panels would be affected if the switch [2EZHRJWVCL8E] fails? | ZXTVI1LG19PBG9;ZAMQP6U1AV9NZO
+How much does the PC [ARN5GX] weigh? | 5
+Which paper sizes are listed for the [7FP7VN] printer? | A3, A4, B3
+Which devices would go offline if the switch [1ZF9W23F7P3C] stopped working? | PC 1WY99Z;Phone JAYD4M;Printer 20GCQS;Printer 6H5HCS;Phone QNLF0W;Telefax NED9PY
+Which patch panels depend on the switch [JVFXB88LVEBO]? | CGV70ACRUR1GUH;9VRBDWX0RD6Q3M;ES7P36IN7Y5DJG
+In which department can I find [Laura Collins]? | Legal
+Which network outlet is the printer [JODYM6] plugged into? | CQ3BK3CZ
+What is the floor area of room [R 156]? | 151.223 m²
+What is the resolution limit of the PC [ARN5GX]? | 2560x1440
+What is the size of room [R 148]? | 183.728 m²
+In which room has the phone [KNUCFG] been installed? | R 038
+What is the wattage of the printer [F1RMN7]? | 1314
+What is the highest resolution supported by [RZJ2ZL]? | 1366x768
+I am looking for employee [Ronald Cox]. Which number do I need to call? | (688) 964-2848
+Which network sockets in room [R 243] can I use? | X9B892TB
+Which devices would be affected if the patch panel [5JIQIWR2BJCR98] were disconnected? | Phone SNPGYK;Loudspeaker VHM63O
+I need to know which devices are connected to the patch panel [ZSDPOO6IOBSGAT]. | Printer PO1PK9;Printer SFB690;PC Q5JP5R;Phone T79F1D;PC W7H847;Loudspeaker S0WAUY
+Which devices are routed through the patch panel [F51R5182ZL9JY6]? | Loudspeaker E8HYBF;PC XR7X7F
+Which links exist between switch [1FZC2M0PX9KL] and switch OQ3H1ABDKKQS? | Switch 1FZC2M0PX9KL -> PatchPanel XHYOZXKP7QRFWC -> Switch 9W9EE6P4CJGX -> PatchPanel 7QDPO540XOIBE7 -> Switch OQ3H1ABDKKQS
+How many watts does the printer [X2X97L] consume? | 58
+I need to move the PC [VT9I2N]. What is its weight? | 15
+What is the recorded floor space for room [R 218]? | 12.742 m²
+Which socket is the PC of [Joshua Nelson] connected to? | 73F6VHKW;S2VMK0MX
+Which patch panels are on the other end of the switch [UKLTV2ZS5I8J]? | XE7RY0LGTPAFMF;WB2G5UGBIGVLO8;5519BH2AK2IT57
+How heavy is [ZNBY0S]? | 17
+Can you tell me which patch panels are connected to the switch [MUIQVXZNL3SO]? | SDN66GHZ1H3J5F;NOTQZRIQBEHKL1;L9SWN26UN4CL34
+Which outlet is [Larry Bailey]'s PC connected to? | UOWQ0NGS
+Which network sockets are still available in room [R 027]? | CA3375QJ
+I need to know which devices run through the network socket [1X0DPZSV]. | Loudspeaker 9CRQEL
+Which devices are connected to the network via the [XE7RY0LGTPAFMF] patch panel? | Printer JODYM6;Printer KZWOLC;Printer BBFB35
+Can you tell me which printers I can use when I'm on the server [QUGOE8]? | Printer ZDI6U9
+Which paper sizes can I print with the [WQSVZG] printer? | 10x15
+What network components lie between PC [AYA1BI] and printer Q0OJKT? | PC AYA1BI -> NetworkSocket Y2NE1ZE7 -> PatchPanel 8SGK15CHDJ3686 -> NetworkSocket HES81CJR -> Printer Q0OJKT
+What division does [Melissa Wilson] work in? | Customer Support
+Which devices have their network connection running through the patch panel [H3C2LOTDEYJRFQ]? | Telefax U2ILTE;PC LO2CPR;Phone 9UL8OF;Camera 0UFL0Q
+At what height is the network socket [OL2FKZX4] located? | 132.26 cm
+What network socket does the PC of [Sharon Flores] use? | ZN9EWN0P
+How many rear-facing ports does the network socket [WNN6MA3G] provide? | 2
+What is the contact number for [Ashley Diaz]? | (231) 885-8462
+What number of rear ports is specified for the network socket [UCLITA1V]? | 2
+How do I contact [Ashley Harris] by phone? | (788) 898-4009
+What is the highest screen resolution I can use with the PC [UOUNBF]? | 1280x720
+Which phones does the switch [WXBAJYYY9X4S] serve? | SNPGYK
+How many cables can be plugged into the back of network socket [M50DD3F8]? | 2
+Can I use the [0SMYVM] without holding it to my ear? | No
+Can I plug a cable into the front of network socket [ZQYK9270]? | No
+Which patch panels depend on the switch [2RBANUN5GIVY]? | VDG2KFA6P59BS6
+Which devices are linked to the network through switch [FIL6THT2CN1A]? | Telefax 51YBSG
+Which employee has the camera [0XNUFM] assigned to them? | Daniel Parker
+Who is the pc [Q5JP5R] assigned to? | Edward Diaz
+Are there any available network sockets ports in room [R 148]? | DW01EZAB;RZJM1C5P
+What is the patch panel that network socket [N2V5CF9H] is wired to? | ES7P36IN7Y5DJG
+Which patch panels would go offline if the switch [1FX6J5EXKRQG] stopped working? | OXFRW8CMZFIAVE
+At what height is the network socket [VJL263ZJ] located? | 191.47 cm
+To which employee is the camera [CU545R] allocated? | Andrew Lopez
+What network socket does the PC of [Kevin Perez] use? | 5IKOPZAA
+What is the floor area of room [R 104]? | 151.415 m²
+Does [OBJVER] support hands-free calling? | Yes
+Which devices would go offline if the network socket [HNA1MWS8] stopped working? | Camera 0H279S;Printer BWT6FZ;PC Z55NYX
+Is the phone [7UQ8L1] equipped with a built-in speaker? | Yes
+Which phone number is listed for [Steven Sanchez]? | (211) 637-7719
+How many cables can I connect to the rear of network socket [F402CEQG] in total? | 2
+Which devices lose their connection if the switch [UWIDRJK6U4Z9] fails? | Printer K00U0V
+How much power does printer [UU093S] use? | 152
+How much floor space does room [R 189] have? | 104.579 m²
+How much electricity does printer [5RBM3F] use? | 1443
+Which PCs can I reach from the switch [IJVDC47QM49K]? | YUPN5A;XN53ML
+Which network sockets are still available in room [R 180]? | DJWUYO8H;HV7AUT5K
+What weight is specified for the PC [YUC0CA]? | 3
+How much floor space does room [R 212] have? | 68.871 m²
+What paper sizes is the [2CLCR6] printer compatible with? | Legal
+What room is the loudspeaker [ZBP8Y5] in? | R 081
+Which patch panels lose their connection if the switch [Z9Y98AXQCOH9] fails? | CQHSVQGL8BGWZB;K0BGVXE3F6HEYH
+Which printers have a connection to the server [WU614Q]? | Printer OTAO9Z;Printer 60V48L;Printer BIVOPD
+Which links are involved in the connection between PC [HML8ZO] and printer JEJXZG? | PC HML8ZO -> NetworkSocket YPW2DH3N -> Printer JEJXZG
+In which room has the phone [4SX6CX] been installed? | R 137
+I need to renovate room [R 144]. What is its floor area? | 28.751 m²
+Which phones are connected to the switch [8V0ZOFJBX9R3]? | AMNZO8
+Which devices are patched through the patch panel [L9397LHCTW78VI]? | Camera O1J34L;Phone UJIAQP;Printer 1DTOS7
+What's the organizational unit of employee [Shirley Williams]? | Operations
+Which PCs have a connection to server [UMLOSC]? | PC UKIW1K
+Which front ports of the network socket [WL0LHQEU] are not in use? | Yes
+How many cables can be plugged into the back of network socket [C0OGDU9X]? | 2
+Which network ports in room [R 028] are still available? | BCFV4E2S;R6JSRYHS
+Which PCs does room [R 066] have? | 94GGAT
+What paper sizes does the [AU3AH5] printer support? | 10x12
+Which PCs does room [R 148] have? | 0SBUFC
+What phones are accessible through the switch [Q5822LF6E3LI]? | 20OWCC
+Which switch receives the connection from the PC [TKA8WX]? | 0MEDD3J7H16F
+Can you tell me which socket [Helen Torres]'s PC is connected to? | 58OYKZMP
+Are any phones connected to the switch [ATDYMNEQ8T7M]? | QOVYNH;9RH6J2;OBJVER
+At what height is the network socket [RAR4C1XX] located? | 14.95 cm
+Where do I find the camera [BDMVE3]? | R 006
+Which paper dimensions does the [KZWOLC] printer support? | B6
+Which patch panels would lose network access if the switch [Z3ETW9VM29GG] were disconnected? | NGSNZHBBBQ8UFQ;PI2ODRCUGQCY5Z;6AIPU14FDXL3GT;5J4ZP7HTRXW8FT
+Can you tell me which socket [Kathleen Cooper]'s PC is connected to? | ONQY46K3
+Is there a free front port available on the socket [VPNGH2MP]? | No
+Can you tell me which network socket the printer [Q0OJKT] is connected to? | HES81CJR
+I need a free network socket port in room [R 024]. Which ones have available front ports? | UHNW5JDW;S1LYSITE
+What are the dimensions of room [R 124]? | 120.89 m²
+What PCs can I find in room [R 045]? | Y16C0O;ZYN9Z7
+Which devices are linked to the network through socket [RUDB23UY]? | Camera 35XBBN;Telefax NED9PY
+Can you tell me which printers I can use when I'm on the server [XJJ95E]? | Printer 20GCQS;Printer 6H5HCS
+Which switch is on the other end of the cable from PC [ADNKAF]? | IEM2QDZUSP0S;OQ3H1ABDKKQS
+Which devices are routed through the patch panel [XVB7TV8F2YE0FJ]? | Loudspeaker T9AVLB;Phone DHMMZ4;Printer 05RI12
+How much electricity does printer [AU3AH5] use? | 245
+I need to find the network socket of the printer [MDTB4E]. Which one is it? | I5EHYHH1
+Can you tell me which devices are connected via the network socket [IP9DA6W4]? | Telefax F7U5RD
+Which devices are connected to the network via the [B00DGVH9YHOFG4] patch panel? | Loudspeaker 91KL8S;PC SE87MH;Telefax 1MFXA5
+Who uses the loudspeaker [X6AAD5]? | Kathleen Gonzalez
+Which PCs can reach the server [CXQUCX]? | PC 6DD4LM
+I need to find the switch for the PC [7UVCRD]. Which one is it? | ZN5JBQKDHHGI
+Where can I find the camera [NNOROL]? | R 170
+Which phones are part of the network via switch [C3IO4SOEIC63]? | 9UL8OF
+I need a free front port on socket [B817E9KA]. Are any available? | Yes
+Where exactly is the building [NYACBYBM] located? | 5Q6N7KHI Str. 18
+Are any front ports on the socket [XOGQ2EC9] currently unused? | Yes
+What is the size of room [R 171]? | 39.183 m²
+Does the socket [NAUEXACY] still have open front ports? | Yes
+What is the contact number for [Brenda Martin]? | (962) 847-5236
+I need a free network socket port in room [R 096]. Which ones have available front ports? | XELCMYQR
+Which devices are affected by an outage of the network socket [PJFBE0LO]? | Printer K00U0V
+What is the wattage of the printer [1NVH4C]? | 1506
+Which paper sizes can I print with the [7ZG36E] printer? | A5
+I need a free front port on socket [SSF8RWDD]. Are any available? | No
+Which team does [Margaret Flores] belong to? | Supply Chain
+Where do I find the phone [LZFXAO]? | R 140
+Is hands-free calling possible with the phone [04MS1V]? | No
+What paper formats can I use with the [9YNMPD] printer? | A6
+Are there any free front ports on socket [PDCIZCN6]? | No
+I need to know which PCs are connected to the patch panel [K0BGVXE3F6HEYH]. | PC 2A8KVN;PC AV6LLY
+How much floor space does room [R 106] have? | 49.14 m²
+Which PCs are available in room [R 119]? | 6DD4LM
+Which route does the network traffic take from PC [HML8ZO] to PC DAUWEG? | PC HML8ZO -> NetworkSocket YPW2DH3N -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket 1Z605TI1 -> PC DAUWEG
+What number can I call to reach [Steven Adams]? | (738) 949-6662
+Which network path connects PC [RAQGZS] to PC K1QEKQ? | PC RAQGZS -> NetworkSocket 7H6SD3DR -> PatchPanel QFH5CZBFRC902D -> NetworkSocket TVSWJ7HC -> PC K1QEKQ
+Can you tell me which switch the network socket [BVZAUR4Q] is connected to? | NG1WT04SGMGQ
+How does the signal travel from PC [HNPGLH] to PC 4BHWTA? | PC HNPGLH -> NetworkSocket F402CEQG -> PatchPanel QU1WYDNK5VXYX5 -> NetworkSocket KK3GS7U2 -> PC 4BHWTA
+Which employee is responsible for the pc [QIP3XZ]? | George Torres
+Which devices use the patch panel [KU0TPXU1CPE3Y8] for their network connectivity? | Loudspeaker XEC48N;Telefax 4O321Y;Loudspeaker 72IQOW;Telefax 4HG8YS
+What is the contact number for [Amy Edwards]? | (678) 564-2800
+Through which components does the connection from PC [DAUWEG] to PC HML8ZO run? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> PC HML8ZO
+How much floor space does room [R 126] have? | 172.43 m²
+Which devices use the patch panel [CUJOCGC5L9T5R8] for their network connectivity? | Telefax XCYERP;Phone OCYEA0;Telefax 9HKBY3;Loudspeaker 34F7YH;Telefax FIO4EI
+Which switch is linked to the network socket [TZXWVLFQ]? | JVFXB88LVEBO
+To which switch is the PC [B9FMBJ] connected? | 80A1GVVDPDX2;X9PRNQEHFC2C
+Which links exist between switch [VN13CKH57WY8] and switch X9PRNQEHFC2C? | Switch VN13CKH57WY8 -> PatchPanel 9Z8I0ANJ6W98SQ -> Switch 80A1GVVDPDX2 -> PatchPanel AKJ2VTB5SSE7JB -> Switch X9PRNQEHFC2C
+How much electrical power does the printer [13PJX6] draw? | 150
+How can I reach [Deborah Miller]? | (790) 982-5046
+I need to trace the connection from PC [Q5JP5R] to printer SFB690. What is the path? | PC Q5JP5R -> NetworkSocket ZZ17YLH6 -> Printer SFB690
+Which business unit is [Amanda Mitchell] affiliated with? | Information Technology
+Which devices are connected to the network via the network socket [651OTNY2]? | Loudspeaker 1KPPVF;PC UCFEAF
+In which room is the printer [BBFB35] located? | R 096
+Can you tell me the size of room [R 149]? | 146.402 m²
+Through which components does the connection from PC [TRP65Y] to printer 87LGOM run? | PC TRP65Y -> NetworkSocket 8YA0B9K6 -> PatchPanel 1V64JQ1E1HZ4OK -> NetworkSocket F6PSUDQY -> Printer 87LGOM
+What devices are linked to the patch panel [THWR1JKXAX1CP8]? | Camera 35XBBN;Printer 20GCQS;Printer 6H5HCS;Telefax NED9PY;Camera 0XNUFM
+Which devices would go offline if the network socket [RPHPNKYN] stopped working? | Printer X2X97L;Printer J1YPNP
+How many cables can be plugged into the back of network socket [CQ3BK3CZ]? | 2
+Which switch handles the connection of network socket [MDED1VV8]? | R6MDW6BKM5MK
+What number of rear ports is specified for the network socket [DUIL037N]? | 2
+Which devices are linked to the network through switch [8V0ZOFJBX9R3]? | PC 3JV081;Phone AMNZO8;Printer 6IOLUF
+How high up is the network socket [C5KCNQWZ] installed? | 73.19 cm
+What is the power consumption of the printer [4AQV3B]? | 387
+At what height is the network socket [EFAJWXT0] mounted? | 44.44 cm
+What network components lie between PC [Q5JP5R] and printer PO1PK9? | PC Q5JP5R -> NetworkSocket ZZ17YLH6 -> Printer PO1PK9
+Is hands-free calling possible with the phone [28F2Z4]? | Yes
+How high up is the network socket [56A1RFTK] installed? | 89.67 cm
+Is there a free network socket port available in room [R 160]? | LRHBY9FZ
+How much energy does the printer [FIYF7X] consume? | 618
+What is the highest resolution supported by [69ZHLP]? | 1366x768
+How are PC [PWTMMG] and PC B9FMBJ connected to each other? | PC PWTMMG -> NetworkSocket UDD1INTX -> PatchPanel AKJ2VTB5SSE7JB -> NetworkSocket OB1H7V8L -> PC B9FMBJ
+Through which components does the connection from PC [KURBLZ] to printer X2X97L run? | PC KURBLZ -> NetworkSocket WP8JRH0J -> PatchPanel H6KCZ7OCED5FDD -> NetworkSocket RPHPNKYN -> Printer X2X97L
+Can you tell me how to reach [Sharon Flores] by phone? | (304) 595-1605
+I need to know which PCs are connected to the switch [DOYQT6DVKERU]. | 6DMN7N
+Which network ports in room [R 034] are still available? | H0QO34IZ
+Can you tell me how PC [69ZHLP] and PC 9BG14F are connected? | PC 69ZHLP -> NetworkSocket DLVE35AQ -> PatchPanel 7QDPO540XOIBE7 -> NetworkSocket J6HOE07Z -> PC 9BG14F
+Which switch is the network socket [ZVX8LH25] connected to? | Q5822LF6E3LI
+Which paper output formats are documented for the printer [J0OLTO]? | B6
+Which devices would go offline if the switch [UUN5FURCBB0G] stopped working? | Phone D4DPM4;Printer NVTS1I;Telefax E6NCPZ;Loudspeaker DZRTOF;Phone SIUZPV
+How high above the floor is the network socket [Y2NE1ZE7]? | 99.03 cm
+Which devices use the patch panel [JAGDTNX15XIXRC] for their network connectivity? | Loudspeaker 4P3N8K;Printer VCXO5M;Printer J28GJW
+Which PCs can connect to server [9061K3]? | PC 2M7QPW
+The room [R 130] needs new carpeting. How many square meters of carpet do I need to order? | 160.057 m²
+Which phones are connected to the switch [9W9EE6P4CJGX]? | IUY4ZH;ZLGRJ4;0O640D;7TH6VF
+Which devices are linked to the network through patch panel [H4VQHNQGKJVRI0]? | PC 1EYPEJ;Printer UX5NFQ
+Who uses the telefax [S6ZAOQ]? | Jonathan Flores
+Where is the phone [ZGQ548] situated? | R 007
+Where do I find the printer [3GH1TQ]? | R 247
+Does the [6Z1FQN] phone have a speakerphone? | No
+What department is [Edward Diaz] assigned to? | Finance
+Which phone number is listed for [Jennifer Rogers]? | (251) 858-7568
+Can you tell me the weight of the PC [HZJTA9]? | 15
+Through which network socket does the printer [5TCQ5M] access the network? | 8131LG65
+I need to know which devices run through the switch [FNYCTN4CWY83]. | Telefax IGLSBQ;Printer 6CI3O0;Phone 9Y8EC9;Telefax DMMCM6
+Can I activate a hands-free mode on the phone [ZLGRJ4]? | No
+Through which network socket does the printer [AU3AH5] access the network? | KP8GV7U3
+In what room can I find the phone [5J57ZL]? | R 046
+Which room contains the phone [SINRRR]? | R 081
+I need to know the servers PC [B9FMBJ] can connect to. | Server QN49W4
+Which socket does the connection from the printer [Z48Q5Z] go through? | VLBN0G7V
+Which devices lose their connection if the patch panel [OAOZ6GVO8DFM04] fails? | Phone 62J2P5;Telefax 05GC74
+What is the area of room [R 233]? | 161.097 m²
+What is the network socket that [Kathleen Hill]'s PC is patched into? | J542XVEU
+What number can I call to reach [Anna Ward]? | (838) 983-7881
+Which route does the network traffic take from PC [UCFEAF] to printer 1MXU2Z? | PC UCFEAF -> NetworkSocket 651OTNY2 -> PatchPanel 7V8CQCSMMBP3FX -> NetworkSocket NDK6XAV8 -> Printer 1MXU2Z
+Which paper formats are available on the [Q0OJKT] printer? | B6
+What network components lie between PC [ZNBY0S] and printer JEJXZG? | PC ZNBY0S -> NetworkSocket I34NVKKB -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer JEJXZG
+What is the size of room [R 096]? | 29.002 m²
+Which devices are linked to the network through switch [Z9Y98AXQCOH9]? | PC 2A8KVN;Printer 25Y1U7;PC AV6LLY;Loudspeaker BUX85V;Phone ME5AGO;Telefax 5EC2WP
+In which room has the loudspeaker [EZ5JKJ] been installed? | R 040
+Which patch panel is on the other end of the cable from socket [B8NI6EIL]? | FIM7AKW252OB2Z
+What number of rear ports is specified for the network socket [C5KCNQWZ]? | 2
+Which devices depend on the network socket [B817E9KA] for their network connection? | Phone JAYD4M
+Which network sockets are still available in room [R 057]? | Z4GZUP8U
+Which patch panel is on the other end of the cable from socket [C0OGDU9X]? | B00DGVH9YHOFG4
+Which network socket is assigned to the printer [4AQV3B]? | 420WNVGW
+Are there available front ports on the network socket [2JZ79GWW]? | Yes
+Which paper formats does the [VCXO5M] printer support? | 4x6
+What devices are patched through the patch panel [WZ9XDVSFCQIM8D]? | Telefax WYGVFT
+Where is the printer [OK3MT6] located? | R 009
+Which uplinks connect switch [IEM2QDZUSP0S] to switch OQ3H1ABDKKQS? | Switch IEM2QDZUSP0S -> PatchPanel 7GURC3SC6SMTQC -> Switch OQ3H1ABDKKQS
+How many and which PCs are located in room [R 142]? | 1SDK60
+What is the wattage of the printer [3GH1TQ]? | 1391
+Which PCs would lose their connection if the patch panel [QU1WYDNK5VXYX5] fails? | PC HNPGLH;PC 7UVCRD;PC 4BHWTA
+Which patch panels are connected to the switch [Q5822LF6E3LI]? | NRIXNMATLMINUA;2NZW1KZSA2L9KN;V49245JFVPQY94
+Which patch panels would lose network access if the switch [F85KWZ6FB3BC] were disconnected? | 67VIP89SEVN737;B00DGVH9YHOFG4;UBRG0UU7H6FZ5S
+Can you tell me which switch the network socket [3O1A1AVU] is connected to? | 1FZC2M0PX9KL;9W9EE6P4CJGX
+What patch panels would be affected if the switch [9W9EE6P4CJGX] fails? | XHYOZXKP7QRFWC;7GURC3SC6SMTQC;L9397LHCTW78VI;7QDPO540XOIBE7
+How much wattage does the printer [5TCQ5M] require? | 1121
+How many cables can be plugged into the back of network socket [VIU742ZW]? | 2
+To which department does employee [Patricia Kelly] belong? | Customer Support
+Does the socket [6VTHRQ2T] still have open front ports? | Yes
+Which paper formats does the [2GPYSO] printer support? | A4
+What are the supported paper sizes of the [YJW8LZ] printer? | A3, A4, B3
+How many and which PCs are located in room [R 037]? | K1QEKQ;5FV421
+Which department does [Michelle Flores] currently work in? | Customer Support
+Is hands-free calling possible with the phone [DHMMZ4]? | No
+Which phones does the switch [OQ3H1ABDKKQS] have connected to it? | UJIAQP;BSCM4D;7TH6VF
+What is the floor area of room [R 020]? | 158.334 m²
+I need to know which devices are connected to the patch panel [A5BL1GK6JYM1WA]. | Printer 4AQV3B;Telefax N4RDDS;Loudspeaker 05S8N9;Telefax F7U5RD
+Is there a speakerphone feature on the [ANN2RS]? | Yes
+I need to know which phones are connected to the switch [2EZHRJWVCL8E]. | 0SMYVM
+What is the total number of rear ports on the network socket [CA3375QJ]? | 2
+Which devices would be affected if I disconnect the patch panel [6G7S242ZL76W3M]? | PC ARN5GX;Telefax UHJMBE;Printer OTAO9Z;Printer BIVOPD;Printer 60V48L
+I am looking for the loudspeaker [FXNR28]. Where is it? | R 214
+Can you tell me which PCs are connected via the patch panel [9L89CROHBFFHO5]? | PC UOUNBF;PC FP5YLZ
+Are there free network socket ports in room [R 212]? | QKI7SDM9;PJFBE0LO
+What network socket does the PC of [Jessica Gomez] use? | MFZW4SJ6
+What computers are located in room [R 114]? | RSEACL
+Is hands-free calling possible with the phone [IUY4ZH]? | No
+What is the patch panel that network socket [XUU3XB4I] is wired to? | 5DGHO8YQMRQ88A
+Which links are involved in the connection between PC [5NBWMH] and PC F00YHB? | PC 5NBWMH -> NetworkSocket 2OIXA4NC -> PatchPanel G58A75FXB5CZ0W -> NetworkSocket D60T68XV -> PC F00YHB
+How do switch [74XT2VSGIMH7] and switch 3PC7LSR60KCU communicate with each other? | Switch 74XT2VSGIMH7 -> PatchPanel W05UCPBG3L489X -> Switch 3PC7LSR60KCU
+Which devices depend on the switch [0MEDD3J7H16F] for their network connection? | Telefax L61TTU;PC TKA8WX
+What computers are located in room [R 040]? | RZJ2ZL
+I need to know which printers are reachable from the server [0AJGWW]. | Printer IJLS0M
+What network socket does the printer [AL70OY] use? | XL1LCKQ4
+What is the power consumption of the printer [J0OLTO]? | 800
+Up to which resolution does the PC [TKA8WX] support? | 1600x900
+Which links are involved in the connection between PC [4BHWTA] and PC HNPGLH? | PC 4BHWTA -> NetworkSocket KK3GS7U2 -> PatchPanel QU1WYDNK5VXYX5 -> NetworkSocket F402CEQG -> PC HNPGLH
+What display resolution can I use with [K1QEKQ]? | 1600x900
+Which devices lose their connection if the patch panel [H3C2LOTDEYJRFQ] fails? | Telefax U2ILTE;PC LO2CPR;Phone 9UL8OF
+What is the recorded number of rear ports for the network socket [TVSWJ7HC]? | 2
+Can you tell me which phones are connected to the switch [E4SCFAZ1HEUG]? | SINRRR
+Which patch panel is on the other end of the cable from socket [V49Y4YDI]? | P8YDES3LC8MTWJ
+I need a free network socket port in room [R 049]. Which ones have available front ports? | EVBGW9HQ
+Where is the telefax [UJW4LT] located? | R 057
+Which servers can I connect to from PC [6IJRSK]? | Server DJA7GF;Server 5SNR9Q;Server JTKNQ6
+Which PCs communicate via the switch [ZS9AS1E2V4AA]? | ARN5GX
+Which servers are accessible from PC [RSEACL]? | Server 5DMSB9
+I need to find the switch for the PC [5NBWMH]. Which one is it? | ZN5JBQKDHHGI
+In what room can I find the loudspeaker [8AQS45]? | R 148
+What is the network path from PC [HML8ZO] to printer FY7S8V? | PC HML8ZO -> NetworkSocket YPW2DH3N -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> Printer FY7S8V
+At what height is the network socket [BVUDASWF] located? | 50.43 cm
+Are any PCs connected to the switch [X9PRNQEHFC2C]? | PWTMMG;B9FMBJ;XR7X7F
+Which socket is the PC of [Melissa Gonzalez] connected to? | 7I2N6OJ8
+Can you tell me how PC [7MCMGX] and printer ZDI6U9 are connected? | PC 7MCMGX -> NetworkSocket 5N1SC9S8 -> PatchPanel MZT0M42P6V6CKX -> NetworkSocket 588WJENR -> Printer ZDI6U9
+Which patch panels would be affected by a faulty switch [XEGC6CK3QPUE]? | WRAPL6I66SD7N1;ZSDPOO6IOBSGAT;8UG5707VHILLNE;KR4PTAGP5O0H65;MZT0M42P6V6CKX;KU0TPXU1CPE3Y8
+Which PCs have access to server [5DMSB9]? | PC RSEACL
+Can the phone [M5YTM2] be used hands-free? | No
+Which PCs are available in room [R 044]? | Q5JP5R
+What are the supported paper sizes of the [9JGNA9] printer? | Square 5x5
+Can you tell me which devices are connected via the switch [Z2W8H1YEOEZ4]? | Phone ZGQ548;Phone 1BFE5P
+How many and which phones are connected to the PC [C1PO9Q]? | Phone U4DHKZ
+Which outlet is [Michelle Rogers]'s PC connected to? | 7H6SD3DR
+Which network socket is the printer [BIVOPD] connected to? | DYU8DPOE
+What patch panel does the cable from socket [5WSD4TZF] lead to? | CQHSVQGL8BGWZB
+Who has been assigned the printer [4AQV3B]? | Dorothy Smith
+Through which components does the connection from PC [NLH5TP] to printer DFSE2U run? | PC NLH5TP -> NetworkSocket 5IKOPZAA -> Printer DFSE2U
+How big is room [R 098]? | 120.203 m²
+What switch is the PC [F00YHB] wired to? | ZN5JBQKDHHGI
+Is the phone [SNPGYK] equipped with a built-in speaker? | Yes
+What patch panel does the cable from socket [0673Z4IQ] lead to? | 6S0C9NPRZB6KQO
+What computers are located in room [R 075]? | 4BHWTA
+Which PCs use the patch panel [AKJ2VTB5SSE7JB] for their network connectivity? | PC B9FMBJ;PC PWTMMG
+Which monitor resolution is supported by the PC [HML8ZO]? | 1600x900
+Can you tell me which network socket the printer [VCXO5M] is connected to? | TI1OUG8W
+Which links exist between switch [TP5Q7P531ANI] and switch Z9Y98AXQCOH9? | Switch TP5Q7P531ANI -> PatchPanel CQHSVQGL8BGWZB -> Switch Z9Y98AXQCOH9
+Is the phone [55ISYJ] equipped with a built-in speaker? | No
+Who does the phone [WCUD9V] belong to? | Patricia Diaz
+Which switch handles the network connection of the PC [3JV081]? | 8V0ZOFJBX9R3
+Which switch is on the other end of the cable from PC [7MCMGX]? | 3ROVN69DBN21
+Which business unit is [Jonathan Cooper] affiliated with? | Finance
+What are the supported paper sizes of the [GRL8TL] printer? | Square 5x5
+Which devices use the patch panel [OAOZ6GVO8DFM04] for their network connectivity? | Phone 62J2P5;Telefax 05GC74;Camera BDMVE3
+How is switch [UWIDRJK6U4Z9] linked to switch 3PC7LSR60KCU? | Switch UWIDRJK6U4Z9 -> PatchPanel TCPZLIMRUGIL8Z -> Switch 3PC7LSR60KCU
+Can you give me the phone number of [Jessica Gomez]? | (750) 673-2091
+Are any PCs connected to the server [LG168I]? | PC RZJ2ZL
+I need a free network socket port in room [R 224]. Which ones have available front ports? | CWZ5T318
+What PCs are in room [R 121]? | FP5YLZ
+What's the phone number of [James Gonzalez]? | (614) 651-4709
+How much floor space does room [R 101] have? | 20.965 m²
+Where is the camera [74K6SE] situated? | R 026
+Tell me the signal path from PC [HML8ZO] to PC ULHA16. | PC HML8ZO -> NetworkSocket YPW2DH3N -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket RRUBLZ77 -> PC ULHA16
+What are the supported paper sizes of the [20GCQS] printer? | Letter
+Are there any available network sockets ports in room [R 124]? | OWLH6KHU;ETXRKXGF;BIWDMNPM;4QZEQF03
+What is the contact number for [Donald Cooper]? | (815) 534-7284
+What department is [Michelle Scott] assigned to? | Business Development
+Which network outlet is the printer [PO1PK9] plugged into? | ZZ17YLH6
+Can you tell me how many rear ports the network socket [4UDVN0NN] has? | 2
+Which paper sizes can I print with the [Z48Q5Z] printer? | A3
+In which room do I find the loudspeaker [D0D4S4]? | R 214
+Can you tell me which socket [Brian Cook]'s PC is connected to? | 9VHAQO3S
+Is there a signal path from PC [FP5YLZ] to PC UOUNBF? | PC FP5YLZ -> NetworkSocket C0HG0BWN -> PatchPanel 9L89CROHBFFHO5 -> NetworkSocket 7I2N6OJ8 -> PC UOUNBF
+Can you tell me which devices are connected via the patch panel [UV6JJKD9HIWKRD]? | Telefax EDJUAY;Phone 8T67P4;PC HZJTA9;Printer 5R4B7W
+I am looking for employee [Andrew Cox]. Which number do I need to call? | (324) 700-6939
+What are the dimensions of room [R 055]? | 127.836 m²
+I need to find the network socket of [Stephen Collins]'s PC. Which one is it? | J6HOE07Z
+What is the recorded number of rear ports for the network socket [MVDBOSU9]? | 2
+Can you tell me how to reach [Nicholas Sanchez] by phone? | (916) 327-5034
+What is the network socket that the printer [G652R9] is wired to? | 6LBBNS9L
+Which devices are linked to the network through switch [713WMNBH6BRE]? | Loudspeaker Y2S8DF
+Which devices would be affected if I disconnect the patch panel [H6KCZ7OCED5FDD]? | Printer X2X97L;Printer J1YPNP;PC KURBLZ;Phone LZFXAO
+Which devices use the switch [WXBAJYYY9X4S] for their network connectivity? | Phone SNPGYK;Loudspeaker VHM63O
+Which devices are routed through the switch [XLTZEOHH469T]? | Telefax 3YPXKF
+What is the network path from PC [5FV421] to PC RAQGZS? | PC 5FV421 -> NetworkSocket TVSWJ7HC -> PatchPanel QFH5CZBFRC902D -> NetworkSocket 7H6SD3DR -> PC RAQGZS
+What phones are linked to the switch [NG1WT04SGMGQ]? | 50PFLK;TEEVTX
+What switch is the PC [RZJ2ZL] wired to? | W85OQUFQSGET
+Which patch panel is linked to the network socket [YZ4GTWIL]? | RRZJ32U0F5LYP4
+I need to find the switch for network socket [MN65B1YR]. Which one is it? | JVFXB88LVEBO
+How much floor space does room [R 184] have? | 133.439 m²
+What network socket does the printer [60V48L] use? | DYU8DPOE
+What network components lie between PC [ZNBY0S] and PC ULHA16? | PC ZNBY0S -> NetworkSocket I34NVKKB -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket RRUBLZ77 -> PC ULHA16
+Are there free network socket ports in room [R 133]? | 58OYKZMP;2OTMRO73
+I need to know which cameras are connected to the PC [AYA1BI]. | Camera 74K6SE
+What devices are connected through the switch [2RBANUN5GIVY]? | Printer OKLYSU;Phone 6Z1FQN
+Which route does the network traffic take from PC [DAUWEG] to printer FY7S8V? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> Printer FY7S8V
+What sizes of paper can the [6H5HCS] printer process? | A4, B4
+I am looking for employee [Patricia Kelly]. Which number do I need to call? | (354) 415-9461
+What is the recorded weight of the PC [ULHA16]? | 9
+Which paper sizes are listed for the [JEJXZG] printer? | A2
+Does [ZGQ548] have a loudspeaker for hands-free calls? | Yes
+What servers can be accessed through the PC [S910I2]? | Server DWUZRN
+Are there any free front ports on socket [S4ZBOQF7]? | Yes
+Which network socket does the cable from printer [87LGOM] connect to? | F6PSUDQY
+Which servers are reachable from PC [FP5YLZ]? | Server 6E0WGA
+Which PCs are connected to the switch [KMFAN8OANQ45]? | CBA04L
+What PCs can I find in room [R 210]? | 9BG14F;S910I2
+Which devices are connected to the patch panel [P8YDES3LC8MTWJ]? | Phone VKJRL2;Loudspeaker 7VQOC2
+How high up is the network socket [3EXFFHNJ] installed? | 195.31 cm
+What is the recorded power usage of the printer [U9PB8P]? | 618
+Which department does [Joseph Adams] currently work in? | Information Technology
+I need to know which devices run through the network socket [RONZFYO1]. | Phone ZLGRJ4
+Which network port is used by [Jennifer Lopez]'s PC? | HNA1MWS8
+What is the wattage of the printer [OTAO9Z]? | 849
+Which switch is the PC [J8EJX5] patched into? | 6ZZN8PEOJ2GP
+What's the phone number of [Lisa Brown]? | (818) 300-7704
+Which devices would go offline if the patch panel [A8Q38920FG3PTP] stopped working? | Printer MDTB4E
+What devices are patched through the patch panel [59LO8YHSUAGXTI]? | PC 3JV081;Phone AMNZO8;Printer 6IOLUF
+Which paper sizes are listed for the [6WOTE6] printer? | 5x7
+Which links are involved in the connection between PC [ZYN9Z7] and PC Y16C0O? | PC ZYN9Z7 -> NetworkSocket ZVX8LH25 -> PC Y16C0O
+What phones can be accessed through the PC [B9FMBJ]? | Phone MLKKHA
+Which switch does the Ethernet cable from PC [KQHYZH] connect to? | IC73EQPKUU8K
+What is the recorded power usage of the printer [JODYM6]? | 284
+Which business unit is [Kenneth Wilson] affiliated with? | Marketing
+Which patch panels would go offline if the switch [DQ692ODNQEJH] stopped working? | RAZCVFH5PD793H
+Which devices are affected by an outage of patch panel [YG9UYGEOKH5M9B]? | Printer FY7S8V;PC ZNBY0S;PC ULHA16;Loudspeaker WGTN1I;PC C1PO9Q;PC HML8ZO;Loudspeaker 378UBK;Phone U4DHKZ;Printer JEJXZG;PC DAUWEG;Printer 6O9TG2
+What is the recorded weight of the PC [Y16C0O]? | 20
+Are any printers connected to the server [8TLDWZ]? | Printer 9YNMPD;Printer TSLYTU;Printer HPHRWV
+Can you tell me which PCs are connected to the switch [Q5822LF6E3LI]? | Y16C0O;ZYN9Z7
+What PCs are in room [R 150]? | 6IJRSK
+What computers are located in room [R 096]? | S4UPN8
+Is there a free network socket port available in room [R 099]? | 4I70BFXG
+I need to move the PC [K1QEKQ]. What is its weight? | 2
+I need to know the PCs that have a connection to server [68UN0F]. | PC AYA1BI
+What are the dimensions of room [R 053]? | 187.328 m²
+Which network outlet is assigned to the PC of [Mary Bell]? | 8LDO74HB;76MX4U28
+Can you tell me which phones the PC [Y16C0O] is connected to? | Phone 20OWCC
+To which department does employee [Sarah Parker] belong? | Marketing
+How many ports are on the back of the network socket [V3S3FSWU]? | 2
+Which patch panels are patched into the switch [XE7ZUWVJ0CZL]? | CZXCTP7PMAD82U;UV6JJKD9HIWKRD
+What is the floor area of room [R 093]? | 103.447 m²
+How many ports are on the back of the network socket [CVNKR997]? | 2
+What devices are patched through the patch panel [QTTYGE5LNCP7SD]? | PC NLH5TP;Loudspeaker 01HMC5;Printer DFSE2U
+Which patch panels depend on the switch [IJVDC47QM49K]? | KDGCA3YEVBJD2Q;0IABXR5WFS7J1G
+What devices are connected through the switch [2EZHRJWVCL8E]? | Printer 4GD93C;Phone 0SMYVM;Printer JYL9GP;Loudspeaker W5UO1L;Telefax DASQN7;Printer 6WOTE6
+Is there a signal path from PC [8NMOPG] to printer K5PO20? | PC 8NMOPG -> NetworkSocket GJ9012EK -> Printer K5PO20
+What is the weight of the PC [3JV081]? | 14
+What PCs can I find in room [R 133]? | FIF0EJ
+Can I plug a cable into the front of network socket [8JEW57VG]? | No
+Which front ports of the network socket [94PKFQ6R] are not in use? | Yes
+Which devices would be affected if the patch panel [RAZCVFH5PD793H] were disconnected? | PC VQWEHF;Phone PYRPKC
+What is the phone number of [Stephen Collins]? | (458) 576-7419
+Is the phone [50PFLK] equipped with a built-in speaker? | No
+What servers does the PC [7MCMGX] have access to? | Server QUGOE8
+What size is specified for the room [R 067]? | 182.283 m²
+Can you tell me which devices are connected via the patch panel [OXFRW8CMZFIAVE]? | Telefax 5LRF90;Printer BWT6FZ;Telefax BK4WT3;PC IBS18Z;Loudspeaker E5KVFQ;PC Z55NYX
+What is the total number of rear ports on the network socket [CW5NI5OL]? | 2
+Which network path connects PC [ZNBY0S] to PC HML8ZO? | PC ZNBY0S -> NetworkSocket I34NVKKB -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> PC HML8ZO
+Which switch does the connection from PC [S4UPN8] go through? | LCPD4E3SKSGK
+Where exactly is the printer [J28GJW] placed? | R 213
+Which devices are affected by an outage of patch panel [GAV3ZKAWZ8VLI6]? | Telefax 3YPXKF
+What is the recorded weight of the PC [XVPSE7]? | 3
+What connection links PC [DAUWEG] to PC ULHA16? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket RRUBLZ77 -> PC ULHA16
+Which outlet is [Stephen Torres]'s PC connected to? | 779NYFFI;39LIEC4O
+Which paper dimensions does the [32Q1XH] printer support? | A6
+Does [C6K5F4] support hands-free calling? | Yes
+I need to renovate room [R 163]. What is its floor area? | 145.3 m²
+Which devices use the switch [E4SCFAZ1HEUG] for their network connectivity? | Printer HVMHS0;Telefax IB85E5;PC VT9I2N;Loudspeaker DPBE62;Printer 7ZG36E;Printer 5RBM3F;Loudspeaker 46R8YN;Loudspeaker WNQ0KL;Printer 1J15UP;Loudspeaker 5F4NGC;Phone SINRRR
+How many and which PCs are located in room [R 144]? | DNYV62
+Which phones are connected to the switch [Z9Y98AXQCOH9]? | ME5AGO
+What department is [Dorothy Walker] assigned to? | Information Technology
+Where can I print [5x7]? | R 186;R 199;R 163;R 030;R 063
+Which devices use the network socket [2HP2GZH4] for their network connectivity? | Printer HVMHS0;Printer 1J15UP
+What is the recorded weight of the PC [S910I2]? | 18
+Which network switch does socket [DLVE35AQ] connect to? | 9W9EE6P4CJGX;OQ3H1ABDKKQS
+I need a free front port on socket [XZW4HSGD]. Are any available? | No
+Can the phone [ZBL3ZO] be used hands-free? | Yes
+Which network outlet is the printer [6WOTE6] plugged into? | ZYA39228
+I need to know which devices run through the network socket [7YVNSXCW]. | Telefax U2ILTE
+What is the connection between PC [Q5JP5R] and PC W7H847? | PC Q5JP5R -> NetworkSocket ZZ17YLH6 -> PatchPanel ZSDPOO6IOBSGAT -> NetworkSocket 73F6VHKW -> PC W7H847
+Which patch panels lose their connection if the switch [5P1IAW8FKOQ2] fails? | XVB7TV8F2YE0FJ
+Through which switch does the network socket [ONQY46K3] operate? | ZN5JBQKDHHGI
+Who is listed as the user of the loudspeaker [S2QIH2]? | Christopher Cook
+How much energy does the printer [32Q1XH] consume? | 1524
+How much does the PC [HML8ZO] weigh? | 8
+Which printers have a connection to the server [68UN0F]? | Printer Q0OJKT
+How much does [RZJ2ZL] weigh? | 15
+What is the network socket that the printer [TSLYTU] is wired to? | 0R2E7TW2
+What is the maximum resolution of [5NBWMH]? | 1920x1080
+How energy-intensive is the printer [OKLYSU]? | 486
+Which department does [Donald Torres] belong to? | Customer Support
+In which room do I find the printer [25Y1U7]? | R 149
+Can I make hands-free calls with the phone [BSCM4D]? | No
+Which PCs have a connection to server [5SNR9Q]? | PC 6IJRSK
+Are there any available network sockets ports in room [R 046]? | W670W0Z9;CW5NI5OL
+Which socket is the PC of [Richard Turner] connected to? | OOAN9K0B
+In which room is the camera [KJKOXV] located? | R 059
+Which devices would be affected if I disconnect the patch panel [5J4ZP7HTRXW8FT]? | Telefax L61TTU;PC TKA8WX
+In which department can I find [Michael Baker]? | Product Management
+Can I make hands-free calls with the phone [06VBTZ]? | No
+Which devices are patched through the patch panel [K0BGVXE3F6HEYH]? | PC 2A8KVN;Printer 25Y1U7;PC AV6LLY;Loudspeaker BUX85V;Camera BE2GZT;Phone ME5AGO
+Which employee does the camera [WJHQKH] belong to? | Amanda Mitchell
+Can you tell me who the phone [ME5AGO] is assigned to? | Jonathan Flores
+Who has been assigned the pc [PCTSLU]? | Shirley Cooper
+Which devices have their network connection running through the patch panel [7V8CQCSMMBP3FX]? | Printer 1MXU2Z;PC UCFEAF;Camera GDWTLH;Loudspeaker RX5JGA;Loudspeaker 1KPPVF
+I need a free network socket port in room [R 056]. Which ones have available front ports? | G9SEDGFS
+Which patch panels lose their connection if the switch [17LEHBWGO2OL] fails? | ILX9K3GSBGPFBQ;WS7IZSOW3RYA1Z
+What paper sizes does the [VTI47G] printer support? | 4x6
+How do I contact [Cynthia Nguyen] by phone? | (945) 531-4867
+Which patch panel receives the connection from network socket [R6JSRYHS]? | 5DGHO8YQMRQ88A
+I need to know which devices are connected to the patch panel [AKJ2VTB5SSE7JB]. | Printer 1NVH4C;Loudspeaker CDE98N;Phone 7UQ8L1;Phone VOANRZ;Telefax SPE7H1;PC PWTMMG;Loudspeaker JN93EF;Phone MLKKHA;PC B9FMBJ;Camera JCOI9X
+Can you tell me who the pc [XADD8H] is assigned to? | Dorothy Carter
+Which network path connects PC [YUPN5A] to printer 3O1AS6? | PC YUPN5A -> NetworkSocket J542XVEU -> Printer 3O1AS6
+Which PCs can I reach from the switch [6ZZN8PEOJ2GP]? | 0SBUFC;M85ZIH;J8EJX5
+Which devices are routed through the network socket [DUCSJV2H]? | Camera 0XNUFM
+To which switch is the PC [Y9SLOO] connected? | F57K894KNL8T
+Which devices depend on the switch [ATDYMNEQ8T7M] for their network connection? | Printer 1H3FE3;Phone 9RH6J2;PC 0JUZLA;Loudspeaker 7VMUI2;Phone OBJVER;Loudspeaker 56H8C6;Phone QOVYNH;PC 6DD4LM;Telefax XPH5JW;Loudspeaker ZTXKWU
+Which room contains the printer [OLLZ23]? | R 101
+What is the maximum resolution for the monitor I'm connecting to the PC [2A8KVN]? | 1920x1080
+Which front ports of the network socket [NVGSO8YU] are not in use? | No
+Which devices lose their connection if the switch [K53XCPAKN5ZT] fails? | Telefax IGLSBQ;Printer 87LGOM;Telefax XY5PKQ;Loudspeaker IU1E5O;Printer 6CI3O0;Phone RV5FB8;Telefax DMMCM6;Loudspeaker D0D4S4;PC TRP65Y;Loudspeaker N2084L;Phone 9Y8EC9
+I am looking for employee [Michael Baker]. Which number do I need to call? | (780) 701-2312
+How many back-side ports does the network socket [I7GMB4KX] offer? | 2
+I need to find the switch for network socket [948BDW73]. Which one is it? | XEGC6CK3QPUE;3ROVN69DBN21
+Is there a built-in speaker on the phone [SINRRR]? | Yes
+Which devices communicate via the patch panel [7540M71VIXSEXE]? | Printer 7ZG36E;Printer 1J15UP;Camera 0DJBH9;Printer HVMHS0
+I need to know which phones are connected to the switch [R6MDW6BKM5MK]. | DK6A65
+What patch panel does the cable from socket [SJX7MND9] lead to? | FYNQO6KPCBRILQ
+Which servers are reachable from PC [KURBLZ]? | Server Y18F47
+Who does the camera [5FK895] belong to? | Stephanie Peterson
+What is the recorded height of the network socket [I7ZY3D13]? | 153.59 cm
+Who uses the pc [FIF0EJ]? | Helen Torres
+Which cameras are accessible from the PC [7UVCRD]? | Camera IS2R88
+Which patch panels would be affected by a faulty switch [9BKKPZ6D05P7]? | H4VQHNQGKJVRI0;XSLKLB7OCPJT1A
+Which employee does the phone [JAYD4M] belong to? | Kevin Morris
+Which resolution does the PC [FP5YLZ] support? | 2560x1440
+Which patch panels are on the other end of the switch [DOYQT6DVKERU]? | SDN66GHZ1H3J5F;NOTQZRIQBEHKL1;L9SWN26UN4CL34
+What is the mass of the PC [4BHWTA]? | 20
+What is the maximum resolution of [W7H847]? | 2560x1440
+Which switch does the connection from network socket [2OTMRO73] lead to? | 9BKKPZ6D05P7
+What height is the network socket [ONQY46K3] installed at? | 129.58 cm
+I need to trace the connection from PC [VT9I2N] to printer 5RBM3F. What is the path? | PC VT9I2N -> NetworkSocket OOAN9K0B -> Printer 5RBM3F
+Who is the printer [J28GJW] assigned to? | Steven Cook
+What are the supported paper sizes of the [OLLZ23] printer? | A3, A4, B3
+What number of rear ports is specified for the network socket [NAIUJRLH]? | 2
+Which network switch does socket [J3VDEDVW] connect to? | E992W5SNRRJ7
+How much does the PC [040ACO] weigh? | 7
+Is there a built-in speaker on the phone [07AJI1]? | Yes
+Which devices would be affected if I disconnect the switch [3ROVN69DBN21]? | PC 7MCMGX;Loudspeaker KEZWEW;Printer HPHRWV;Loudspeaker ZLZVF4;Printer TSLYTU;PC 2M7QPW;Printer PO1PK9;Loudspeaker S0WAUY;Printer ZDI6U9;Printer SFB690;PC Q5JP5R;Telefax 46CDJ5;Phone T79F1D;PC W7H847;Printer 9YNMPD
+How heavy is [XDDGY3]? | 10
+Which patch panels would go offline if the switch [E992W5SNRRJ7] stopped working? | QY2CSRT4IVT844;4WAMGN49XSSA06
+Which devices would go offline if the switch [E6725C7MN3XW] stopped working? | Loudspeaker 8AQS45;PC UOUNBF;Phone L8UB7O;Telefax Y2LG05;PC FP5YLZ;Loudspeaker 4U341U;Loudspeaker WHP0CU
+Is a speakerphone function available on the [9UL8OF]? | Yes
+What display resolution can I use with [AYA1BI]? | 1366x768
+Which switch can I access via the socket [O3K3I63E]? | XNBM28FEY57Y
+Which devices are routed through the patch panel [5J4ZP7HTRXW8FT]? | Telefax L61TTU;PC TKA8WX
+Which patch panel does network socket [ZOOOLNZB] connect to? | 901VBMU3KHV214
+Which room houses the loudspeaker [T4FO8I]? | R 178
+Does the [9Y8EC9] support a built-in loudspeaker? | No
+I need to trace the connection from PC [XVPSE7] to printer 3K8W5B. What is the path? | PC XVPSE7 -> NetworkSocket ZN9EWN0P -> Printer 3K8W5B
+Can you tell me which PCs are in room [R 161]? | CBA04L
+Are there available front ports on the network socket [JYSBNKYV]? | Yes
+What servers can be accessed through the PC [UKIW1K]? | Server UMLOSC
+How much wattage does the printer [AL70OY] require? | 863
+Which staff member is the camera [2PG8Y2] associated with? | Kimberly Clark
+What connection links PC [RAQGZS] to printer 1BNA3A? | PC RAQGZS -> NetworkSocket 7H6SD3DR -> PatchPanel QFH5CZBFRC902D -> NetworkSocket TVSWJ7HC -> Printer 1BNA3A
+I need to find the switch for network socket [PJFBE0LO]. Which one is it? | UWIDRJK6U4Z9
+What is the resolution limit of the PC [6IJRSK]? | 1366x768
+Which person is the printer [IJLS0M] registered to? | Andrew Johnson
+Can you tell me which devices are connected to the patch panel [G58A75FXB5CZ0W]? | Loudspeaker S2QIH2;PC F00YHB;Telefax MZJAMP;PC 5NBWMH
+Which department is [Helen Torres] a member of? | Compliance
+Does the [0Z5O0K] phone have a speakerphone? | Yes
+Which devices are routed through the patch panel [XHYOZXKP7QRFWC]? | Printer ND16V5;Phone IUY4ZH;PC 1SDK60;Phone 0O640D;Phone ZLGRJ4
+Which PCs have a network connection to the server [OPVUA5]? | PC AYA1BI
+Which phones are connected to the switch [2RBANUN5GIVY]? | 6Z1FQN
+Which outlet is [Timothy Robinson]'s PC connected to? | RRUBLZ77;F402CEQG
+What is the connection between PC [AV6LLY] and printer 25Y1U7? | PC AV6LLY -> NetworkSocket SSF8RWDD -> Printer 25Y1U7
+How high above the floor is the network socket [I7GMB4KX]? | 140.2 cm
+How much electrical power does the printer [BBFB35] draw? | 1513
+Which network socket does the cable from printer [BBFB35] connect to? | CQ3BK3CZ
+Does the [5U7NQZ] support a built-in loudspeaker? | No
+What is the department of [Margaret Morris]? | Legal
+Which switch is linked to the network socket [WF7JTBSL]? | NG1WT04SGMGQ
+To which switch is the network socket [X8MMW6TU] patched? | Z9Y98AXQCOH9;TP5Q7P531ANI
+What paper sizes can the [00MIAL] printer handle? | B5
+Which switch is on the other end of the cable from PC [AYA1BI]? | AW33353K69GI
+Which phone number is listed for [Amanda Walker]? | (981) 961-3479
+Can you tell me which patch panel the network socket [A66BZXDC] is connected to? | 901VBMU3KHV214
+Which devices use the network socket [GWX3K0IW] for their network connectivity? | Camera JLRPBJ;Loudspeaker 46R8YN
+Which printers are connected to the server [ORSN4R]? | Printer IJLS0M
+How can I reach [Jennifer Cox]? | (325) 203-9082
+Which devices have their network connection running through the patch panel [QFH5CZBFRC902D]? | Printer 1BNA3A;Camera ALEBIP;PC RAQGZS;Phone C6K5F4;Loudspeaker XLN7DX;PC 5FV421;PC K1QEKQ
+What phones are linked to the switch [FNYCTN4CWY83]? | 9Y8EC9
+Which servers are associated with the PC [69ZHLP]? | Server DWUZRN
+How many back-side ports does the network socket [ATVYPJCK] offer? | 2
+Which devices are affected by an outage of patch panel [XVB7TV8F2YE0FJ]? | Loudspeaker T9AVLB;Phone DHMMZ4;Printer 05RI12
+I need to know which devices run through the network socket [7COKF01U]. | Loudspeaker WHP0CU
+Which phones does the PC [VQWEHF] have access to? | Phone PYRPKC
+Can you tell me which patch panel the network socket [UAJPCU4H] is connected to? | R8ZCUXZQ8GKC8C
+What network socket does the printer [5R4B7W] use? | X65B4PW8
+Which devices would go offline if the switch [6ZZN8PEOJ2GP] stopped working? | Loudspeaker INPJGF;PC M85ZIH;Printer N15TTP;PC 0SBUFC;Loudspeaker A3F2BV;PC J8EJX5
+What's the power consumption of the printer [Q0OJKT]? | 703
+I want to transport the PC [FP5YLZ]. How much does it weigh? | 15
+Which patch panels use the switch [K53XCPAKN5ZT] for their network connectivity? | 6RI6QA7D35BC8R;1V64JQ1E1HZ4OK
+Which patch panel is linked to the network socket [XEW9S40D]? | KR4PTAGP5O0H65
+What devices are connected through the switch [NQ4RXC8ZN36B]? | Phone 1ITP80
+I need to trace the connection from PC [9BG14F] to PC 69ZHLP. What is the path? | PC 9BG14F -> NetworkSocket J6HOE07Z -> PatchPanel 7QDPO540XOIBE7 -> NetworkSocket DLVE35AQ -> PC 69ZHLP
+I need a free network socket port in room [R 074]. Which ones have available front ports? | NIE6MG5I;8WKPVMY7;NZ3HKTRN
+Is there a speakerphone feature on the [MLKKHA]? | No
+Which patch panel is the network socket [JO3ODVXQ] connected to? | VDG2KFA6P59BS6
+What devices are patched through the patch panel [QU8ZLF8FQN02IN]? | Phone JAYD4M;Phone QNLF0W;PC 1WY99Z
+What network components lie between PC [F00YHB] and PC 5NBWMH? | PC F00YHB -> NetworkSocket D60T68XV -> PatchPanel G58A75FXB5CZ0W -> NetworkSocket 2OIXA4NC -> PC 5NBWMH
+What resolution can the PC [XADD8H] handle? | 1920x1080
+What computers are located in room [R 237]? | QIP3XZ
+Which phones can I reach from the switch [XNBM28FEY57Y]? | 62J2P5;MXMLNS
+I need to know which printers are reachable from the server [33MBYC]. | Printer PUN9WR
+How energy-intensive is the printer [DDQ8EL]? | 1239
+Through which components does the connection from PC [2M7QPW] to printer HPHRWV run? | PC 2M7QPW -> NetworkSocket 8JEW57VG -> PatchPanel WRAPL6I66SD7N1 -> NetworkSocket 0R2E7TW2 -> Printer HPHRWV
+Is there a free front port available on the socket [IEM997UY]? | Yes
+What network paths are available between switch [3PC7LSR60KCU] and switch 74XT2VSGIMH7? | Switch 3PC7LSR60KCU -> PatchPanel W05UCPBG3L489X -> Switch 74XT2VSGIMH7
+What height is the network socket [IEM997UY] installed at? | 185.7 cm
+How does the signal travel from PC [C1PO9Q] to printer FY7S8V? | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> Printer FY7S8V
+How high up is the network socket [RRUBLZ77] installed? | 155.44 cm
+What height is the network socket [RONZFYO1] installed at? | 143.15 cm
+Does the socket [OKOO75S7] still have open front ports? | No
+Can you tell me who the pc [TBTV0Q] is assigned to? | Brenda Martin
+Which phones does the switch [W85OQUFQSGET] serve? | TOS5HN
+How is switch [CALZI99UPKNF] linked to switch AO32JGMFGFM4? | Switch CALZI99UPKNF -> PatchPanel 6AIPU14FDXL3GT -> Switch AO32JGMFGFM4
+Which socket provides the network connection for [Edward Diaz]'s PC? | ZZ17YLH6
+How many rear ports does the socket [D6319761] have? | 2
+I need to find the network socket of the printer [K00U0V]. Which one is it? | PJFBE0LO
+Which PCs communicate via the switch [E4SCFAZ1HEUG]? | VT9I2N
+Which patch panel is linked to the network socket [DJWUYO8H]? | OXFRW8CMZFIAVE
+What size is specified for the room [R 078]? | 130.433 m²
+What formats of paper does the [05RI12] printer accept? | B5
+How do I contact [Christopher Cook] by phone? | (536) 422-4609
+Which network path connects PC [C1PO9Q] to printer JEJXZG? | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer JEJXZG
+What connection links PC [K1QEKQ] to printer 1BNA3A? | PC K1QEKQ -> NetworkSocket TVSWJ7HC -> Printer 1BNA3A
+I need to move the PC [UKIW1K]. What is its weight? | 5
+Which devices are linked to the network through patch panel [P8YDES3LC8MTWJ]? | Phone VKJRL2;Loudspeaker 7VQOC2
+I need to know which devices run through the patch panel [5DGHO8YQMRQ88A]. | Loudspeaker W2W0SW;Loudspeaker CW6PD4;Printer G652R9;Loudspeaker 4NRFU3;Loudspeaker 1MQXL5
+Which network sockets in room [R 221] can I use? | AXLNKSLU
+Is there a free front port available on the socket [YIWCLJO3]? | Yes
+At which height can I find the network socket [8131LG65]? | 104.12 cm
+Which devices communicate via the patch panel [RAHO4ZA81SA5RS]? | Telefax T3ZMCN;PC KQHYZH;Telefax ASQJNI
+Which employee is responsible for the printer [PO1PK9]? | John Ward
+Which socket is the PC of [Sarah Robinson] connected to? | 430D7TCK
+I want to transport the PC [5K5TFD]. How much does it weigh? | 8
+What cameras are linked to the PC [UKIW1K]? | Camera 2PG8Y2
+Which PCs are available in room [R 193]? | 69ZHLP
+Which devices are affected by an outage of the network socket [UHNW5JDW]? | Printer UU093S
+Can you tell me which PCs are in room [R 107]? | DAUWEG;C1PO9Q
+Which socket provides the network connection for the printer [UX5NFQ]? | 7MSW9KCL
+How high on the wall is the network socket [ZQYK9270] located? | 193.59 cm
+What patch panel does the cable from socket [CMIE2DOH] lead to? | RAZCVFH5PD793H
+Which cameras does the PC [Z55NYX] have access to? | Camera 0H279S
+What is the recorded floor space for room [R 047]? | 125.622 m²
+How many cables can I connect to the rear of network socket [7XU90H8S] in total? | 2
+Which room contains the camera [O1J34L]? | R 204
+I need to find the switch for network socket [ISYDNEU2]. Which one is it? | Z9Y98AXQCOH9
+What's the phone number of [Dorothy Smith]? | (747) 975-1243
+Which printers can the server [ZKXN6W] communicate with? | Printer 2CLCR6
+Where is it possible to print in [A4] format? | R 096;R 139;R 091;R 036;R 181;R 220;R 143;R 009;R 198
+Which network socket is the printer [DN5BQY] connected to? | 8Y9ECXE1
+Which patch panel does the connection from socket [M8273H6Z] go through? | UV6JJKD9HIWKRD
+What network components lie between PC [ADNKAF] and printer Y7I54P? | PC ADNKAF -> NetworkSocket PKWMBE7M -> PatchPanel 7GURC3SC6SMTQC -> NetworkSocket 779NYFFI -> Printer Y7I54P
+Which switch receives the connection from network socket [0673Z4IQ]? | E4SCFAZ1HEUG
+How many back-side ports does the network socket [Y2OIVULV] offer? | 2
+I need to find the patch panel for network socket [CW5NI5OL]. Which one is it? | M0DBOP7SSBL3EJ
+Which switch is the PC [W7H847] connected to? | XEGC6CK3QPUE;3ROVN69DBN21
+Does the phone [DK6A65] have a built-in speaker? | Yes
+Which patch panels would go offline if the switch [8V0ZOFJBX9R3] stopped working? | 59LO8YHSUAGXTI;BQOCBYD0B12YMW
+What is the size of room [R 147]? | 199.576 m²
+How many watts does the printer [ND16V5] consume? | 1035
+Is there a speakerphone feature on the [OCYEA0]? | Yes
+At what elevation is the network socket [OB1H7V8L] positioned? | 14.86 cm
+The room [R 197] needs new carpeting. How many square meters of carpet do I need to order? | 147.583 m²
+Who uses the loudspeaker [A3F2BV]? | Shirley Cooper
+In which room has the pc [040ACO] been installed? | R 011
+What patch panels are linked to the switch [9NTTRH80JT38]? | BXG7WNKMKVH5EN;H6KCZ7OCED5FDD;VHEJK6Z6OFPQMT
+Does the [6ECIDI] phone have a speakerphone? | Yes
+How many and which phones are connected to the PC [9BG14F]? | Phone 7TH6VF
+Which devices are affected by an outage of the network socket [KK3GS7U2]? | PC 4BHWTA
+What computers are located in room [R 234]? | XR7X7F
+Which PCs use the patch panel [7GURC3SC6SMTQC] for their network connectivity? | PC ARLALB;PC ADNKAF
+Which network outlet is the printer [PKTXF7] plugged into? | DRUYU420
+Are there any free front ports on socket [YUQCMK4T]? | Yes
+What screen resolution does [XR7X7F] support? | 1600x900
+How much floor space does room [R 247] have? | 49.425 m²
+What network socket does the PC of [Kevin Morris] use? | JTYJL5MZ;D2P7R5Z6
+What phones are linked to the switch [AW33353K69GI]? | 16BP1Q
+What is the rear port count of the network socket [DNR6R4GR]? | 2
+Which devices would be affected if I disconnect the patch panel [MZT0M42P6V6CKX]? | Loudspeaker ZLZVF4;PC 7MCMGX;Printer ZDI6U9
+What's the organizational unit of employee [Jennifer Rogers]? | Engineering
+Which devices are routed through the switch [17LEHBWGO2OL]? | PC XVPSE7;Printer 3K8W5B;Loudspeaker 0OU7RQ
+Which patch panel receives the connection from network socket [Z3JUOPM7]? | M0DBOP7SSBL3EJ
+Can you tell me which phones the PC [0JUZLA] is connected to? | Phone QOVYNH
+Can you tell me which devices are connected via the switch [AO32JGMFGFM4]? | Telefax V7JJ63;Loudspeaker HXY4DJ;Printer 2GPYSO
+What is the network socket that [Kevin Hernandez]'s PC is patched into? | F402CEQG
+Which switch receives the connection from network socket [F6PSUDQY]? | K53XCPAKN5ZT
+Are any phones connected to the switch [UKLTV2ZS5I8J]? | 28F2Z4
+Which PCs does room [R 070] have? | YUPN5A
+Are any phones connected to the switch [Y13WZDW5WEGS]? | 07AJI1;5U7NQZ
+Which patch panel handles the connection of network socket [QEPSQ8Q0]? | 5KQJSRVSH62LMS
+Are there free network socket ports in room [R 248]? | 6ZTADEYI
+What is the network path from PC [W7H847] to PC Q5JP5R? | PC W7H847 -> NetworkSocket 73F6VHKW -> PatchPanel ZSDPOO6IOBSGAT -> NetworkSocket ZZ17YLH6 -> PC Q5JP5R
+Which devices would be affected if I unplug the network socket [RZJM1C5P]? | Loudspeaker 8AQS45
+Which servers are associated with the PC [9BG14F]? | Server DWUZRN
+Can you tell me how to reach [Helen Davis] by phone? | (313) 414-4041
+Where are the [Square 5x5] printers? | R 157;R 169;R 100;R 245;R 131
+Which devices depend on the switch [LCPD4E3SKSGK] for their network connection? | Loudspeaker PYD5MV;Loudspeaker Z6XBTJ;Telefax O24JZD;Phone Q83RA5;Telefax 34UKMO;Loudspeaker YZFRDK;Telefax JW32LO;Telefax K2GJC2;PC RSEACL;Loudspeaker ISRXKD;Telefax 9LJOAF;Loudspeaker T4QFOW;PC S4UPN8;Telefax WKSV1A
+Which switch is on the other end of the cable from PC [CBA04L]? | KMFAN8OANQ45
+Which socket does the connection from the printer [N15TTP] go through? | 76MX4U28
+Does the socket [4QZEQF03] still have open front ports? | Yes
+Can you tell me the power consumption of the printer [PUN9WR]? | 603
+Which servers are linked to the PC [UOUNBF]? | Server 6E0WGA
+How is switch [FNYCTN4CWY83] linked to switch K53XCPAKN5ZT? | Switch FNYCTN4CWY83 -> PatchPanel 6RI6QA7D35BC8R -> Switch K53XCPAKN5ZT
+I am in room [R 125]. Which PCs are located here? | B9FMBJ
+What's the weight of [AV6LLY]? | 5
+At what height is the network socket [6PCDOR5F] mounted? | 148.33 cm
+Which computers can I find in room [R 152]? | KQHYZH
+Which devices are linked to the network through socket [ABQC6BXK]? | Phone 28F2Z4
+Which uplinks connect switch [OQ3H1ABDKKQS] to switch 9W9EE6P4CJGX? | Switch OQ3H1ABDKKQS -> PatchPanel 7QDPO540XOIBE7 -> Switch 9W9EE6P4CJGX
+What patch panel does the cable from socket [8WKPVMY7] lead to? | SEMW262KYCO32E
+Which PCs are available in room [R 103]? | UOUNBF
+Which network sockets in room [R 036] have free ports? | YH5YRIJ2
+How many and which PCs are connected to the switch [F57K894KNL8T]? | Y9SLOO
+Does the phone [8T67P4] have a built-in speaker? | No
+Which devices would be affected if I unplug the network socket [LC2SSCUZ]? | Camera 7YP2QV;PC VMRINS
+I need a free network socket port in room [R 014]. Which ones have available front ports? | 2U7EJ1NP
+How large is room [R 227]? | 142.874 m²
+I am interested in the total number of rear ports of network socket [I006GQJG]. | 2
+Does the network socket [Y0H9MVF7] have any free front ports? | No
+Which switch can I access via the socket [FX0EWRSO]? | XEGC6CK3QPUE;3ROVN69DBN21
+Where do I go to print [Legal]? | R 163;R 128;R 009;R 135;R 210;R 146;R 156
+How high up is the network socket [R6JSRYHS] installed? | 171.2 cm
+Which devices would be affected if I disconnect the patch panel [A5BL1GK6JYM1WA]? | Printer 4AQV3B;Telefax N4RDDS;Loudspeaker 05S8N9;Telefax F7U5RD
+In what room can I find the telefax [LDQMSV]? | R 235
+I am in room [R 218]. Which PCs are located here? | F00YHB
+What computers are connected to the switch [1FX6J5EXKRQG]? | IBS18Z;Z55NYX
+Which front ports of the network socket [5SRX34FT] are not in use? | Yes
+What division does [Robert Gomez] work in? | Operations
+Which organizational unit is [Amy Martinez] part of? | Finance
+Can you tell me the weight of the PC [SE87MH]? | 3
+What is the network path from switch [OQ3H1ABDKKQS] to switch 1FZC2M0PX9KL? | Switch OQ3H1ABDKKQS -> PatchPanel 7QDPO540XOIBE7 -> Switch 9W9EE6P4CJGX -> PatchPanel XHYOZXKP7QRFWC -> Switch 1FZC2M0PX9KL
+Can you tell me which PCs are linked to the server [QUGOE8]? | PC 7MCMGX
+Which patch panel receives the connection from network socket [2OTMRO73]? | H4VQHNQGKJVRI0
+What network socket does the PC of [Thomas Martin] use? | DNR6R4GR
+Which phones can I reach from PC [HZJTA9]? | Phone 8T67P4
+Which network switch does socket [NAA0BY1K] connect to? | 6ZZN8PEOJ2GP
+What's the phone number of [Mary Bell]? | (208) 924-3387
+What is the maximum resolution of [PQ6ZAZ]? | 1600x900
+Can you tell me the installation height of the network socket [2HP2GZH4]? | 15.79 cm
+Which paper formats does the [5TCQ5M] printer support? | A4
+I need to know the number of rear ports on the network socket [XL1LCKQ4]. | 2
+Can you tell me the weight of the PC [IBS18Z]? | 10
+What is the maximum display resolution of the PC [ZNBY0S]? | 1600x900
+Can I activate a hands-free mode on the phone [30AK25]? | No
+What is the resolution limit of the PC [Y16C0O]? | 1366x768
+Which switch is the PC [HNPGLH] patched into? | ZN5JBQKDHHGI
+What network components lie between PC [ARLALB] and printer Y7I54P? | PC ARLALB -> NetworkSocket 779NYFFI -> Printer Y7I54P
+What network socket does the PC of [Daniel Ramirez] use? | OB1H7V8L
+Can you tell me how PC [ZNBY0S] and PC DAUWEG are connected? | PC ZNBY0S -> NetworkSocket I34NVKKB -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket 1Z605TI1 -> PC DAUWEG
+Can you tell me the power consumption of the printer [6O9TG2]? | 452
+What is the highest screen resolution I can use with the PC [LO2CPR]? | 1280x720
+How high can the resolution go on the PC [Q5JP5R]? | 1920x1080
+Which printers are accessible from the server [A22NTI]? | Printer IJLS0M
+Through which switch does the network socket [VSTCNNYR] operate? | NG1WT04SGMGQ
+Can you tell me which devices are connected via the switch [R6MDW6BKM5MK]? | Phone DK6A65;Printer PZ09M9;Printer WQSVZG;Telefax AD1WOG
+Can you tell me the power consumption of the printer [2CLCR6]? | 582
+I need to find the switch for network socket [KKC4DS6E]. Which one is it? | FT08GNMGFUT7
+How many and which servers can the PC [LO2CPR] reach? | Server JLD1N9
+What is the highest resolution supported by [B9FMBJ]? | 1920x1080
+Which devices use the network socket [WP8JRH0J] for their network connectivity? | PC KURBLZ
+Which devices would go offline if the patch panel [7V8CQCSMMBP3FX] stopped working? | Loudspeaker 1KPPVF;Loudspeaker RX5JGA;PC UCFEAF;Printer 1MXU2Z
+Does the socket [5OELFLDC] have unoccupied front ports? | Yes
+Can you give me the phone number of [Shirley Cooper]? | (702) 490-6867
+Which patch panels are on the other end of the switch [1FZC2M0PX9KL]? | XHYOZXKP7QRFWC;7QDPO540XOIBE7
+What PCs are in room [R 191]? | K45K2Y
+Is there a speakerphone feature on the [QNLF0W]? | No
+What is the recorded weight of the PC [CBA04L]? | 13
+Which network outlet is assigned to the PC of [Ronald Cox]? | 8YA0B9K6
+Can you tell me which devices are connected via the patch panel [W05UCPBG3L489X]? | Printer F1RMN7;Loudspeaker BGVQMG
+I need to know which devices run through the network socket [1J43Z1EA]. | Printer U9PB8P
+Can you tell me which PCs are in room [R 143]? | Y9SLOO
+Which patch panels are connected to the switch [X9PRNQEHFC2C]? | F51R5182ZL9JY6;KUASAO2QBHQ16M;7PO0SNOWG0T5IV;9Z8I0ANJ6W98SQ;AKJ2VTB5SSE7JB
+What devices are connected through the switch [VN13CKH57WY8]? | Printer XL8XPQ;Loudspeaker FITSRO;PC 94GGAT
+Which phones does the switch [XE7ZUWVJ0CZL] have connected to it? | 8T67P4
+Who is the pc [J8EJX5] assigned to? | Stephen Torres
+Which switch does the connection from PC [TRP65Y] go through? | K53XCPAKN5ZT
+Which devices would go offline if the patch panel [DYNGCVDIOOE3PN] stopped working? | Telefax 51YBSG
+Which network sockets are still available in room [R 063]? | VEC1XZ7D
+Through which connections are switch [IEM2QDZUSP0S] and switch 9W9EE6P4CJGX linked? | Switch IEM2QDZUSP0S -> PatchPanel 7GURC3SC6SMTQC -> Switch OQ3H1ABDKKQS -> PatchPanel 7QDPO540XOIBE7 -> Switch 9W9EE6P4CJGX
+Which devices are routed through the patch panel [JO5JL20XHAN6L4]? | Printer PUN9WR;Loudspeaker YVWB6K
+Can you tell me if there are free front ports on the network socket [KK3GS7U2]? | Yes
+Can you tell me which printers I can use when I'm on the server [0UYU41]? | Printer XL8XPQ
+What paper sizes is the [PUN9WR] printer compatible with? | 4x6
+Which devices would be affected if I disconnect the patch panel [FYNQO6KPCBRILQ]? | Printer 3GH1TQ;Loudspeaker I65WEM;Telefax B2BOTU
+What is the connection between PC [1SDK60] and printer ND16V5? | PC 1SDK60 -> NetworkSocket U38SOWEC -> Printer ND16V5
+Which paper sizes are listed for the [V4QFTP] printer? | A3, A4, B3
+I want to transport the PC [M85ZIH]. How much does it weigh? | 7
+What is the power consumption of the printer [5R4B7W]? | 139
+Which switch does the connection from network socket [8CVC5ZVX] lead to? | F57K894KNL8T
+How much electricity does printer [25Y1U7] use? | 122
+What cameras can be accessed through the PC [VMRINS]? | Camera 7YP2QV
+Can you tell me which devices are connected via the patch panel [PI2ODRCUGQCY5Z]? | Telefax V7JJ63;Loudspeaker HXY4DJ;Printer 2GPYSO
+Are any PCs connected to the server [6E0WGA]? | PC FP5YLZ;PC UOUNBF
+What switch is the network socket [PW24DC41] wired to? | UKLTV2ZS5I8J
+What paper sizes can the [MC2HOL] printer handle? | 10x15
+Is hands-free calling possible with the phone [62J2P5]? | Yes
+What is the maximum display resolution of the PC [8NMOPG]? | 1280x720
+How are the switches [XEGC6CK3QPUE] and 3ROVN69DBN21 connected to each other? | Switch XEGC6CK3QPUE -> PatchPanel ZSDPOO6IOBSGAT -> Switch 3ROVN69DBN21
+How many and which PCs are located in room [R 200]? | 2M7QPW
+Which phones is the PC [K45K2Y] connected to? | Phone 7GPBBC
+What is the floor area of room [R 057]? | 60.984 m²
+What does the PC [YUPN5A] weigh? | 6
+Are any servers connected to the PC [0JUZLA]? | Server BO68XA
+What is the recorded floor space for room [R 004]? | 104.624 m²
+What computers can connect to the server [Y18F47]? | PC KURBLZ
+Which network switch does socket [VGN5AFS4] connect to? | IC73EQPKUU8K
+Which devices depend on the network socket [0H7F73E7] for their network connection? | Loudspeaker VHM63O
+I need to trace the connection from PC [RZJ2ZL] to printer U9PB8P. What is the path? | PC RZJ2ZL -> NetworkSocket OKOO75S7 -> PatchPanel FIM7AKW252OB2Z -> NetworkSocket 1J43Z1EA -> Printer U9PB8P
+I need to move the PC [2A8KVN]. What is its weight? | 15
+Which devices would be affected if I disconnect the switch [E992W5SNRRJ7]? | Phone KWZDGX;Phone M5YTM2
+Which department does [Sharon Flores] belong to? | Product Management
+Which switch does the Ethernet cable from PC [6DD4LM] connect to? | ATDYMNEQ8T7M
+What is the maximum resolution for the monitor I'm connecting to the PC [RSEACL]? | 1600x900
+What network socket does the printer [6CI3O0] use? | Y0NQYH7C
+Are any printers connected to the server [9061K3]? | Printer 9YNMPD;Printer TSLYTU;Printer HPHRWV
+Which devices would go offline if the patch panel [14SZRXNMCBGLLJ] stopped working? | Printer PKTXF7;Camera ESCFVS;Printer J0OLTO;Phone 50PFLK
+How many rear-facing ports does the network socket [J6HOE07Z] provide? | 2
+What's the power consumption of the printer [7ZG36E]? | 1175
+To which employee is the loudspeaker [8AQS45] allocated? | Jennifer Cox
+Can you tell me which printers I can use when I'm on the server [LG168I]? | Printer U9PB8P
+Which devices are connected to the patch panel [LLLT80PM745MJT]? | Telefax IB85E5;Camera JLRPBJ;Loudspeaker 46R8YN
+What is the recorded floor space for room [R 006]? | 69.151 m²
+Can you tell me which phones are connected to the switch [9NTTRH80JT38]? | LZFXAO;BWYLZ5
+What formats of paper does the [UU093S] printer accept? | A2
+Which switch handles the connection of network socket [Y2NE1ZE7]? | AW33353K69GI
+Which network sockets in room [R 089] can I use? | V49Y4YDI;M8273H6Z
+I am looking for the camera [ALEBIP]. Where is it? | R 205
+How do switch [74XT2VSGIMH7] and switch UWIDRJK6U4Z9 communicate with each other? | Switch 74XT2VSGIMH7 -> PatchPanel W05UCPBG3L489X -> Switch 3PC7LSR60KCU -> PatchPanel TCPZLIMRUGIL8Z -> Switch UWIDRJK6U4Z9
+The room [R 234] needs new carpeting. How many square meters of carpet do I need to order? | 162.948 m²
+What network paths are available between switch [80A1GVVDPDX2] and switch X9PRNQEHFC2C? | Switch 80A1GVVDPDX2 -> PatchPanel AKJ2VTB5SSE7JB -> Switch X9PRNQEHFC2C
+To which employee is the printer [1BNA3A] allocated? | Kevin Parker
+Can you tell me which devices are connected to the patch panel [9VRBDWX0RD6Q3M]? | Camera F3DDTV;Camera A5ATNL;Loudspeaker FXNR28
+Is there a free network socket port available in room [R 098]? | KFYZH6HK
+Which switch handles the connection of network socket [8WKPVMY7]? | UUN5FURCBB0G
+Which patch panels are on the other end of the switch [1ZF9W23F7P3C]? | THWR1JKXAX1CP8;QU8ZLF8FQN02IN
+Which PCs can connect to server [JTKNQ6]? | PC 6IJRSK
+Can I plug a cable into the front of network socket [TCS1TA2A]? | Yes
+Which phone number is listed for [Dorothy Carter]? | (993) 610-9529
+Which paper output formats are documented for the printer [JYL9GP]? | B6
+Which network ports in room [R 009] are still available? | 1X0DPZSV
+What computers does room [R 235] contain? | M85ZIH
+Which resolution does the PC [4BHWTA] support? | 1920x1080
+Which devices use the patch panel [ILX9K3GSBGPFBQ] for their network connectivity? | PC XVPSE7;Printer 3K8W5B;Loudspeaker 0OU7RQ
+Which cameras are accessible from the PC [0JUZLA]? | Camera CXGKU1
+At what wall height is the network socket [YZ4GTWIL] fixed? | 111.26 cm
+What PCs have access to the server [0IILOX]? | PC FIF0EJ
+Which switch does the Ethernet cable from PC [KURBLZ] connect to? | 9NTTRH80JT38
+How heavy is [S4UPN8]? | 9
+What patch panels are linked to the switch [UWIDRJK6U4Z9]? | W05UCPBG3L489X;TCPZLIMRUGIL8Z;TF7N9SHHPPNSZS;DYVO8MZ02Q6WFG
+Which socket is the PC of [Deborah Miller] connected to? | 7MYYS2IX
+I want to transport the PC [ARLALB]. How much does it weigh? | 6
+How much wattage does the printer [BIVOPD] require? | 1371
+Under which number can I reach [Richard Martin]? | (591) 229-9176
+What is the highest resolution supported by [J8EJX5]? | 2560x1440
+What does the PC [0JUZLA] weigh? | 2
+I need to find the network socket of [Nicholas Sanchez]'s PC. Which one is it? | 1Z605TI1
+Which devices are routed through the network socket [XMSQTLUB]? | Printer XL8XPQ
+Can you tell me which department [Laura Robinson] is in? | Compliance
+What is the department of [Larry Garcia]? | Sales
+Which switch does the connection from PC [M85ZIH] go through? | 6ZZN8PEOJ2GP
+Tell me the signal path from PC [YUPN5A] to PC XN53ML. | PC YUPN5A -> NetworkSocket J542XVEU -> PatchPanel KDGCA3YEVBJD2Q -> NetworkSocket HK45DUTD -> PC XN53ML
+Which devices are affected by an outage of patch panel [VDG2KFA6P59BS6]? | Printer OKLYSU;Phone 6Z1FQN
+What's the phone number of [Stephen Morgan]? | (842) 601-4231
+Which route does the network traffic take from PC [DAUWEG] to PC ZNBY0S? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> PC ZNBY0S
+What division does [David Kelly] work in? | Legal
+Is there a speakerphone feature on the [9RH6J2]? | No
+Which department does [Sandra Wright] belong to? | Public Relations
+What servers can be accessed through the PC [AYA1BI]? | Server 68UN0F;Server OPVUA5
+What formats of paper does the [X2X97L] printer accept? | A3, A4, B3
+Which patch panel handles the connection of network socket [SQ3K0B8V]? | A5BL1GK6JYM1WA
+What devices are patched through the patch panel [L9397LHCTW78VI]? | Phone UJIAQP;Printer 1DTOS7
+What printers can be accessed through the server [K27J2L]? | Printer 05RI12
+How far from the floor is the network socket [FX0EWRSO] mounted? | 27.01 cm
+What paper sizes is the [4GD93C] printer compatible with? | B5
+How high above the floor is the network socket [07LH7BXN]? | 165.7 cm
+Which switch does the Ethernet cable from PC [XVPSE7] connect to? | 17LEHBWGO2OL
+Which devices are linked to the network through socket [HV7AUT5K]? | Loudspeaker KLVX0V
+Up to which resolution does the PC [F00YHB] support? | 1600x900
+What division does [Anna Williams] work in? | Business Development
+What network components lie between PC [K1QEKQ] and PC RAQGZS? | PC K1QEKQ -> NetworkSocket TVSWJ7HC -> PatchPanel QFH5CZBFRC902D -> NetworkSocket 7H6SD3DR -> PC RAQGZS
+Which printers have a connection to the server [J4AYKR]? | Printer K00U0V
+Can you tell me the installation height of the network socket [MVDQGEFR]? | 85.59 cm
+Does [RV5FB8] support hands-free calling? | No
+Which PCs does the switch [K53XCPAKN5ZT] have access to? | TRP65Y
+Are there any free front ports on socket [58OYKZMP]? | Yes
+How are PC [2A8KVN] and printer 25Y1U7 connected to each other? | PC 2A8KVN -> NetworkSocket ISYDNEU2 -> PatchPanel K0BGVXE3F6HEYH -> NetworkSocket SSF8RWDD -> Printer 25Y1U7
+Which patch panel does the connection from socket [F0A2N78Q] go through? | 6M7VVHK2O5G7Z6
+Can I activate a hands-free mode on the phone [WCUD9V]? | No
+Which paper dimensions does the [J1YPNP] printer support? | 10x12
+I need to know which patch panels are connected to the switch [AW33353K69GI]. | 8SGK15CHDJ3686
+Which devices would go offline if the network socket [S183Q2LM] stopped working? | Phone ZGQ548;Phone 1BFE5P
+How many ports are on the back of the network socket [IESF5BXP]? | 2
+What is the network socket that [Angela King]'s PC is patched into? | U38SOWEC
+What screen resolution does [ARLALB] support? | 1600x900
+Which patch panel does network socket [XMSQTLUB] connect to? | 7L0EXYQXWVSBP0
+Which patch panel is linked to the network socket [W670W0Z9]? | BNWT9XDVNLSR7D
+In what room can I find the phone [DHMMZ4]? | R 219
+How many watts does the printer [6H5HCS] consume? | 1080
+Can you tell me which cameras the PC [PWTMMG] is connected to? | Camera JCOI9X
+Can you tell me which cameras the PC [LO2CPR] is connected to? | Camera 0UFL0Q
+Which printers have a connection to the server [4V56LH]? | Printer 20GCQS;Printer 6H5HCS
+To which department does employee [Carol Jones] belong? | Customer Support
+Does the PC [6DD4LM] have connections to any cameras? | Camera 3DZDAZ
+Is there a free network socket port available in room [R 152]? | WFQYIV7M
+Does the socket [FU4KZQXV] have unoccupied front ports? | No
+What is the energy consumption of the printer [SFB690]? | 124
+Which PCs are located in room [R 111]? | LO2CPR;VMRINS
+Which devices are connected to the network via the [FSMAKATQUILOSE] patch panel? | Telefax 2OR72X
+How does the signal travel from PC [ULHA16] to printer FY7S8V? | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> Printer FY7S8V
+Through which switch does the PC [1SDK60] access the network? | 1FZC2M0PX9KL;9W9EE6P4CJGX
+What is the contact number for [Angela Bailey]? | (982) 742-9530
+Which patch panel receives the connection from network socket [5IKOPZAA]? | QTTYGE5LNCP7SD
+What is the phone number of [Angela Rodriguez]? | (685) 674-3256
+What is the floor area of room [R 238]? | 66.87 m²
+Can you tell me which devices are connected via the patch panel [YYCFGJL28MS40G]? | Telefax LDZNCF
+What printers are linked to the server [85WLL0]? | Printer NVTS1I
+Which socket provides the network connection for [Helen Davis]'s PC? | ZVX8LH25
+What is the mounting height of the network socket [RP5EUFJP]? | 179.43 cm
+Does the socket [F3NM2FOG] have unoccupied front ports? | Yes
+Which switch handles the network connection of the PC [VT9I2N]? | E4SCFAZ1HEUG
+What connection links PC [IBS18Z] to PC Z55NYX? | PC IBS18Z -> NetworkSocket PML16G0E -> PatchPanel OXFRW8CMZFIAVE -> NetworkSocket HNA1MWS8 -> PC Z55NYX
+I need to know the number of rear ports on the network socket [ZRQLM7VP]. | 2
+Are any front ports on the socket [Y0NQYH7C] currently unused? | No
+Which computers are available in room [R 238]? | 7PDD9O
+What devices are linked to the patch panel [CZXCTP7PMAD82U]? | Loudspeaker RWOG4Z;Telefax HRU08R;Printer MC2HOL;Telefax XH9B9S;Printer AL70OY;Camera 0HU5S8
+Which switch is on the other end of the cable from network socket [LDPES9GR]? | 9BKKPZ6D05P7
+Under which number can I reach [Carol Jones]? | (227) 363-5423
+To which PCs is the switch [IC73EQPKUU8K] connected? | KQHYZH
+Which network sockets in room [R 140] have free ports? | CVNKR997;YYPF7WIQ
+Which network ports in room [R 214] are still available? | IESF5BXP
+Which devices are linked to the network through socket [LRHBY9FZ]? | Loudspeaker 629ODK
+Can you tell me which devices are connected to the patch panel [MC58JGE6YVBPX3]? | Camera L8L6S7;Loudspeaker Y2S8DF;Camera ZQ8HH9
+Which PCs are available in room [R 163]? | ZNBY0S
+What is the recorded number of rear ports for the network socket [F3NM2FOG]? | 2
+Which room houses the telefax [UHJMBE]? | R 214
+Which devices lose their connection if the [MM20UC9L] socket fails? | Phone NJ92J1
+Who is listed as the user of the phone [DK6A65]? | Angela Mitchell
+Which front ports of the network socket [C19ALSOK] are not in use? | No
+I need to know which devices run through the network socket [S2VMK0MX]. | PC DNYV62
+Which devices have their network connection running through the patch panel [SEMW262KYCO32E]? | Phone D4DPM4;Telefax E6NCPZ;Printer NVTS1I;Camera 0ZSSDU;Loudspeaker DZRTOF;Phone SIUZPV;Camera 35QG6F
+How much power does printer [05RI12] use? | 382
+Which patch panel does network socket [WDQV1LH7] connect to? | NGSNZHBBBQ8UFQ
+Who is the owner of the phone [QNLF0W]? | Steven Roberts
+What is the wattage of the printer [UX5NFQ]? | 158
+Which printers are accessible from the server [5BZI3Y]? | Printer 2CLCR6
+Which network port is used by [Jennifer Cox]'s PC? | PML16G0E
+Can you tell me if there are free front ports on the network socket [C5KCNQWZ]? | Yes
+Which network port is the printer [13PJX6] patched into? | 07LH7BXN
+Which devices are linked to the network through switch [XNBM28FEY57Y]? | Phone 62J2P5;Loudspeaker 629ODK;Telefax 05GC74;Loudspeaker 4P3N8K;Phone MXMLNS;Printer VCXO5M;Printer J28GJW
+I need to call [Donna Wright]. What is their number? | (739) 494-7215
+Is a speakerphone function available on the [JBX1DH]? | No
+How high on the wall is the network socket [HKHONITD] located? | 166.1 cm
+I am interested in the total number of rear ports of network socket [XOGQ2EC9]. | 2
+At which height can I find the network socket [BVZAUR4Q]? | 153.34 cm
+I need to renovate room [R 042]. What is its floor area? | 119.906 m²
+Which devices depend on the patch panel [5519BH2AK2IT57] for their network connection? | Phone 28F2Z4;Printer IJLS0M
+Which network outlet is assigned to the PC of [Brenda Howard]? | Y2NE1ZE7
+What sizes of paper can the [PKTXF7] printer process? | A5
+What is the recorded floor space for room [R 167]? | 64.845 m²
+Which PCs are patched through the patch panel [ZSDPOO6IOBSGAT]? | PC Q5JP5R;PC W7H847
+Who has been assigned the camera [0H279S]? | Karen Miller
+Which network ports in room [R 002] are still available? | D4LPDWOC
+What paper sizes can the [JSJFN3] printer handle? | 5x7
+I am in room [R 105]. Which PCs are located here? | W7H847
+What formats of paper does the [HVMHS0] printer accept? | Panoramic 12x36
+I need a free network socket port in room [R 196]. Which ones have available front ports? | R0Z1GD92
+Can you tell me how PC [0JUZLA] and printer 1H3FE3 are connected? | PC 0JUZLA -> NetworkSocket 6ZXZEWJ1 -> Printer 1H3FE3
+Can I activate a hands-free mode on the phone [L8UB7O]? | Yes
+Which network socket is assigned to the printer [OK3MT6]? | 4UDVN0NN
+Which switch does the connection from network socket [OXDMQ9ZU] lead to? | LCPD4E3SKSGK
+How much wattage does the printer [Z48Q5Z] require? | 518
+Which devices would go offline if the patch panel [6S0C9NPRZB6KQO] stopped working? | PC VT9I2N;Loudspeaker DPBE62;Printer 5RBM3F;Loudspeaker WNQ0KL;Loudspeaker 5F4NGC;Phone SINRRR
+Which devices are linked to the network through switch [XE7ZUWVJ0CZL]? | Loudspeaker RWOG4Z;Telefax HRU08R;Printer 5R4B7W;Telefax EDJUAY;Printer MC2HOL;Telefax XH9B9S;Phone 8T67P4;PC HZJTA9;Printer AL70OY
+Can the phone [AMNZO8] be used hands-free? | Yes
+Can I plug a cable into the front of network socket [A31RRGDD]? | Yes
+Which devices depend on the patch panel [OXFRW8CMZFIAVE] for their network connection? | Telefax 5LRF90;Printer BWT6FZ;Telefax BK4WT3;Camera 0H279S;PC IBS18Z;Loudspeaker E5KVFQ;PC Z55NYX
+Can I activate a hands-free mode on the phone [7GPBBC]? | Yes
+How high up is the network socket [UAJPCU4H] installed? | 44.1 cm
+I need to know which phones are connected to the switch [F57K894KNL8T]. | VKJRL2
+Can you tell me how many rear ports the network socket [ISYDNEU2] has? | 2
+How many watts does the printer [NUAQEQ] consume? | 925
+Which switch is the PC [SE87MH] connected to? | F85KWZ6FB3BC
+Can you tell me which devices are connected via the patch panel [9PG9VPH4438REP]? | Phone TOS5HN;Loudspeaker CUB6S6
+What paper sizes does the [OKLYSU] printer support? | A3, A4, B3
+In which room has the pc [0SBUFC] been installed? | R 148
+Which network socket is the printer [1DTOS7] connected to? | 7AGVMY5B
+Which socket does the connection from the printer [9YNMPD] go through? | VIU742ZW
+To which patch panel is the network socket [1Y2OMXZU] patched? | BXG7WNKMKVH5EN
+How many rear connections does the network socket [F9DN9ZQ3] have? | 2
+Which servers are linked to the PC [PWTMMG]? | Server QN49W4
+Which switch handles the connection of network socket [HW4904AT]? | JVFXB88LVEBO
+Which devices would be affected if I disconnect the switch [1FX6J5EXKRQG]? | Telefax 5LRF90;Printer BWT6FZ;Telefax BK4WT3;PC IBS18Z;Loudspeaker E5KVFQ;PC Z55NYX
+What are the supported paper sizes of the [1J15UP] printer? | A4
+What is the recorded height of the network socket [DYU8DPOE]? | 146.96 cm
+Which switch can I access via the socket [07LH7BXN]? | 9BKKPZ6D05P7
+Who uses the phone [DZVR2N]? | Ronald Scott
+Which patch panel does network socket [UDD1INTX] connect to? | AKJ2VTB5SSE7JB
+Which room houses the phone [GNZH5O]? | R 126
+How are PC [K1QEKQ] and PC 5FV421 connected to each other? | PC K1QEKQ -> NetworkSocket TVSWJ7HC -> PC 5FV421
+Which devices are affected by an outage of the network socket [UDD1INTX]? | Phone VOANRZ;Telefax SPE7H1;PC PWTMMG;Loudspeaker JN93EF;Camera JCOI9X
+Which patch panels are patched into the switch [QHNF805OTNWY]? | YYCFGJL28MS40G
+Can you tell me how to reach [Nicholas Flores] by phone? | (817) 549-2980
+Which computers can I find in room [R 180]? | HZJTA9
+How much does the PC [XADD8H] weigh? | 20
+Which devices depend on the network socket [I8TFBSNR] for their network connection? | Telefax C9K4YS;Loudspeaker T4FO8I;Loudspeaker IUOQ1Q
+What's the organizational unit of employee [Thomas Martin]? | Marketing
+Through which connections are switch [Z9Y98AXQCOH9] and switch TP5Q7P531ANI linked? | Switch Z9Y98AXQCOH9 -> PatchPanel CQHSVQGL8BGWZB -> Switch TP5Q7P531ANI
+How high above the floor is the network socket [G48TT5WM]? | 56.46 cm
+I need a free front port on socket [ZUG019GF]. Are any available? | No
+Which paper formats are available on the [3GH1TQ] printer? | 10x15
+What's the organizational unit of employee [Donna Diaz]? | Compliance
+Which room contains the pc [TKA8WX]? | R 242
+Which patch panels would be affected by a faulty switch [ZS9AS1E2V4AA]? | TP4L8LA4YWBKD5;6G7S242ZL76W3M
+How energy-intensive is the printer [EJ268P]? | 92
+What is the highest screen resolution I can use with the PC [94GGAT]? | 1920x1080
+Does the socket [KFYZH6HK] still have open front ports? | Yes
+Which resolution does the PC [1WY99Z] support? | 1920x1080
+Which devices are linked to the network through patch panel [THWR1JKXAX1CP8]? | Printer 6H5HCS;Telefax NED9PY;Printer 20GCQS
+What redundant paths exist between switches [AO32JGMFGFM4] and 0MEDD3J7H16F? | Switch AO32JGMFGFM4 -> PatchPanel PI2ODRCUGQCY5Z -> Switch Z3ETW9VM29GG -> PatchPanel NGSNZHBBBQ8UFQ -> Switch 0MEDD3J7H16F
+Which links exist between switch [Z3ETW9VM29GG] and switch CALZI99UPKNF? | Switch Z3ETW9VM29GG -> PatchPanel PI2ODRCUGQCY5Z -> Switch AO32JGMFGFM4 -> PatchPanel 6AIPU14FDXL3GT -> Switch CALZI99UPKNF
+What is the network socket that the printer [1E3D59] is wired to? | 8Y9ECXE1
+Can you tell me which network socket the printer [6IOLUF] is connected to? | 9VHAQO3S
+Can you tell me which servers PC [2M7QPW] can reach? | Server 9061K3;Server 8TLDWZ
+Which paper formats are available on the [1BNA3A] printer? | B6
+Can you tell me which network socket the printer [1MXU2Z] is connected to? | NDK6XAV8
+Can you tell me which patch panels are connected to the switch [3ROVN69DBN21]? | WRAPL6I66SD7N1;ZSDPOO6IOBSGAT;8UG5707VHILLNE;KR4PTAGP5O0H65;MZT0M42P6V6CKX;KU0TPXU1CPE3Y8
+Which patch panel handles the connection of network socket [TCVWQ7F6]? | YYCFGJL28MS40G
+Which patch panel is the network socket [MFZW4SJ6] connected to? | RAHO4ZA81SA5RS
+What paper formats can I use with the [6IOLUF] printer? | Panoramic 12x36
+Which network sockets in room [R 233] can I use? | XUU3XB4I;XJUWRESF
+I need to find the patch panel for network socket [6PCDOR5F]. Which one is it? | GVI019CB8X4NXL
+Through which components does the connection from PC [ARLALB] to PC ADNKAF run? | PC ARLALB -> NetworkSocket 779NYFFI -> PatchPanel 7GURC3SC6SMTQC -> NetworkSocket PKWMBE7M -> PC ADNKAF
+What is the maximum resolution for the monitor I'm connecting to the PC [ULHA16]? | 1920x1080
+Which devices use the network socket [WNN6MA3G] for their network connectivity? | Loudspeaker DZRTOF;Phone SIUZPV
+What resolution can the PC [XN53ML] handle? | 1366x768
+Can you tell me which devices are connected to the patch panel [BV8YMGKL3T261G]? | Loudspeaker YZFRDK;Telefax JW32LO;Telefax K2GJC2;Camera D4N7FB;PC RSEACL
+What PCs are in room [R 063]? | ARLALB
+Which PCs does room [R 214] have? | ARN5GX;PCTSLU
+Can you tell me which devices are connected to the patch panel [TF7N9SHHPPNSZS]? | Camera 19ET65;Printer K00U0V
+Which patch panel does the connection from socket [4W71LP4X] go through? | ES7P36IN7Y5DJG
+In which room can I print in [10x15] format? | R 247;R 054;R 142;R 210;R 148;R 041
+Which devices would be affected if I disconnect the switch [5P1IAW8FKOQ2]? | Loudspeaker T9AVLB;Phone DHMMZ4;Printer 05RI12
+How are PC [DNYV62] and printer UU093S connected to each other? | PC DNYV62 -> NetworkSocket S2VMK0MX -> PatchPanel 67VIP89SEVN737 -> NetworkSocket UHNW5JDW -> Printer UU093S
+Which network sockets in room [R 174] have free ports? | BMZIGBWW;JT6ZOZM1;TCVWQ7F6
+What formats of paper does the [Y7I54P] printer accept? | A3, A4, B3
+Which network path connects PC [Z55NYX] to PC IBS18Z? | PC Z55NYX -> NetworkSocket HNA1MWS8 -> PatchPanel OXFRW8CMZFIAVE -> NetworkSocket PML16G0E -> PC IBS18Z
+Which employee is responsible for the loudspeaker [7VMUI2]? | Anna Cook
+Which socket provides the network connection for [Jeffrey Wilson]'s PC? | CMIE2DOH
+Which phones does the switch [X9PRNQEHFC2C] have connected to it? | 7UQ8L1;VOANRZ;MLKKHA
+How high on the wall is the network socket [ZR5NUUSU] located? | 163.98 cm
+I need to trace the connection from PC [UOUNBF] to PC FP5YLZ. What is the path? | PC UOUNBF -> NetworkSocket 7I2N6OJ8 -> PatchPanel 9L89CROHBFFHO5 -> NetworkSocket C0HG0BWN -> PC FP5YLZ
+Which patch panels are patched into the switch [1UODUF8JQNY4]? | J9KQNXU2VVRZGQ;R8ZCUXZQ8GKC8C
+What are the supported paper sizes of the [5RBM3F] printer? | A2
+Which devices use the switch [9BKKPZ6D05P7] for their network connectivity? | Loudspeaker MI7U14;PC 1EYPEJ;Printer 13PJX6;Printer UX5NFQ
+How many ports are on the back of the network socket [KKC4DS6E]? | 2
+I need to know which PCs are connected to the switch [W85OQUFQSGET]. | RZJ2ZL
+How many rear ports does the socket [NOKM7DZL] have? | 2
+Which PCs are connected to the switch [9BKKPZ6D05P7]? | 1EYPEJ
+What switch is the PC [VQWEHF] wired to? | DQ692ODNQEJH
+Which department does [Kathleen Gomez] currently work in? | Human Resources
+Which patch panel receives the connection from network socket [Y0H9MVF7]? | BV8YMGKL3T261G
+Who has been assigned the loudspeaker [WNQ0KL]? | Andrew Cox
+What is the rear port count of the network socket [4QZEQF03]? | 2
+Which socket is the PC of [Daniel Parker] connected to? | QEPSQ8Q0
+To which department does employee [Michelle Young] belong? | Product Management
+Are any phones connected to the PC [6DD4LM]? | Phone 9RH6J2
+Which devices would go offline if the switch [DOYQT6DVKERU] stopped working? | PC 6DMN7N;Phone NJ92J1;Loudspeaker 80NNP2;Printer Z48Q5Z
+At what wall height is the network socket [8YA0B9K6] fixed? | 30.89 cm
+Which PCs are located in room [R 139]? | 0JUZLA
+Which network sockets are still available in room [R 086]? | 8D03J8PW
+Can you tell me how many rear ports the network socket [4WM7EKED] has? | 2
+Which paper sizes are listed for the [XL8XPQ] printer? | B6
+What is the phone number of [Kenneth Roberts]? | (448) 281-5188
+Is there a built-in speaker on the phone [TEEVTX]? | Yes
+What is the size of room [R 134]? | 76.877 m²
+Are any printers connected to the server [JZZQZX]? | Printer EJ268P
+What is the floor area of room [R 154]? | 18.395 m²
+How heavy is the PC [TKA8WX]? | 5
+What does the PC [1WY99Z] weigh? | 15
+Tell me which employee the printer [XL8XPQ] is assigned to. | Steven Adams
+Which room houses the loudspeaker [9CRQEL]? | R 009
+Which devices are linked to the network through switch [IJVDC47QM49K]? | PC YUPN5A;PC XN53ML;Printer 3O1AS6;Printer 2CLCR6
+What switch is the network socket [M50DD3F8] wired to? | 2EZHRJWVCL8E
+I need to move the PC [HNPGLH]. What is its weight? | 16
+Which devices are connected to the network via the switch [ZN5JBQKDHHGI]? | PC 7UVCRD;Loudspeaker S2QIH2;Telefax MZJAMP;Telefax N5WL7U;Phone 55ISYJ;PC F00YHB;PC HNPGLH;PC 5NBWMH;Telefax F8NYTO;PC 5K5TFD;PC 4BHWTA
+Is there a free front port available on the socket [0R2E7TW2]? | No
+Who is the loudspeaker [9CRQEL] assigned to? | Susan Lopez
+I need to find the patch panel for network socket [6LBBNS9L]. Which one is it? | 5DGHO8YQMRQ88A
+What devices are patched through the patch panel [XSLKLB7OCPJT1A]? | Loudspeaker MI7U14;Printer 13PJX6
+How many back-side ports does the network socket [TK11XQ1K] offer? | 2
+To which network socket is the printer [JEJXZG] connected? | YPW2DH3N
+How much power does printer [G652R9] use? | 272
+Which devices use the patch panel [BNWT9XDVNLSR7D] for their network connectivity? | Loudspeaker 8AQS45;Loudspeaker WHP0CU
+Which patch panels are connected to the switch [KMFAN8OANQ45]? | ZI16HHA6YM66NW
+Which devices lose their connection if the patch panel [5KQJSRVSH62LMS] fails? | Loudspeaker 10F98V;Camera FRVEDT;Telefax JRC37T;Phone ANN2RS;Phone 6ECIDI;PC 6IJRSK;Loudspeaker 73GDBA;Loudspeaker 2ZYSTU;Loudspeaker YOU34J
+Can you tell me the installation height of the network socket [PQ7DNOWO]? | 118.81 cm
+What paper sizes is the [13PJX6] printer compatible with? | Legal
+What is the wattage of the printer [00MIAL]? | 613
+Which PCs does the server [8TLDWZ] have connections to? | PC 2M7QPW
+Which patch panel is linked to the network socket [2Q9FMOND]? | SHXSNRCIXWW330
+What is the recorded number of rear ports for the network socket [YYPF7WIQ]? | 2
+Which switch is the PC [YUPN5A] patched into? | IJVDC47QM49K
+What screen resolution does [TBTV0Q] support? | 1280x720
+Where is the loudspeaker [XLN7DX] located? | R 037
+Which devices are affected by an outage of the network socket [GKTD6F4N]? | Loudspeaker PYD5MV;Camera 7D1OIC
+Who is listed as the user of the loudspeaker [T4QFOW]? | Kathleen Cooper
+What patch panels would be affected if the switch [3PC7LSR60KCU] fails? | W05UCPBG3L489X;TCPZLIMRUGIL8Z;TF7N9SHHPPNSZS;DYVO8MZ02Q6WFG
+What is the energy consumption of the printer [S2H2TS]? | 1561
+What room is the printer [J0OLTO] in? | R 218
+Which network socket does the cable from printer [00MIAL] connect to? | TZXWVLFQ
+What is the department of [Timothy Adams]? | Sales
+Which patch panels would be affected by a faulty switch [FT08GNMGFUT7]? | 5KQJSRVSH62LMS
+I need to renovate room [R 135]. What is its floor area? | 32.854 m²
+Does [NJ92J1] support hands-free calling? | Yes
+Are there free network socket ports in room [R 042]? | O7FOU2HO;KK1NZP3M;VCLWI80Y
+Is there a free front port available on the socket [RNQZWNOJ]? | Yes
+What is the mounting height of the network socket [TKMAMXKA]? | 124.37 cm
+What is the recorded number of rear ports for the network socket [M34WRE61]? | 2
+Can you tell me which socket [Andrew Cox]'s PC is connected to? | 5N1SC9S8;ZVX8LH25
+Which patch panels lose their connection if the switch [NQ4RXC8ZN36B] fails? | MXVDT3QDDIAT0H
+Which network port is the printer [SFB690] patched into? | ZZ17YLH6
+Are there available front ports on the network socket [A66BZXDC]? | Yes
+What is the area of room [R 090]? | 124.395 m²
+Which network socket is the PC of [Linda Hernandez] plugged into? | GJ9012EK;UDD1INTX
+Which devices communicate via the patch panel [M0DBOP7SSBL3EJ]? | Phone 5J57ZL;Loudspeaker I4GV3M
+To which employee is the phone [Z2ZQML] allocated? | Amanda Mitchell
+Can you tell me how to reach [Kathleen Hill] by phone? | (996) 234-3706
+In which room has the pc [Q5JP5R] been installed? | R 044
+Which network switch does the PC [6IJRSK] use? | FT08GNMGFUT7
+Does [MW1ISM] support hands-free calling? | Yes
+Which devices lose their connection if the patch panel [ES7P36IN7Y5DJG] fails? | Telefax F0GZMO;Phone 0Z5O0K
+Which switch is the network socket [49P31KET] connected to? | E4SCFAZ1HEUG
+How much does [6IJRSK] weigh? | 8
+What are the dimensions of room [R 196]? | 113.077 m²
+Which network ports in room [R 230] are still available? | D8EOCCPQ
+Which servers are linked to the PC [FIF0EJ]? | Server 0IILOX
+Which network socket is assigned to the printer [J1YPNP]? | RPHPNKYN
+Tell me the signal path from PC [QIP3XZ] to printer 7FP7VN. | PC QIP3XZ -> NetworkSocket C8GMV2UT -> PatchPanel 5JB5TSJMQO9PD0 -> NetworkSocket YIWCLJO3 -> Printer 7FP7VN
+Which links are involved in the connection between PC [HML8ZO] and printer 6O9TG2? | PC HML8ZO -> NetworkSocket YPW2DH3N -> Printer 6O9TG2
+Can you tell me how PC [ZNBY0S] and printer 6O9TG2 are connected? | PC ZNBY0S -> NetworkSocket I34NVKKB -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer 6O9TG2
+How many and which PCs are located in room [R 054]? | 5NBWMH
+What is the network path from PC [4BHWTA] to PC 7UVCRD? | PC 4BHWTA -> NetworkSocket KK3GS7U2 -> PatchPanel QU1WYDNK5VXYX5 -> NetworkSocket F402CEQG -> PC 7UVCRD
+Which network outlet is the printer [HVMHS0] plugged into? | 2HP2GZH4
+How do I get in touch with [George Green] by phone? | (242) 649-1069
+Which devices are affected by the failure of switch [OQ3H1ABDKKQS]? | Loudspeaker YU1CWL;Telefax B2W8M3;Loudspeaker Z1J0MB;Loudspeaker 6PGUTX;PC ADNKAF;PC ARLALB;PC 9BG14F;PC S910I2;Phone 7TH6VF;PC 69ZHLP;Phone UJIAQP;Loudspeaker 95CIL5;Printer 1DTOS7;Phone BSCM4D;Printer Y7I54P;Loudspeaker 7T7M5V
+Is there a built-in speaker on the phone [GNZH5O]? | No
+Which network sockets in room [R 222] have free ports? | CRH2FEY9
+Can you tell me the weight of the PC [6DD4LM]? | 3
+Which network socket is the PC of [Kathleen Gomez] plugged into? | LLCMPANN
+What is the switch that network socket [NOKM7DZL] is connected to? | F85KWZ6FB3BC
+Which switch receives the connection from network socket [5JTON1L2]? | E992W5SNRRJ7
+At what wall height is the network socket [M50DD3F8] fixed? | 10.53 cm
+I need to find the switch for the PC [2M7QPW]. Which one is it? | XEGC6CK3QPUE;3ROVN69DBN21
+Are there available front ports on the network socket [RZJM1C5P]? | Yes
+Can you tell me which network socket the printer [U9PB8P] is connected to? | 1J43Z1EA
+Does the network socket [8D03J8PW] have any free front ports? | Yes
+Which socket provides the network connection for [Anthony Murphy]'s PC? | ZAC2N1QS
+What number can I call to reach [Richard Morgan]? | (304) 701-7053
+How many and which PCs are connected to the switch [1ZF9W23F7P3C]? | 1WY99Z
+At which height can I find the network socket [UJXVUKEY]? | 139.84 cm
+Can you tell me which network socket the printer [1H3FE3] is connected to? | 6ZXZEWJ1
+What is the weight of the PC [DNYV62]? | 20
+How high is the network socket [XUU3XB4I] hanging? | 54.98 cm
+Which network outlet is the printer [9JGNA9] plugged into? | V3S3FSWU
+Which paper sizes are listed for the [PO1PK9] printer? | A3
+Does the [KNUCFG] support a built-in loudspeaker? | No
+What paper sizes can the [87LGOM] printer handle? | Letter
+Does the socket [I5EHYHH1] have unoccupied front ports? | Yes
+Which devices use the patch panel [CQHSVQGL8BGWZB] for their network connectivity? | Telefax 5EC2WP;Camera PCKJ6X
+Which network port is the printer [JYL9GP] patched into? | ZYA39228
+What height is the network socket [ZDP6FY30] installed at? | 129.04 cm
+To which department does employee [Michael Hill] belong? | Sales
+Which devices use the switch [Z3ETW9VM29GG] for their network connectivity? | Telefax V7JJ63;Loudspeaker HXY4DJ;Printer 2GPYSO
+Which employee does the pc [7UVCRD] belong to? | Kevin Hernandez
+I am interested in the total number of rear ports of network socket [8YA0B9K6]. | 2
+How heavy is [Z55NYX]? | 19
+What devices are patched through the patch panel [CZXCTP7PMAD82U]? | Loudspeaker RWOG4Z;Telefax HRU08R;Printer MC2HOL;Telefax XH9B9S;Printer AL70OY
+What computers does room [R 199] contain? | Z55NYX
+Which devices would be affected if I disconnect the switch [TP5Q7P531ANI]? | Telefax 5EC2WP
+Which devices use the patch panel [YG9UYGEOKH5M9B] for their network connectivity? | Printer FY7S8V;PC ZNBY0S;PC ULHA16;Loudspeaker WGTN1I;PC C1PO9Q;PC HML8ZO;Loudspeaker 378UBK;Phone U4DHKZ;Printer JEJXZG;PC DAUWEG;Printer 6O9TG2
+Is there a built-in speaker on the phone [20OWCC]? | Yes
+What are the power requirements of the printer [FY7S8V]? | 1172
+What devices are patched through the patch panel [ZI16HHA6YM66NW]? | PC CBA04L
+How much wattage does the printer [1H3FE3] require? | 1193
+Which network sockets are still available in room [R 198]? | SQUXEMVU;MVDBOSU9;7SYS6T9E
+Can you give me the phone number of [Kevin Morris]? | (776) 374-9607
+Which network socket is the PC of [Barbara Nguyen] plugged into? | O5818XTP;WP8JRH0J
+Which patch panels are routed through the switch [ZN5JBQKDHHGI]? | QU1WYDNK5VXYX5;XXBBVEPSQA2VPI;G58A75FXB5CZ0W;901VBMU3KHV214
+Which phones does the PC [UOUNBF] have access to? | Phone L8UB7O
+What is the weight of the PC [69ZHLP]? | 13
+Tell me the signal path from PC [B9FMBJ] to printer 1NVH4C. | PC B9FMBJ -> NetworkSocket OB1H7V8L -> PatchPanel AKJ2VTB5SSE7JB -> NetworkSocket YAB2AI1D -> Printer 1NVH4C
+Which network switch does socket [D8EOCCPQ] connect to? | IC73EQPKUU8K
+Which rooms offer [A2] printing? | R 220;R 203;R 139;R 024;R 081
+I need to find the patch panel for network socket [8L9OG90E]. Which one is it? | Z8EGDEN5H4HPTI
+Which network sockets in room [R 010] have free ports? | 0B3IGHDV
+How far from the floor is the network socket [ZXI5832M] mounted? | 172.23 cm
+How much does the PC [XN53ML] weigh? | 15
+What are the power requirements of the printer [HVMHS0]? | 301
+Which devices lose their connection if the [C0HG0BWN] socket fails? | PC FP5YLZ
+Which switch handles the connection of network socket [JYSBNKYV]? | LCPD4E3SKSGK
+To which PCs is the switch [XEGC6CK3QPUE] connected? | W7H847;Q5JP5R;2M7QPW
+Is there a speakerphone feature on the [LZFXAO]? | Yes
+Which patch panel does network socket [6GQK55XE] connect to? | 6M7VVHK2O5G7Z6
+What network components lie between PC [S910I2] and PC 69ZHLP? | PC S910I2 -> NetworkSocket J6HOE07Z -> PatchPanel 7QDPO540XOIBE7 -> NetworkSocket DLVE35AQ -> PC 69ZHLP
+Which phones can I reach from the switch [LCPD4E3SKSGK]? | Q83RA5
+What paper formats can I use with the [60V48L] printer? | A5
+What is the energy consumption of the printer [PO1PK9]? | 601
+What network components lie between PC [C1PO9Q] and PC ZNBY0S? | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket I34NVKKB -> PC ZNBY0S
+Which employee has the camera [9GT5B0] assigned to them? | Daniel Clark
+Does the socket [PJFBE0LO] have unoccupied front ports? | Yes
+What PCs are linked to the switch [9W9EE6P4CJGX]? | 1SDK60;9BG14F;S910I2;69ZHLP
+I need to find the network socket of the printer [IJLS0M]. Which one is it? | ZQYK9270
+Which front ports of the network socket [7DQ6AG2W] are not in use? | No
+Through which switch does the network socket [YIWCLJO3] operate? | Y13WZDW5WEGS
+How heavy is the PC [LO2CPR]? | 10
+Which devices are routed through the network socket [DRUYU420]? | Printer PKTXF7
+Which printers does the server [5W10OM] have access to? | Printer 05RI12
+Which network socket is the printer [P4O66G] connected to? | D6319761
+Which department is [George Torres] a member of? | Compliance
+Which devices lose their connection if the switch [XEGC6CK3QPUE] fails? | Loudspeaker XEC48N;Telefax 4O321Y;Telefax 4HG8YS;Loudspeaker KEZWEW;Printer HPHRWV;Printer TSLYTU;Printer PO1PK9;PC 2M7QPW;Printer SFB690;PC Q5JP5R;Printer 9YNMPD;Loudspeaker 72IQOW;Telefax 46CDJ5;Phone T79F1D;PC W7H847;Loudspeaker S0WAUY
+How much wattage does the printer [MDTB4E] require? | 1173
+Where is the pc [94GGAT] located? | R 066
+Which patch panels would be affected by a faulty switch [FIL6THT2CN1A]? | DYNGCVDIOOE3PN;KLYPKO4TOLL7FT
+Which rooms are equipped with [10x12] printers? | R 220;R 070;R 081;R 200
+Which patch panels are on the other end of the switch [FNYCTN4CWY83]? | 6RI6QA7D35BC8R;1V64JQ1E1HZ4OK
+Tell me which employee the phone [OBJVER] is assigned to. | Nicholas Flores
+Which devices are affected by an outage of the network socket [377PMDK8]? | Camera WJHQKH;Telefax 1FAQVZ
+Which front ports of the network socket [IIZIRHGA] are not in use? | Yes
+Which devices depend on the network socket [Y2NE1ZE7] for their network connection? | PC AYA1BI;Camera 74K6SE
+Which PCs are patched into the switch [E6725C7MN3XW]? | UOUNBF;FP5YLZ
+Which switch can I access via the socket [RPHPNKYN]? | 9NTTRH80JT38
+What network paths are available between switch [0MEDD3J7H16F] and switch AO32JGMFGFM4? | Switch 0MEDD3J7H16F -> PatchPanel NGSNZHBBBQ8UFQ -> Switch Z3ETW9VM29GG -> PatchPanel PI2ODRCUGQCY5Z -> Switch AO32JGMFGFM4
+What is the resolution limit of the PC [1SDK60]? | 2560x1440
+What paper sizes can the [H3ZP29] printer handle? | Legal
+I want to transport the PC [RSEACL]. How much does it weigh? | 9
+I am looking for employee [Kathleen Torres]. Which number do I need to call? | (512) 683-6878
+Which switch is on the other end of the cable from PC [6DMN7N]? | DOYQT6DVKERU
+How do I get in touch with [Amy Cox] by phone? | (231) 629-3841
+What is the max resolution of the PC [5K5TFD]? | 1920x1080
+Which devices are linked to the network through patch panel [RAHO4ZA81SA5RS]? | Telefax T3ZMCN;PC KQHYZH;Telefax ASQJNI
+I need to move the PC [9BG14F]. What is its weight? | 9
+What paper formats can I use with the [PZ09M9] printer? | A5
+Which devices are linked to the network through switch [QHNF805OTNWY]? | Telefax LDZNCF
+Which PCs would be affected if I disconnect the patch panel [G58A75FXB5CZ0W]? | PC F00YHB;PC 5NBWMH
+Can you tell me how switch [9W9EE6P4CJGX] and switch IEM2QDZUSP0S are connected? | Switch 9W9EE6P4CJGX -> PatchPanel 7QDPO540XOIBE7 -> Switch OQ3H1ABDKKQS -> PatchPanel 7GURC3SC6SMTQC -> Switch IEM2QDZUSP0S
+Can you tell me the size of room [R 100]? | 41.697 m²
+I need to renovate room [R 003]. What is its floor area? | 12.308 m²
+Which switch is on the other end of the cable from network socket [DRO696V0]? | ATDYMNEQ8T7M
+What is the mass of the PC [PWTMMG]? | 20
+How many rear connections does the network socket [BVUDASWF] have? | 2
+Is there a free front port available on the socket [779NYFFI]? | No
+How can I reach [Sarah Parker]? | (590) 945-3393
+Are there any free front ports on socket [C0OGDU9X]? | No
+Which PCs are located in room [R 203]? | HML8ZO
+Can you tell me which network socket the printer [MC2HOL] is connected to? | WL0LHQEU
+Which devices depend on the switch [INY58RVY9EW9] for their network connection? | Telefax 2OR72X
+Which phones are part of the network via switch [FT08GNMGFUT7]? | 6ECIDI;ANN2RS
+I need to find the network socket of the printer [XL8XPQ]. Which one is it? | XMSQTLUB
+Which devices are connected to the network via the [VHEJK6Z6OFPQMT] patch panel? | Printer K5PO20;PC 8NMOPG;Loudspeaker Z2B4Y9
+Which switch is on the other end of the cable from PC [ZYN9Z7]? | Q5822LF6E3LI
+Where is [Letter] printing available? | R 154;R 160;R 214
+Which PCs does the switch [NG1WT04SGMGQ] have access to? | 7PDD9O
+Which switch is the PC [69ZHLP] patched into? | 9W9EE6P4CJGX;OQ3H1ABDKKQS
+Are there any available network sockets ports in room [R 069]? | D9E2QAJ4
+Which switch is the PC [S910I2] patched into? | 9W9EE6P4CJGX;OQ3H1ABDKKQS
+How does the signal travel from PC [UKIW1K] to printer OLLZ23? | PC UKIW1K -> NetworkSocket DNR6R4GR -> Printer OLLZ23
+Which computers are available in room [R 242]? | TKA8WX;TRP65Y
+How many rear connections does the network socket [N2V5CF9H] have? | 2
+Which PCs are patched through the patch panel [KDGCA3YEVBJD2Q]? | PC YUPN5A;PC XN53ML
+Which printers are connected to the server [HL1B37]? | Printer K00U0V
+Which devices would go offline if the patch panel [ZDL2JG4WH8HW29] stopped working? | Telefax C9K4YS;Telefax 2587EF;Loudspeaker T4FO8I;Loudspeaker IUOQ1Q
+Which devices would go offline if the patch panel [WRAPL6I66SD7N1] stopped working? | Camera YH4TGQ;Loudspeaker KEZWEW;Printer HPHRWV;Printer TSLYTU;PC 2M7QPW;Camera XA5ZNV;Telefax 46CDJ5;Printer 9YNMPD
+What devices are linked to the patch panel [L9SWN26UN4CL34]? | PC 6DMN7N;Phone NJ92J1;Loudspeaker 80NNP2;Printer Z48Q5Z
+Can you tell me if there are free front ports on the network socket [R0V0JYDX]? | Yes
+What are the dimensions of room [R 188]? | 45.208 m²
+Which network outlet is the printer [EJ268P] plugged into? | CQH0NRFX
+Which phones are part of the network via switch [DQ692ODNQEJH]? | PYRPKC
+Which network ports in room [R 019] are still available? | TCS1TA2A
+Are any printers connected to the server [UMLOSC]? | Printer OLLZ23
+Which computers are available in room [R 043]? | J8EJX5
+Tell me which employee the camera [UXCWR7] is assigned to. | Joshua Williams
+Are there any available network sockets ports in room [R 236]? | 3CRF2WH3;OL2FKZX4
+Through which connections are switch [AO32JGMFGFM4] and switch Z3ETW9VM29GG linked? | Switch AO32JGMFGFM4 -> PatchPanel PI2ODRCUGQCY5Z -> Switch Z3ETW9VM29GG
+What is the connection between PC [ULHA16] and printer JEJXZG? | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer JEJXZG
+I need to know the number of rear ports on the network socket [CWZ5T318]. | 2
+What devices are linked to the patch panel [6S0C9NPRZB6KQO]? | PC VT9I2N;Loudspeaker DPBE62;Camera 5FK895;Printer 5RBM3F;Loudspeaker WNQ0KL;Loudspeaker 5F4NGC;Phone SINRRR
+Can you tell me how switch [OQ3H1ABDKKQS] and switch IEM2QDZUSP0S are connected? | Switch OQ3H1ABDKKQS -> PatchPanel 7GURC3SC6SMTQC -> Switch IEM2QDZUSP0S
+Are there available front ports on the network socket [OGNHHF3V]? | Yes
+What is the recorded height of the network socket [TCS1TA2A]? | 190.63 cm
+Which devices are affected by the failure of switch [74XT2VSGIMH7]? | Printer F1RMN7;Loudspeaker BGVQMG
+I need to know the number of rear ports on the network socket [PJFBE0LO]. | 2
+In which department can I find [Joshua Nelson]? | Information Technology
+What paper formats can I use with the [IJLS0M] printer? | Legal
+Which devices would be affected if the patch panel [H4VQHNQGKJVRI0] were disconnected? | Camera WEWTY7;PC 1EYPEJ;Printer UX5NFQ
+Through which switch does the PC [ARN5GX] access the network? | ZS9AS1E2V4AA
+How much does the PC [VQWEHF] weigh? | 18
+Where is [B6] printing available? | R 037;R 109;R 218;R 096;R 149;R 186
+Which PCs does the switch [Y13WZDW5WEGS] have access to? | QIP3XZ
+I need to find the network socket of [Jason Brown]'s PC. Which one is it? | TVSWJ7HC
+Which department does [Edward Morris] currently work in? | Sales
+Which department is [Deborah Turner] a member of? | Sales
+What patch panels would be affected if the switch [TP5Q7P531ANI] fails? | K0BGVXE3F6HEYH;CQHSVQGL8BGWZB
+Which links are involved in the connection between PC [HNPGLH] and PC 7UVCRD? | PC HNPGLH -> NetworkSocket F402CEQG -> PC 7UVCRD
+I need to renovate room [R 170]. What is its floor area? | 56.491 m²
+Can you tell me which switch the network socket [N2V5CF9H] is connected to? | JVFXB88LVEBO
+How many kilograms does the PC [KURBLZ] weigh? | 8
+Can you tell me which devices are connected to the patch panel [9L89CROHBFFHO5]? | Phone L8UB7O;PC UOUNBF;Telefax Y2LG05;PC FP5YLZ;Loudspeaker 4U341U;Camera DUQDLB
+Which patch panel handles the connection of network socket [D8EOCCPQ]? | RAHO4ZA81SA5RS
+Is the phone [U4DHKZ] equipped with a built-in speaker? | Yes
+Which outlet is [Angela Mitchell]'s PC connected to? | 62210LZ4
+Which devices would go offline if the switch [IC73EQPKUU8K] stopped working? | PC KQHYZH;Telefax N4RDDS;Loudspeaker 05S8N9;Telefax ASQJNI;Printer 4AQV3B;Telefax T3ZMCN;Telefax F7U5RD
+Where is the pc [DNYV62] located? | R 144
+Which devices lose their connection if the patch panel [L9SWN26UN4CL34] fails? | PC 6DMN7N;Phone NJ92J1;Loudspeaker 80NNP2;Printer Z48Q5Z
+I need to know which devices run through the switch [3PC7LSR60KCU]. | Printer F1RMN7;Loudspeaker BGVQMG
+How many back-side ports does the network socket [ABQC6BXK] offer? | 2
+How many rear connections does the network socket [GKTD6F4N] have? | 2
+I need to renovate room [R 209]. What is its floor area? | 192.664 m²
+Which team does [Jeffrey Rivera] belong to? | Compliance
+What connection links PC [2M7QPW] to printer 9YNMPD? | PC 2M7QPW -> NetworkSocket 8JEW57VG -> PatchPanel WRAPL6I66SD7N1 -> NetworkSocket VIU742ZW -> Printer 9YNMPD
+Does the phone [16BP1Q] have a built-in speaker? | Yes
+I need to know which devices run through the network socket [B8NI6EIL]. | Telefax 6EXYEN
+Which devices are connected to the patch panel [F51R5182ZL9JY6]? | Loudspeaker E8HYBF;PC XR7X7F
+How much does the PC [Q5JP5R] weigh? | 18
+What is the maximum resolution for the monitor I'm connecting to the PC [0SBUFC]? | 1366x768
+Which paths connect switch [1FZC2M0PX9KL] to switch 9W9EE6P4CJGX? | Switch 1FZC2M0PX9KL -> PatchPanel XHYOZXKP7QRFWC -> Switch 9W9EE6P4CJGX
+Which network sockets in room [R 068] have free ports? | NAIUJRLH
+Which phones are accessible from the PC [DAUWEG]? | Phone U4DHKZ
+In what room can I find the telefax [S6ZAOQ]? | R 085
+Which network sockets in room [R 008] can I use? | M34WRE61
+What is the recorded height of the network socket [XUGFZ06M]? | 65.5 cm
+Which person is the pc [TKA8WX] registered to? | Kevin Morris
+Can you tell me where the loudspeaker [CDE98N] is located? | R 154
+Which network switch does socket [2HP2GZH4] connect to? | E4SCFAZ1HEUG
+Which network sockets in room [R 037] have free ports? | EFAJWXT0
+Which paths connect switch [K53XCPAKN5ZT] to switch FNYCTN4CWY83? | Switch K53XCPAKN5ZT -> PatchPanel 6RI6QA7D35BC8R -> Switch FNYCTN4CWY83
+What is the mass of the PC [QIP3XZ]? | 19
+Which devices depend on the patch panel [TF7N9SHHPPNSZS] for their network connection? | Printer K00U0V
+Can I connect more cables to the front of network socket [BARVCQOQ]? | Yes
+Which network port is the printer [6O9TG2] patched into? | YPW2DH3N
+Which uplinks connect switch [DOYQT6DVKERU] to switch MUIQVXZNL3SO? | Switch DOYQT6DVKERU -> PatchPanel NOTQZRIQBEHKL1 -> Switch MUIQVXZNL3SO
+How many and which phones are connected to the PC [LO2CPR]? | Phone 9UL8OF
+I need to trace the connection from PC [W7H847] to printer SFB690. What is the path? | PC W7H847 -> NetworkSocket 73F6VHKW -> PatchPanel ZSDPOO6IOBSGAT -> NetworkSocket ZZ17YLH6 -> Printer SFB690
+What is the highest screen resolution I can use with the PC [6DD4LM]? | 1366x768
+Which devices are patched through the patch panel [MZT0M42P6V6CKX]? | Loudspeaker ZLZVF4;Printer ZDI6U9;PC 7MCMGX;Camera CU545R
+I need a PC in room [R 073]. Which ones are there? | XADD8H
+In which room is a [A3, A4, B3] printer available? | R 159;R 063;R 101;R 102;R 070;R 220;R 176
+Which patch panels are patched into the switch [5WS7V80UUX9D]? | ZDL2JG4WH8HW29
+Are any phones connected to the switch [UUN5FURCBB0G]? | D4DPM4;SIUZPV
+Which devices lose their connection if the [ZVX8LH25] socket fails? | PC ZYN9Z7;PC Y16C0O;Phone 20OWCC
+Which devices lose their connection when the network socket [Y0NQYH7C] is disconnected? | Telefax IGLSBQ;Printer 6CI3O0;Phone 9Y8EC9;Telefax DMMCM6
+Which patch panels are patched into the switch [IEM2QDZUSP0S]? | 7GURC3SC6SMTQC;L9397LHCTW78VI;7QDPO540XOIBE7
+Which paper dimensions does the [DFSE2U] printer support? | A5
+How many and which PCs are connected to the switch [Z9Y98AXQCOH9]? | AV6LLY;2A8KVN
+Which switch is the network socket [4QZEQF03] connected to? | UUN5FURCBB0G
+Which devices are connected to the network via the switch [JVFXB88LVEBO]? | Printer 00MIAL;Telefax F0GZMO;Loudspeaker FXNR28;Phone 0Z5O0K
+What room is the printer [GRL8TL] in? | R 245
+What network socket does the PC of [Stephanie Peterson] use? | C0HG0BWN
+Which devices would go offline if the patch panel [GVI019CB8X4NXL] stopped working? | Loudspeaker 5JF893;Telefax JCR7AR
+Which employee is responsible for the loudspeaker [378UBK]? | David Kelly
+Which links are involved in the connection between PC [KURBLZ] and printer J1YPNP? | PC KURBLZ -> NetworkSocket WP8JRH0J -> PatchPanel H6KCZ7OCED5FDD -> NetworkSocket RPHPNKYN -> Printer J1YPNP
+What PCs can I find in room [R 174]? | PQ6ZAZ
+What connection links PC [W7H847] to printer PO1PK9? | PC W7H847 -> NetworkSocket 73F6VHKW -> PatchPanel ZSDPOO6IOBSGAT -> NetworkSocket ZZ17YLH6 -> Printer PO1PK9
+What is the wattage of the printer [DFSE2U]? | 84
+Is there a built-in speaker on the phone [Q83RA5]? | No
+Tell me the signal path from PC [2M7QPW] to printer TSLYTU. | PC 2M7QPW -> NetworkSocket 8JEW57VG -> PatchPanel WRAPL6I66SD7N1 -> NetworkSocket 0R2E7TW2 -> Printer TSLYTU
+Can you tell me which switch the PC [94GGAT] is connected to? | 80A1GVVDPDX2;VN13CKH57WY8
+How many rear ports does the socket [7PWK7XD5] have? | 2
+I need to call [Jacob Evans]. What is their number? | (797) 243-5969
+What is the maximum resolution of [VQWEHF]? | 1280x720
+Which switch can I access via the socket [BY2O9H0L]? | 6ZZN8PEOJ2GP
+Which switch does the connection from network socket [2OIXA4NC] lead to? | ZN5JBQKDHHGI
+What is the total number of floors in [NYACBYBM]? | 4
+What screen resolution does [7MCMGX] support? | 1366x768
+Tell me which employee the phone [5U7NQZ] is assigned to. | Thomas Roberts
+What is the connection between switch [3PC7LSR60KCU] and switch UWIDRJK6U4Z9? | Switch 3PC7LSR60KCU -> PatchPanel TCPZLIMRUGIL8Z -> Switch UWIDRJK6U4Z9
+Which PCs does the switch [9NTTRH80JT38] have access to? | 8NMOPG;KURBLZ
+Does [BWYLZ5] support hands-free calling? | No
+Which devices would be affected if I disconnect the switch [C3IO4SOEIC63]? | Telefax U2ILTE;PC LO2CPR;Phone 9UL8OF
+What patch panels are linked to the switch [EGBJ0I4LWP3L]? | 4HKOH4TII6SCIL
+What number can I call to reach [Kevin Perez]? | (603) 675-6021
+What is the recorded height of the network socket [I34NVKKB]? | 155.31 cm
+Which network sockets in room [R 081] have free ports? | 420WNVGW;II4TCTFL
+Which devices lose their connection if the switch [KMFAN8OANQ45] fails? | PC CBA04L
+How high is the network socket [3MZ2G1KI] hanging? | 82.76 cm
+What department is [Dorothy Miller] assigned to? | Research & Development
+What size is specified for the room [R 183]? | 12.802 m²
+Which network socket is [Kathleen Gonzalez]'s PC connected to the network through? | 8CVC5ZVX
+Tell me the signal path from PC [C1PO9Q] to PC ULHA16. | PC C1PO9Q -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket RRUBLZ77 -> PC ULHA16
+How high can the resolution go on the PC [ADNKAF]? | 1920x1080
+Are any front ports on the socket [F402CEQG] currently unused? | No
+Where in the organization does [Emma Jackson] work? | Human Resources
+Which network port is the printer [DFSE2U] patched into? | 5IKOPZAA
+Does the socket [5KRWLGH0] have unoccupied front ports? | No
+What department is [Brenda Smith] assigned to? | Customer Support
+What is the highest resolution supported by [2M7QPW]? | 2560x1440
+Can you tell me which switch the network socket [3EXFFHNJ] is connected to? | AW33353K69GI
+Which employee does the telefax [L61TTU] belong to? | John Ward
+Which patch panels depend on the switch [XNBM28FEY57Y]? | CSZ1K34CUWZ7JX;BESYL0HVZTHT70;OAOZ6GVO8DFM04;JAGDTNX15XIXRC;UFU4CF0J4F64PE
+What computers are located in room [R 081]? | VT9I2N
+How do I contact [Dorothy Walker] by phone? | (391) 302-8636
+How many kilograms does the PC [F00YHB] weigh? | 9
+Which outlet is [Brenda Martin]'s PC connected to? | 9S6ZUTGV
+I need to know which devices are connected to the patch panel [ZDL2JG4WH8HW29]. | Telefax C9K4YS;Telefax 2587EF;Loudspeaker T4FO8I;Loudspeaker IUOQ1Q
+Which switch can I access via the socket [39LIEC4O]? | 6ZZN8PEOJ2GP
+Which devices depend on the network socket [ETXRKXGF] for their network connection? | Loudspeaker 5F4NGC
+Can you tell me which patch panels are connected to the switch [F57K894KNL8T]? | P8YDES3LC8MTWJ;FMXALEZH43JZCD;Z8EGDEN5H4HPTI;E1L6F5Q070BSRR;JO5JL20XHAN6L4
+What network socket does the PC of [Emma Jackson] use? | YUQCMK4T
+Through which components does the connection from PC [5FV421] to PC K1QEKQ run? | PC 5FV421 -> NetworkSocket TVSWJ7HC -> PC K1QEKQ
+Which devices would go offline if the network socket [3SIDDS78] stopped working? | Telefax LJWAOL
+Which patch panel receives the connection from network socket [EZ4M69IA]? | 5KQJSRVSH62LMS
+What is the maximum resolution for the monitor I'm connecting to the PC [S910I2]? | 1366x768
+Which devices lose their connection if the patch panel [XSLKLB7OCPJT1A] fails? | Loudspeaker MI7U14;Printer 13PJX6
+Which front ports of the network socket [WF7JTBSL] are not in use? | No
+What is the network path from PC [DAUWEG] to printer JEJXZG? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer JEJXZG
+Which paper formats are available on the [TLV309] printer? | Panoramic 12x36
+Are there any free front ports on socket [OK9GPNU6]? | Yes
+What is the network socket that the printer [2X735B] is wired to? | PHMAL4PM
+What is the area of room [R 087]? | 133.039 m²
+Can you tell me how many rear ports the network socket [MDED1VV8] has? | 2
+Where in the organization does [Nicholas Flores] work? | Research & Development
+Tell me which employee the printer [2X735B] is assigned to. | Shirley Rivera
+What is the connection between PC [IBS18Z] and printer BWT6FZ? | PC IBS18Z -> NetworkSocket PML16G0E -> PatchPanel OXFRW8CMZFIAVE -> NetworkSocket HNA1MWS8 -> Printer BWT6FZ
+What is the rear port count of the network socket [7MYYS2IX]? | 2
+Can you tell me how to reach [George Evans] by phone? | (311) 648-2126
+What paper formats can I use with the [ND16V5] printer? | 10x15
+Tell me the signal path from PC [RAQGZS] to PC 5FV421. | PC RAQGZS -> NetworkSocket 7H6SD3DR -> PatchPanel QFH5CZBFRC902D -> NetworkSocket TVSWJ7HC -> PC 5FV421
+Which department does [Brenda Howard] currently work in? | Finance
+Which phone number is listed for [Richard Nguyen]? | (793) 790-8283
+How much energy does the printer [6WOTE6] consume? | 720
+Which department is [Richard Jackson] a member of? | Engineering
+What room is the pc [YUC0CA] in? | R 094
+How much power does printer [ZDI6U9] use? | 497
+In what room can I find the printer [Z48Q5Z]? | R 077
+Does [ZVCZTD] support hands-free calling? | Yes
+What resolution can the PC [YUPN5A] handle? | 1280x720
+At what height is the network socket [DNR6R4GR] mounted? | 131.17 cm
+At what height is the network socket [NAIUJRLH] located? | 187.03 cm
+I need to know which devices are connected to the patch panel [5519BH2AK2IT57]. | Phone 28F2Z4;Printer IJLS0M
+Tell me the signal path from PC [ULHA16] to PC HML8ZO. | PC ULHA16 -> NetworkSocket RRUBLZ77 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> PC HML8ZO
+Which route does the network traffic take from PC [S910I2] to PC 9BG14F? | PC S910I2 -> NetworkSocket J6HOE07Z -> PC 9BG14F
+Are there free network socket ports in room [R 091]? | 7PWK7XD5
+Are any PCs connected to the switch [VN13CKH57WY8]? | 94GGAT
+Which switch handles the connection of network socket [VEC1XZ7D]? | 1ZF9W23F7P3C
+What computers can connect to the server [WU614Q]? | PC ARN5GX
+What is the patch panel that network socket [IESF5BXP] is wired to? | 9VRBDWX0RD6Q3M
+To which department does employee [Linda Bailey] belong? | Product Management
+What is the power consumption of the printer [4GD93C]? | 1277
+What's the weight of [Y9SLOO]? | 3
+Which switch does the connection from PC [RSEACL] go through? | LCPD4E3SKSGK
+Which devices are routed through the switch [5WS7V80UUX9D]? | Telefax C9K4YS;Telefax 2587EF;Loudspeaker T4FO8I;Loudspeaker IUOQ1Q
+What devices are linked to the patch panel [9PG9VPH4438REP]? | Phone TOS5HN;Loudspeaker CUB6S6
+Tell me the signal path from PC [XN53ML] to PC YUPN5A. | PC XN53ML -> NetworkSocket HK45DUTD -> PatchPanel KDGCA3YEVBJD2Q -> NetworkSocket J542XVEU -> PC YUPN5A
+Which network outlet is the printer [J28GJW] plugged into? | TI1OUG8W
+I need to find the patch panel for network socket [DYU8DPOE]. Which one is it? | 6G7S242ZL76W3M
+Are any PCs connected to the switch [IEM2QDZUSP0S]? | ADNKAF;ARLALB
+Which outlet is [Nicholas Gomez]'s PC connected to? | UIBUIO36;OKOO75S7
+How much electrical power does the printer [K00U0V] draw? | 1399
+The room [R 111] needs new carpeting. How many square meters of carpet do I need to order? | 187.315 m²
+How many and which PCs can connect to the server [QN49W4]? | PC PWTMMG;PC B9FMBJ
+Which PCs are connected to the switch [ZN5JBQKDHHGI]? | 7UVCRD;F00YHB;5NBWMH;HNPGLH;4BHWTA;5K5TFD
+Who does the loudspeaker [I4GV3M] belong to? | Donald Torres
+Where is it possible to print in [A3] format? | R 044;R 077;R 096;R 203;R 059;R 233;R 112
+I need a free network socket port in room [R 142]. Which ones have available front ports? | JYSBNKYV;Y1OFS5JX
+What height is the network socket [0673Z4IQ] installed at? | 192.77 cm
+What computers are connected to the switch [XE7ZUWVJ0CZL]? | HZJTA9
+Which phones are wired to the switch [80A1GVVDPDX2]? | 7UQ8L1;VOANRZ;MLKKHA
+Are any PCs connected to the switch [DQ692ODNQEJH]? | VQWEHF
+What is the floor area of room [R 224]? | 115.337 m²
+Through which phones can the switch [EJ6WSLF609L3] be reached? | 5J57ZL
+Which network sockets in room [R 229] have free ports? | NAA0BY1K
+In which room has the camera [DFMVGI] been installed? | R 102
+At what height is the network socket [TJRG9TJI] mounted? | 77.22 cm
+Which patch panel does the connection from socket [JTYJL5MZ] go through? | 5J4ZP7HTRXW8FT
+Can I use the [QOVYNH] without holding it to my ear? | No
+What network socket does the printer [2CLCR6] use? | M9Z4NNFB
+In which room is the phone [28F2Z4] located? | R 099
+What is the resolution limit of the PC [KQHYZH]? | 1920x1080
+Which employee is responsible for the camera [QSTKU3]? | Lisa Brown
+Are there any free front ports on socket [7GI5KAKA]? | Yes
+Where is the camera [35XBBN] situated? | R 087
+What is the mounting height of the network socket [ISYDNEU2]? | 30.38 cm
+Which employee is responsible for the loudspeaker [72IQOW]? | Paul Wright
+How much floor space does room [R 094] have? | 177.35 m²
+Which computers are available in room [R 173]? | VQWEHF
+What patch panels would be affected if the switch [74XT2VSGIMH7] fails? | W05UCPBG3L489X;TCPZLIMRUGIL8Z;DYVO8MZ02Q6WFG
+What is the highest resolution supported by [RAQGZS]? | 1600x900
+How can I reach [Thomas Ramirez]? | (517) 551-9214
+What's the weight of [DAUWEG]? | 10
+Which devices are routed through the switch [ZS9AS1E2V4AA]? | PC ARN5GX;Telefax UHJMBE;Printer OTAO9Z;Printer BIVOPD;Printer 60V48L
+Which patch panels are on the other end of the switch [E6725C7MN3XW]? | 9L89CROHBFFHO5;BNWT9XDVNLSR7D
+What is the floor area of room [R 028]? | 83.253 m²
+How many and which PCs are located in room [R 003]? | XN53ML
+What is the network path from switch [AO32JGMFGFM4] to switch CALZI99UPKNF? | Switch AO32JGMFGFM4 -> PatchPanel 6AIPU14FDXL3GT -> Switch CALZI99UPKNF
+How many back-side ports does the network socket [7H6SD3DR] offer? | 2
+How are PC [ARN5GX] and printer BIVOPD connected to each other? | PC ARN5GX -> NetworkSocket C19ALSOK -> PatchPanel 6G7S242ZL76W3M -> NetworkSocket DYU8DPOE -> Printer BIVOPD
+Which network ports in room [R 015] are still available? | 4WM7EKED
+Which computers can I find in room [R 118]? | ADNKAF
+Can you tell me which devices are connected via the switch [IEM2QDZUSP0S]? | PC ARLALB;PC ADNKAF;Phone BSCM4D;Printer Y7I54P;Loudspeaker 7T7M5V
+Which PCs are patched into the switch [3ROVN69DBN21]? | 7MCMGX;W7H847;Q5JP5R;2M7QPW
+Which printers have a connection to the server [HNH5GF]? | Printer VCXO5M;Printer J28GJW
+Which department does [Richard Morgan] belong to? | Public Relations
+Can you tell me which devices are connected via the switch [DQ692ODNQEJH]? | PC VQWEHF;Phone PYRPKC
+What's the phone number of [Elizabeth Carter]? | (973) 802-4070
+Which cameras communicate with the PC [ARLALB]? | Camera HCNGIK
+Which devices depend on the network socket [QEPSQ8Q0] for their network connection? | Loudspeaker 10F98V;PC 6IJRSK
+Does the [1ITP80] support a built-in loudspeaker? | No
+Who is the owner of the phone [MW1ISM]? | Dorothy Carter
+In which room is a [A6] printer available? | R 225;R 091;R 213;R 084;R 218
+How heavy is [2M7QPW]? | 4
+Through which switch does the network socket [OWLH6KHU] operate? | 0MEDD3J7H16F
+What does the PC [0SBUFC] weigh? | 2
+What is the area of room [R 076]? | 88.815 m²
+How far from the floor is the network socket [DUCSJV2H] mounted? | 179.73 cm
+Which patch panels would go offline if the switch [C3IO4SOEIC63] stopped working? | H3C2LOTDEYJRFQ
+How can I reach [Sandra Edwards]? | (703) 747-5971
+Are any phones connected to the switch [K53XCPAKN5ZT]? | RV5FB8;9Y8EC9
+Which devices use the patch panel [08YAJBPOH1XA63] for their network connectivity? | PC FIF0EJ
+Which links are involved in the connection between PC [DAUWEG] and printer 6O9TG2? | PC DAUWEG -> NetworkSocket 1Z605TI1 -> PatchPanel YG9UYGEOKH5M9B -> NetworkSocket YPW2DH3N -> Printer 6O9TG2
+Can you tell me who the printer [N15TTP] is assigned to? | Timothy Adams
+Which patch panel does network socket [XEZN1IZ9] connect to? | CUJOCGC5L9T5R8
+To which PCs is the switch [OQ3H1ABDKKQS] connected? | ARLALB;9BG14F;69ZHLP;S910I2;ADNKAF
+What is the switch that the PC [2A8KVN] is connected to? | Z9Y98AXQCOH9
+Which patch panels are on the other end of the switch [CALZI99UPKNF]? | GVI019CB8X4NXL;5DGHO8YQMRQ88A;PI2ODRCUGQCY5Z;6AIPU14FDXL3GT
+How much floor space does room [R 241] have? | 31.189 m²
+Which devices are linked to the network through patch panel [6RI6QA7D35BC8R]? | Telefax IGLSBQ;Printer 6CI3O0;Phone 9Y8EC9;Telefax DMMCM6
+How can I reach [Jason Jones]? | (852) 820-4322
+At what wall height is the network socket [J3SG7YSW] fixed? | 198.05 cm
+In which room has the loudspeaker [W5UO1L] been installed? | R 186
+Can you tell me which network sockets have free front ports in room [R 040]? | K3XK6NBS;ZRQLM7VP
+I need a PC in room [R 156]. Which ones are there? | XDDGY3
+Can you tell me which department [Stephen Torres] is in? | Research & Development
+How are PC [ARN5GX] and printer OTAO9Z connected to each other? | PC ARN5GX -> NetworkSocket C19ALSOK -> Printer OTAO9Z
+Can you tell me which network sockets have free front ports in room [R 215]? | NAUEXACY
+Which devices would go offline if the patch panel [IQIN7T6KMSJYWN] stopped working? | Camera UXCWR7;Printer YJW8LZ;Telefax XA3LPG;Camera 6PBZSL;Loudspeaker MAWLIB;Loudspeaker GFKDBY
+Is there a free network socket port available in room [R 033]? | 9E9SGP9A;A0A4GWYQ
+What is the highest resolution supported by [DAUWEG]? | 1600x900
+Which phones are connected to the switch [1FZC2M0PX9KL]? | IUY4ZH;ZLGRJ4;0O640D

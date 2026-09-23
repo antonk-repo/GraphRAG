@@ -163,7 +163,7 @@ if __name__ == '__main__':
             f.write('[load-WebCWQ]'+checkpoint+ '\n')
     
     best_h1 = 0
-    for epoch in range(40):
+    for epoch in range(60):
         evaluate = epoch % 1 == 0
         for i in range(len(loaders)):
             loader = loaders[i]
@@ -177,7 +177,8 @@ if __name__ == '__main__':
         if dataset != 'WebCWQ':
             if h1 > best_h1:
                 dataset = dataset.replace('/','-')
-                model.get_path(mode='test', filepath=dataset + '-path.txt')     
+                #beim training keine pfadgenerierung
+                #model.get_path(mode='test', filepath=dataset + '-path.txt')     
         else:
             if epoch == 19:
                 model.save_model(dataset, out_str=f'hit@1:{h1}')

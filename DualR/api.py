@@ -30,7 +30,10 @@ class Params:
     pass
 
 dataset = "InfoCable2"
-checkpoint_path = "./"+dataset+"_saved_model.pt"
+#checkpoint_path = "./"+dataset+"_saved_model.pt"
+checkpoint_path = "./InfoCable2_saved_model_160epochs_6layers_10cand_15_08.pt"
+
+
 
 BASE_DIR = Path(__file__).resolve().parent
 os.chdir(BASE_DIR / "explore")
@@ -70,7 +73,7 @@ async def chat(message: ChatInput):
     # model.visual_path
     topic_entity_id, topic_entity_name = loader.get_topic_entity_id(message.message)
     print("Topic entity id:", topic_entity_id)
-    print("Topic entity name:", topic_entity_name)
+    print("Topic entity name reversed:", loader.id2entity[topic_entity_id])
     question_emb = qa_engine.encode(message.message)
 
     results = model.visual_path(
@@ -82,7 +85,7 @@ async def chat(message: ChatInput):
         )
     print("Results:", results)
     
-    answer, context_reference = main(ollama_model="gemma3:27b",results =results, topic_entity=topic_entity_name, question=message.message, top_k_candidates=10)
+    answer, context_reference = main(ollama_model="gemma3:27b",results =results, topic_entity=topic_entity_name, question=message.message, top_k_candidates=8)
 
 
     
@@ -92,4 +95,4 @@ async def chat(message: ChatInput):
     }
 
 if __name__ == "__main__":
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="127.0.0.1", port=8002)

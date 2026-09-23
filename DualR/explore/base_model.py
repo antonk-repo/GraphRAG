@@ -175,10 +175,8 @@ class BaseModel(object):
             'state_dict': self.model.state_dict(),
             'params': vars(params)  
         }, dataset + '_saved_model.pt')
-    """
-    def load_model(self, model_name='_saved_model.pt'):
-        self.model.load_state_dict(torch.load(model_name))
-    """
+
+
 
 
     def load_model(self, model_name):

@@ -2,7 +2,7 @@ import requests
 
 
 class OllamaLLM:
-    def __init__(self, ollama_url: str, model="gemma3:27b"):
+    def __init__(self, ollama_url: str, model="gemma4:27b"):
         self.ollama_url = ollama_url
         self.model = model
 

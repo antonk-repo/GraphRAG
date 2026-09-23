@@ -403,7 +403,24 @@ class DataLoader:
 
    
         if entity_name not in self.entity2id:
-            raise ValueError(f"Topic-Entity nicht gefunden: {entity_name}")
+            print("component names detected")
+            for item in self.entity2id:
+                if entity_name in item:
+                    return self.entity2id[item], item
+
         return self.entity2id[entity_name], entity_name
+    
+
+    def get_topic_entity_id_comp(self, question_text):
+        
+        match = re.search(r'\[([^]]+)\]', question_text)
+        if not match:
+            raise ValueError(f"Keine Topic-Entity in eckigen Klammern gefunden: {question_text}")
+        
+        for i in (self.fact_triple):
+            if i[1].contains(match):
+                return i[1] 
+
+        print("String konnte nicht zugeordnet werden")
 
 

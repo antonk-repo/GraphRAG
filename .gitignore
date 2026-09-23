@@ -7,3 +7,7 @@ __pycache__/
 *.pyc
 text2cypher/question_answering/unsloth_compiled_cache/
 Tog-2/__pycache__
+DualR/explore/InfoCable2_saved_model_180epochs_6layers_8cand.pt
+DualR/explore/InfoCable2_saved_model_20epochs_8layers_6cand.pt
+DualR/explore/InfoCable2_saved_model_80_epochs_6_cand_8layer.pt
+DualR/explore/InfoCable2_saved_model_for_test2_10_cand_6_layer_40epochs.pt

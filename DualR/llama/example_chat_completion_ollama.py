@@ -56,14 +56,14 @@ def load_results(results, qid=0,):
 
 def main(
         
-    ollama_model: str = "llama3",
+    ollama_model: str = "gemma3:27b",
     temperature: float = 0.0,
     top_p: float = 0.9,
     dataset: str = 'InfoCable2',
     results: List[Dict[str, Any]] = None,
     topic_entity: str = None,
     question: str = None,
-    top_k_candidates: int = 3,
+    top_k_candidates: int = 8,
 
 ):
     """
