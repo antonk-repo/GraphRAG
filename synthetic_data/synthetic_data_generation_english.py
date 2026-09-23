@@ -246,3 +246,15 @@ class SyntheticDataGenerator:
 
         with open(f"{self.output_path}/edge_data.json", "w", encoding="utf-8") as f:
             json.dump(connections, f, indent=4)
+
+
+
+if __name__ == "__main__":
+    cfg = Config(
+        data_path="./synthetic_data/generated",
+        neo4j_yaml="config/default.neo4j.yaml"
+    )
+
+    SyntheticDataGenerator(
+        config=cfg
+    ).run()

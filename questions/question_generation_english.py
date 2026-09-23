@@ -57,14 +57,21 @@ class QuestionGenerator:
         print(f"Generated {len(questions)} questions. ")
 
         if self.gnn_training:
-            test_split = int(0.2 * len(questions))   # 20% for testing
-            with open(f"{self.config.DATA_PATH}/qa_test.txt", "w", encoding="utf-8") as f_test:
-                for question in questions[:test_split]:
-                    f_test.write(question + "\n")
+            train_split = int(0.8 * len(questions))   # 20% for testing
+            dev_split = int(train_split * 0.9)              # 10% des trainings für dev
 
+            with open(f"{self.config.DATA_PATH}/qa_test.txt", "w", encoding="utf-8") as f_test:
+                for question in questions[train_split:]:
+                    f_test.write(question + "\n")
+            
             with open(f"{self.config.DATA_PATH}/qa_train.txt", "w", encoding="utf-8") as f_train:
-                for question in questions[test_split:]:
+                for question in questions[:dev_split]:
                     f_train.write(question + "\n")
+            
+            with open(f"{self.config.DATA_PATH}/qa_dev.txt", "w", encoding="utf-8") as f_dev:
+                for question in questions[dev_split:train_split]:
+                    f_dev.write(question + "\n")
+            
         else:
             with open(f"{self.config.DATA_PATH}/qa_eval.txt", "w", encoding="utf-8") as f:
                 for question in questions:

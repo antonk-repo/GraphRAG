@@ -45,10 +45,10 @@ class Neo4jImporter:
             self.create_indices()
 
     def get_data(self) -> tuple[list[dict], list[tuple[int, int]]]:
-        with open(f"{self.config.DATA_PATH}/node_data.json", "r", encoding="utf-8") as f:
+        with open(f"data/generated/node_data.json", "r", encoding="utf-8") as f:
             node_data = json.load(f)
 
-        with open(f"{self.config.DATA_PATH}/edge_data.json", "r", encoding="utf-8") as f:
+        with open(f"data/generated/edge_data.json", "r", encoding="utf-8") as f:
             edge_data = json.load(f)
 
         return node_data, edge_data

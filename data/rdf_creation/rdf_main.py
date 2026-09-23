@@ -246,10 +246,15 @@ class RDF_Graph():
                     triple_list.append((subject, relation, value))
 
         if output_file:
+            if component_names:
+                with open("./data/generated/kb_component_names.txt", "w", encoding="utf-8") as f:
+                    for s,p,o in triple_list:
+                        f.write(f"{s} | {p} | {o}\n")
 
-            with open("./data/generated/Triple_Component_Names.txt", "w", encoding="utf-8") as f:
-                for s,p,o in triple_list:
-                    f.write(f"{s} | {p} | {o}\n")
+            else:
+                with open("./data/generated/kb.txt", "w", encoding="utf-8") as f:
+                    for s,p,o in triple_list:
+                        f.write(f"{s} | {p} | {o}\n")
         
             return triple_list
 
