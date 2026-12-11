@@ -141,7 +141,7 @@ class BaseModel(object):
 
         out_str = '[VAL] H@1:%.4f H@10:%.4f\t[TEST] H@1:%.4f \t[TIME] train:%.4f inference:%.4f\n'%( v_h1, v_h10, t_h1, self.t_time, i_time)
 
-        return t_h1, out_str
+        return v_h1, out_str
 
 
     def softmax(self, x):

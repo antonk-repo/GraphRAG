@@ -51,9 +51,10 @@ def run_ollama(gold_answer, predicted_answer, question):
                                 
     response = requests.post("http://host.docker.internal:11434/api/generate", json = {
 
-        "model" : "gemma3:27b ",
+        "model" : "gemma3:27b",
         "prompt" : prompt,
-        "stream": False
+        "stream": False,
+        "options": {"temperature": 0}
     })
     match = re.search(r'"rating"\s*:\s*([024])', response.json()["response"])
     return int(match.group(1)) if match else -1

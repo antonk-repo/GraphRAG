@@ -1,4 +1,4 @@
-from .preprocess_edge_node import preprocessing, rebuild_edge_json_file
+from .utils import preprocessing, rebuild_edge_json_file
 from rdflib import URIRef, Graph, Namespace, Literal
 import json
 import re
@@ -14,35 +14,27 @@ from config import Config
 
 RELATION_MAP = {
 
-    # ===== BASIC =====
     "Id": "HAS_ID",
     "Name": "HAS_NAME",
     "Component type": "HAS_COMPONENT_TYPE",
 
-    # ===== ENTITY-TO-ENTITY RELATIONS =====
     "Room": "IS_IN_ROOM",
     "Employee": "ASSIGNED_TO_EMPLOYEE",
     "Building": "IS_IN_BUILDING",
-
-    # ===== NETWORK SOCKET =====
     "Height in cm": "HAS_HEIGHT_CM",
     "Rear ports": "HAS_REAR_PORTS",
     "Occupied rear ports": "HAS_OCCUPIED_REAR_PORTS",
     "Front ports": "HAS_FRONT_PORTS",
     "Occupied front ports": "HAS_OCCUPIED_FRONT_PORTS",
     "Free user ports": "HAS_FREE_USER_PORTS",
-
-    # ===== ROOM =====
     "Floor": "IS_ON_FLOOR",
     "Type of use": "HAS_USAGE_TYPE",
     "Area": "HAS_AREA_SQM",
 
-    # ===== BUILDING =====
     "Location": "HAS_LOCATION",
     "Street": "HAS_STREET",
     "Floors": "HAS_NUMBER_OF_FLOORS",
 
-    # ===== EMPLOYEE =====
     "First name": "HAS_FIRST_NAME",
     "Last name": "HAS_LAST_NAME",
     "Department": "BELONGS_TO_DEPARTMENT",
@@ -51,7 +43,6 @@ RELATION_MAP = {
     "Email": "HAS_EMAIL",
     "Cost center": "BELONGS_TO_COST_CENTER",
 
-    # ===== PRINTER =====
     "Format": "SUPPORTS_FORMAT",
     "Power consumption in W": "HAS_POWER_CONSUMPTION_W",
     "Languages": "SUPPORTS_PRINT_LANGUAGES",
@@ -60,10 +51,8 @@ RELATION_MAP = {
     "Type": "HAS_DEVICE_TYPE",
     "Mass in kg": "HAS_MASS_KG",
 
-    # ===== PC =====
     "Resolution": "HAS_RESOLUTION",
 
-    # ===== CAMERA =====
     "Pixel x": "HAS_PIXEL_X",
     "Pixel y": "HAS_PIXEL_Y",
     "Chip x": "HAS_CHIP_X",
@@ -77,12 +66,10 @@ RELATION_MAP = {
     "Alpha minimum": "HAS_ALPHA_MIN",
     "Alpha maximum": "HAS_ALPHA_MAX",
 
-    # ===== LOUDSPEAKER =====
     "Sound pressure level": "HAS_SOUND_PRESSURE_LEVEL",
     "Impedance": "HAS_IMPEDANCE",
     "Nominal capacity": "HAS_NOMINAL_CAPACITY",
 
-    # ===== PHONE =====
     "Data": "SUPPORTS_DATA",
     "Signal": "HAS_SIGNAL_TYPE",
     "Loudspeaker": "HAS_LOUDSPEAKER_FUNCTION",

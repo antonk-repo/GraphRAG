@@ -52,7 +52,7 @@ for item in tqdm(data):
 
     with open("T2C_response_ohne_node_schema.json", "w", encoding="utf-8") as fout:
         json.dump(results, fout, ensure_ascii=False, indent=4)
-"""
+
 
 
 url = "http://127.0.0.1:8001/chat"
@@ -112,4 +112,3 @@ for item in tqdm(data):
     with open("DualR_response_8_cand_6_layer_160epochs.json", "w", encoding="utf-8") as fout:
         json.dump(results, fout, ensure_ascii=False, indent=4)
 
-"""

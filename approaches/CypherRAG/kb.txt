@@ -12268,6 +12268,14 @@ Anthony Johnson | HAS_GENDER | m
 Anthony Johnson | HAS_PHONE_NUMBER | (515) 438-9754
 Anthony Johnson | HAS_COST_CENTER | CC-2200
 Anthony Johnson | HAS_EMAIL | Anthony.Johnson@veridan.com
+Anthony Johnson (2) | HAS_COMPONENT_TYPE | Employee
+Anthony Johnson (2) | HAS_LAST_NAME | Johnson
+Anthony Johnson (2) | HAS_FIRST_NAME | Anthony
+Anthony Johnson (2) | BELONGS_TO_DEPARTMENT | Product Management
+Anthony Johnson (2) | HAS_GENDER | d
+Anthony Johnson (2) | HAS_PHONE_NUMBER | (779) 805-8115
+Anthony Johnson (2) | HAS_COST_CENTER | CC-2200
+Anthony Johnson (2) | HAS_EMAIL | Anthony.Johnson@veridan.com
 Amanda Reed | HAS_COMPONENT_TYPE | Employee
 Amanda Reed | HAS_LAST_NAME | Reed
 Amanda Reed | HAS_FIRST_NAME | Amanda
@@ -12492,6 +12500,14 @@ Brenda Martin | HAS_GENDER | w
 Brenda Martin | HAS_PHONE_NUMBER | (962) 847-5236
 Brenda Martin | HAS_COST_CENTER | CC-2000
 Brenda Martin | HAS_EMAIL | Brenda.Martin@veridan.com
+Brenda Martin (2) | HAS_COMPONENT_TYPE | Employee
+Brenda Martin (2) | HAS_LAST_NAME | Martin
+Brenda Martin (2) | HAS_FIRST_NAME | Brenda
+Brenda Martin (2) | BELONGS_TO_DEPARTMENT | Compliance
+Brenda Martin (2) | HAS_GENDER | w
+Brenda Martin (2) | HAS_PHONE_NUMBER | (355) 281-7071
+Brenda Martin (2) | HAS_COST_CENTER | CC-2400
+Brenda Martin (2) | HAS_EMAIL | Brenda.Martin@veridan.com
 Nicholas Flores | HAS_COMPONENT_TYPE | Employee
 Nicholas Flores | HAS_LAST_NAME | Flores
 Nicholas Flores | HAS_FIRST_NAME | Nicholas
@@ -12652,6 +12668,14 @@ James Allen | HAS_GENDER | m
 James Allen | HAS_PHONE_NUMBER | (343) 248-6617
 James Allen | HAS_COST_CENTER | CC-1700
 James Allen | HAS_EMAIL | James.Allen@veridan.com
+James Allen (2) | HAS_COMPONENT_TYPE | Employee
+James Allen (2) | HAS_LAST_NAME | Allen
+James Allen (2) | HAS_FIRST_NAME | James
+James Allen (2) | BELONGS_TO_DEPARTMENT | Research & Development
+James Allen (2) | HAS_GENDER | d
+James Allen (2) | HAS_PHONE_NUMBER | (988) 708-3764
+James Allen (2) | HAS_COST_CENTER | CC-1900
+James Allen (2) | HAS_EMAIL | James.Allen@veridan.com
 Stephanie Peterson | HAS_COMPONENT_TYPE | Employee
 Stephanie Peterson | HAS_LAST_NAME | Peterson
 Stephanie Peterson | HAS_FIRST_NAME | Stephanie

@@ -9,7 +9,7 @@ class CypherRAG:
         self.cypher_llm = OllamaLLM("http://10.10.184.217:11434/api/generate", "text-to-cypher-Gemma-3-27B")
         self.generation_llm = OllamaLLM("http://10.10.184.217:11434/api/generate", "gemma3:27b")
 
-        with open("schema2.txt", "r", encoding="utf-8") as f:
+        with open("schema_ohne_comp.txt", "r", encoding="utf-8") as f:
             self.schema = f.read()
 
         self.graph_db = GraphDBConnector(

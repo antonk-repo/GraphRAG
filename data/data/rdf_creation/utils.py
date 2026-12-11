@@ -74,13 +74,7 @@ def rebuild_edges_ids_to_names(
     id_to_name: Dict[str, str],
     skip_missing: bool = True,
 ) -> Tuple[List[Tuple[str, str]], List[Tuple[str, str]]]:
-    """
-    Wandelt Kanten (id_a, id_b) -> (name_a, name_b) um.
 
-    Returns:
-      - new_edges: Liste von (name_a, name_b)
-      - missing: Liste von (id_a, id_b), bei denen mindestens ein Name fehlt
-    """
     new_edges: List[Tuple[str, str]] = []
     missing: List[Tuple[str, str]] = []
 
@@ -107,9 +101,7 @@ def rebuild_edge_json_file(
     skip_missing: bool = True,
     print_report: bool = True,
 ) -> dict:
-    """
-    End-to-end: node_data.json + edge_data.json -> edge_data_by_name.json
-    """
+
     nodes, edges = load_json(path)
 
     id_to_name = build_id_to_name(nodes)
