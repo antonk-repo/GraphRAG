@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs (nohup, run logs)
+nohup.out
+*.log
+
+# Office lock files (open Excel/Word documents)
+~$*
+
+# Secrets / local config
+.env
+*.env
+*.local.yaml
+
+# Llama weights and repo (cloned/downloaded locally, see approaches/DualR/README.md)
+approaches/DualR/llama/llama/
+approaches/DualR/llama/llama-2-*/
+approaches/DualR/llama/tokenizer.model
+
+# Generated output (see data/.gitignore)
+**/generated/
+
+# Trash / scratch folders
+**/trash/
