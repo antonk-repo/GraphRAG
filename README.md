@@ -19,7 +19,7 @@ Alle Befehle werden aus `data/` ausgeführt.
 
 ## Think-on-Graph (ToG)
 
-
+Angepasste Version von [IDEA-FinAI/ToG](https://github.com/IDEA-FinAI/ToG).
 
 ```bash
 cd approaches/TOG-1/ToG/ToG
@@ -29,6 +29,8 @@ python main_infocable.py
 Die API läuft auf Port 8001. Parameter wie Suchbreite und -tiefe stehen direkt in `build_args()` in `main_infocable.py`. Die Prompts liegen in `prompt_list.py`.
 
 ## DualR
+
+Angepasste Version von [leolouis14/DualR](https://github.com/leolouis14/DualR)
 
 Die Fragen werden vorher mit `BAAI/bge-m3` eingebettet.
 
@@ -46,7 +48,6 @@ Die Daten (Tripel und Fragen) liegen in `data/`, die Embeddings in `embedding/`.
 
 1. Neo4j starten und den Graphen mit `neo4j_import.ipynb` oder `neo4j_import_extended_information.ipynb` importieren. 
 2. `python api2.py` ausführen
-
 Welches Schema das Modell bekommt, legt `cypher_rag.py` fest. Mit `generate_schema.ipynb` kann man das Schema neu aus der Datenbank erzeugen.
 
 ## Gateway und Auswertung

@@ -2,12 +2,15 @@ from ollama_llm import OllamaLLM
 from graph_db_connector import GraphDBConnector
 from prompts import SYSTEM_INSTRUCTIONS, USER_INSTRUCTIONS
 from func_timeout import func_timeout, FunctionTimedOut
+import os
+
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 
 
 class CypherRAG:
     def __init__(self):
-        self.cypher_llm = OllamaLLM("http://10.10.184.217:11434/api/generate", "text-to-cypher-Gemma-3-27B")
-        self.generation_llm = OllamaLLM("http://10.10.184.217:11434/api/generate", "gemma3:27b")
+        self.cypher_llm = OllamaLLM(f"{OLLAMA_URL}/api/generate", "text-to-cypher-Gemma-3-27B")
+        self.generation_llm = OllamaLLM(f"{OLLAMA_URL}/api/generate", "gemma3:27b")
 
         with open("schema_ohne_comp.txt", "r", encoding="utf-8") as f:
             self.schema = f.read()

@@ -1,14 +1,3 @@
-# --- DOCKER CONTAINER SETUP ---
-# --- Open port 8000 on your container ---
-#
-# Commit the container's current state to a new image
-# docker commit <container_id> <updated_container_id>
-
-# Stop the old container
-# docker stop <container_id>
-
-# Run a new container with the port mapped (-p <host_post>:<container_port>)
-# docker run -d --gpus all -P --add-host=host.docker.internal:host-gateway -p 13121:8000 --name <updated_container_name> <updated_container_id>
 
 from fastapi import FastAPI
 import uvicorn
@@ -65,8 +54,6 @@ model.eval()
 app = FastAPI()
 
 
-# Example api call:
-# curl -X "POST" "10.10.184.217:13121/chat" -H "accept: application/json" -H "Content-Type: application/json" -d "{\"message\": \"An welches Patchpanel ist die Dose [VZSIRPJN] angeschlossen?\"}"
 @app.post("/chat")
 async def chat(message: ChatInput):
     # TODO
