@@ -55,6 +55,6 @@ Welches Schema das Modell bekommt, legt `cypher_rag.py` fest. Mit `generate_sche
 
 Die Notebooks liegen in `approaches/Gateway/evaluation`:
 
-- `evaluation.ipynb` bewertet die Antworten mit einem LLM als Judge (`gemma3:27b`).
-- `hop_analysis.ipynb` ermittelt über Neo4j, wie viele Hops jede Frage braucht.
-- `analysis.ipynb` enthält die finale Auswertung mit Scores und Fehlerarten.
+- `evaluation.ipynb` bewertet die Antworten mit einem LLM als Judge
+- `hop_analysis.ipynb` ermittelt über Neo4j, wie viele Hops jede Frage braucht
+- `analysis.ipynb` enthält die finale Auswertung mit Scores und Fehlerarten
